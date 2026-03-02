@@ -1,0 +1,2901 @@
+CC	libavdevice/alldevices.o
+CC	libavdevice/avdevice.o
+CC	libavdevice/dshow.o
+CC	libavdevice/dshow_common.o
+CC	libavdevice/dshow_crossbar.o
+CC	libavdevice/dshow_enummediatypes.o
+CC	libavdevice/dshow_enumpins.o
+CC	libavdevice/dshow_filter.o
+CC	libavdevice/dshow_pin.o
+CC	libavdevice/gdigrab.o
+CC	libavdevice/lavfi.o
+CC	libavdevice/utils.o
+CC	libavdevice/version.o
+CC	libavdevice/vfwcap.o
+WINDRES	libavdevice/avdeviceres.o
+CC	libavfilter/aeval.o
+CC	libavfilter/af_aap.o
+CC	libavfilter/af_acontrast.o
+CC	libavfilter/af_acopy.o
+CC	libavfilter/af_acrossover.o
+CC	libavfilter/af_acrusher.o
+CC	libavfilter/af_adeclick.o
+CC	libavfilter/af_adecorrelate.o
+CC	libavfilter/af_adelay.o
+CC	libavfilter/af_adenorm.o
+CC	libavfilter/af_aderivative.o
+CC	libavfilter/af_adrc.o
+CC	libavfilter/af_adynamicequalizer.o
+CC	libavfilter/af_adynamicsmooth.o
+CC	libavfilter/af_aecho.o
+CC	libavfilter/af_aemphasis.o
+CC	libavfilter/af_aexciter.o
+CC	libavfilter/af_afade.o
+CC	libavfilter/af_afftdn.o
+CC	libavfilter/af_afftfilt.o
+CC	libavfilter/af_afir.o
+CC	libavfilter/af_aformat.o
+CC	libavfilter/af_afreqshift.o
+CC	libavfilter/af_afwtdn.o
+CC	libavfilter/af_agate.o
+libavfilter/af_afftfilt.c: In function 'filter_channel':
+libavfilter/af_afftfilt.c:297:9: warning: 'memmove' specified bound between 18446744065119617024 and 18446744073709551608 exceeds maximum object size 9223372036854775807 [-Wstringop-overflow=]
+  297 |         memmove(buf, buf + s->hop_size, window_size * sizeof(float));
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CC	libavfilter/af_aiir.o
+CC	libavfilter/af_alimiter.o
+CC	libavfilter/af_amerge.o
+CC	libavfilter/af_amix.o
+CC	libavfilter/af_amultiply.o
+CC	libavfilter/af_anequalizer.o
+CC	libavfilter/af_anlmdn.o
+CC	libavfilter/af_anlms.o
+CC	libavfilter/af_anull.o
+CC	libavfilter/af_apad.o
+CC	libavfilter/af_aphaser.o
+CC	libavfilter/af_apsyclip.o
+CC	libavfilter/af_apulsator.o
+CC	libavfilter/af_aresample.o
+CC	libavfilter/af_arls.o
+CC	libavfilter/af_arnndn.o
+CC	libavfilter/af_asdr.o
+CC	libavfilter/af_asetnsamples.o
+CC	libavfilter/af_asetrate.o
+CC	libavfilter/af_ashowinfo.o
+CC	libavfilter/af_asoftclip.o
+CC	libavfilter/af_aspectralstats.o
+CC	libavfilter/af_astats.o
+CC	libavfilter/af_asupercut.o
+CC	libavfilter/af_asubboost.o
+CC	libavfilter/af_atempo.o
+CC	libavfilter/af_atilt.o
+CC	libavfilter/af_axcorrelate.o
+CC	libavfilter/af_biquads.o
+CC	libavfilter/af_channelmap.o
+CC	libavfilter/af_channelsplit.o
+CC	libavfilter/af_chorus.o
+CC	libavfilter/af_compand.o
+CC	libavfilter/af_compensationdelay.o
+CC	libavfilter/af_crossfeed.o
+CC	libavfilter/af_crystalizer.o
+CC	libavfilter/af_dcshift.o
+CC	libavfilter/af_deesser.o
+CC	libavfilter/af_dialoguenhance.o
+CC	libavfilter/af_drmeter.o
+CC	libavfilter/af_dynaudnorm.o
+CC	libavfilter/af_earwax.o
+CC	libavfilter/af_extrastereo.o
+CC	libavfilter/af_flanger.o
+CC	libavfilter/af_firequalizer.o
+CC	libavfilter/af_haas.o
+CC	libavfilter/af_hdcd.o
+CC	libavfilter/af_headphone.o
+CC	libavfilter/af_join.o
+CC	libavfilter/af_loudnorm.o
+CC	libavfilter/af_mcompand.o
+CC	libavfilter/af_pan.o
+CC	libavfilter/af_replaygain.o
+CC	libavfilter/af_sidechaincompress.o
+CC	libavfilter/af_silencedetect.o
+CC	libavfilter/af_silenceremove.o
+CC	libavfilter/af_stereotools.o
+CC	libavfilter/af_speechnorm.o
+In function 'generate_min_phase_kernel',
+    inlined from 'generate_kernel' at libavfilter/af_firequalizer.c:691:13:
+libavfilter/af_firequalizer.c:559:5: warning: 'memset' specified bound between 18446744069414584316 and 18446744073709551608 exceeds maximum object size 9223372036854775807 [-Wstringop-overflow=]
+  559 |     memset(s->cepstrum_buf + cepstrum_len/2 + 1, 0, (cepstrum_len/2 - 1) * sizeof(*s->cepstrum_buf));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CC	libavfilter/af_stereowiden.o
+CC	libavfilter/af_superequalizer.o
+CC	libavfilter/af_surround.o
+CC	libavfilter/af_tremolo.o
+CC	libavfilter/af_vibrato.o
+CC	libavfilter/af_virtualbass.o
+CC	libavfilter/af_volume.o
+CC	libavfilter/af_volumedetect.o
+CC	libavfilter/allfilters.o
+CC	libavfilter/asink_anullsink.o
+CC	libavfilter/asrc_afdelaysrc.o
+CC	libavfilter/asrc_afirsrc.o
+CC	libavfilter/asrc_anoisesrc.o
+CC	libavfilter/asrc_anullsrc.o
+CC	libavfilter/asrc_hilbert.o
+CC	libavfilter/asrc_sinc.o
+CC	libavfilter/asrc_sine.o
+CC	libavfilter/audio.o
+CC	libavfilter/avf_a3dscope.o
+CC	libavfilter/avf_abitscope.o
+CC	libavfilter/avf_ahistogram.o
+CC	libavfilter/avf_aphasemeter.o
+CC	libavfilter/avf_avectorscope.o
+CC	libavfilter/avf_concat.o
+CC	libavfilter/avf_showcqt.o
+CC	libavfilter/avf_showcwt.o
+CC	libavfilter/avf_showfreqs.o
+CC	libavfilter/avf_showspatial.o
+CC	libavfilter/avf_showspectrum.o
+CC	libavfilter/avf_showvolume.o
+CC	libavfilter/avf_showwaves.o
+CC	libavfilter/avfilter.o
+CC	libavfilter/avfiltergraph.o
+CC	libavfilter/boxblur.o
+CC	libavfilter/buffersink.o
+CC	libavfilter/buffersrc.o
+CC	libavfilter/bwdifdsp.o
+CC	libavfilter/ccfifo.o
+CC	libavfilter/colorspacedsp.o
+CC	libavfilter/colorspace.o
+CC	libavfilter/drawutils.o
+CC	libavfilter/ebur128.o
+CC	libavfilter/edge_common.o
+CC	libavfilter/f_bench.o
+CC	libavfilter/f_cue.o
+CC	libavfilter/f_drawgraph.o
+CC	libavfilter/f_ebur128.o
+CC	libavfilter/f_graphmonitor.o
+CC	libavfilter/f_interleave.o
+CC	libavfilter/f_loop.o
+CC	libavfilter/f_latency.o
+CC	libavfilter/f_metadata.o
+CC	libavfilter/f_perms.o
+CC	libavfilter/f_reverse.o
+CC	libavfilter/f_realtime.o
+CC	libavfilter/f_segment.o
+CC	libavfilter/f_select.o
+CC	libavfilter/f_sendcmd.o
+CC	libavfilter/f_sidedata.o
+CC	libavfilter/f_streamselect.o
+CC	libavfilter/formats.o
+CC	libavfilter/framepool.o
+CC	libavfilter/framequeue.o
+CC	libavfilter/framesync.o
+CC	libavfilter/generate_wave_table.o
+CC	libavfilter/graphdump.o
+CC	libavfilter/graphparser.o
+CC	libavfilter/lavfutils.o
+CC	libavfilter/lswsutils.o
+CC	libavfilter/motion_estimation.o
+CXX	libavfilter/ocio_wrapper.o
+CC	libavfilter/palette.o
+CC	libavfilter/psnr.o
+CC	libavfilter/pthread.o
+CC	libavfilter/qp_table.o
+CC	libavfilter/scale_eval.o
+CC	libavfilter/scene_sad.o
+CC	libavfilter/setpts.o
+CC	libavfilter/settb.o
+CC	libavfilter/split.o
+CC	libavfilter/src_avsynctest.o
+CC	libavfilter/src_movie.o
+CC	libavfilter/transform.o
+CC	libavfilter/trim.o
+CC	libavfilter/vaf_spectrumsynth.o
+CC	libavfilter/version.o
+CC	libavfilter/vf_addroi.o
+CC	libavfilter/vf_alphamerge.o
+CC	libavfilter/vf_amplify.o
+CC	libavfilter/vf_aspect.o
+CC	libavfilter/vf_atadenoise.o
+CC	libavfilter/vf_avgblur.o
+CC	libavfilter/vf_backgroundkey.o
+CC	libavfilter/vf_bbox.o
+CC	libavfilter/vf_bilateral.o
+CC	libavfilter/vf_bitplanenoise.o
+CC	libavfilter/vf_blackdetect.o
+CC	libavfilter/vf_blackframe.o
+CC	libavfilter/vf_blend.o
+CC	libavfilter/vf_blockdetect.o
+CC	libavfilter/vf_blurdetect.o
+CC	libavfilter/vf_bm3d.o
+CC	libavfilter/vf_boxblur.o
+CC	libavfilter/vf_bwdif.o
+CC	libavfilter/vf_cas.o
+CC	libavfilter/vf_ccrepack.o
+CC	libavfilter/vf_chromakey.o
+CC	libavfilter/vf_chromanr.o
+CC	libavfilter/vf_chromashift.o
+CC	libavfilter/vf_ciescope.o
+CC	libavfilter/vf_codecview.o
+CC	libavfilter/vf_colorbalance.o
+CC	libavfilter/vf_colorchannelmixer.o
+CC	libavfilter/vf_colorcontrast.o
+CC	libavfilter/vf_colorcorrect.o
+CC	libavfilter/vf_colorconstancy.o
+CC	libavfilter/vf_colordetect.o
+CC	libavfilter/vf_colorize.o
+CC	libavfilter/vf_colorkey.o
+CC	libavfilter/vf_colorlevels.o
+CC	libavfilter/vf_colormap.o
+CC	libavfilter/vf_colormatrix.o
+CC	libavfilter/vf_colorspace.o
+CC	libavfilter/vf_colortemperature.o
+CC	libavfilter/vf_convolution.o
+CC	libavfilter/vf_convolve.o
+CC	libavfilter/vf_copy.o
+CC	libavfilter/vf_corr.o
+CC	libavfilter/vf_cover_rect.o
+CC	libavfilter/vf_crop.o
+CC	libavfilter/vf_curves.o
+CC	libavfilter/vf_cropdetect.o
+CC	libavfilter/vf_datascope.o
+CC	libavfilter/vf_dblur.o
+CC	libavfilter/vf_dctdnoiz.o
+CC	libavfilter/vf_decimate.o
+CC	libavfilter/vf_deband.o
+CC	libavfilter/vf_deblock.o
+CC	libavfilter/vf_dedot.o
+CC	libavfilter/vf_deflicker.o
+CC	libavfilter/vf_dejudder.o
+CC	libavfilter/vf_delogo.o
+CC	libavfilter/vf_despill.o
+CC	libavfilter/vf_detelecine.o
+CC	libavfilter/vf_deshake.o
+CC	libavfilter/vf_displace.o
+CC	libavfilter/vf_drawbox.o
+CC	libavfilter/vf_edgedetect.o
+CC	libavfilter/vf_elbg.o
+CC	libavfilter/vf_entropy.o
+CC	libavfilter/vf_epx.o
+CC	libavfilter/vf_eq.o
+CC	libavfilter/vf_estdif.o
+CC	libavfilter/vf_exposure.o
+CC	libavfilter/vf_extractplanes.o
+CC	libavfilter/vf_fade.o
+CC	libavfilter/vf_feedback.o
+CC	libavfilter/vf_fftdnoiz.o
+CC	libavfilter/vf_field.o
+CC	libavfilter/vf_fftfilt.o
+CC	libavfilter/vf_fieldhint.o
+CC	libavfilter/vf_fieldmatch.o
+CC	libavfilter/vf_fieldorder.o
+CC	libavfilter/vf_fillborders.o
+CC	libavfilter/vf_find_rect.o
+CC	libavfilter/vf_floodfill.o
+CC	libavfilter/vf_format.o
+CC	libavfilter/vf_fps.o
+CC	libavfilter/vf_framepack.o
+CC	libavfilter/vf_framerate.o
+CC	libavfilter/vf_framestep.o
+CC	libavfilter/vf_freezedetect.o
+CC	libavfilter/vf_freezeframes.o
+CC	libavfilter/vf_fspp.o
+CC	libavfilter/vf_fsppdsp.o
+CC	libavfilter/vf_fsync.o
+CC	libavfilter/vf_gradfun.o
+CC	libavfilter/vf_geq.o
+CC	libavfilter/vf_grayworld.o
+CC	libavfilter/vf_gblur.o
+CC	libavfilter/vf_guided.o
+CC	libavfilter/vf_hflip.o
+CC	libavfilter/vf_histeq.o
+CC	libavfilter/vf_histogram.o
+CC	libavfilter/vf_hqdn3d.o
+CC	libavfilter/vf_hqx.o
+CC	libavfilter/vf_hsvkey.o
+CC	libavfilter/vf_hue.o
+CC	libavfilter/vf_huesaturation.o
+CC	libavfilter/vf_hwdownload.o
+CC	libavfilter/vf_hwupload.o
+CC	libavfilter/vf_hwmap.o
+CC	libavfilter/vf_identity.o
+CC	libavfilter/vf_hysteresis.o
+CC	libavfilter/vf_idet.o
+CC	libavfilter/vf_idetdsp.o
+CC	libavfilter/vf_il.o
+CC	libavfilter/vf_kerndeint.o
+CC	libavfilter/vf_lagfun.o
+CC	libavfilter/vf_lenscorrection.o
+CC	libavfilter/vf_limitdiff.o
+CC	libavfilter/vf_limiter.o
+CC	libavfilter/vf_lumakey.o
+CC	libavfilter/vf_lut.o
+CC	libavfilter/vf_lut2.o
+CC	libavfilter/vf_lut3d.o
+CC	libavfilter/vf_maskedclamp.o
+CC	libavfilter/vf_maskedmerge.o
+CC	libavfilter/vf_maskedminmax.o
+CC	libavfilter/vf_maskedthreshold.o
+CC	libavfilter/vf_maskfun.o
+CC	libavfilter/vf_mcdeint.o
+CC	libavfilter/vf_median.o
+CC	libavfilter/vf_mergeplanes.o
+CC	libavfilter/vf_mestimate.o
+CC	libavfilter/vf_mestimate_d3d12.o
+CC	libavfilter/vf_midequalizer.o
+CC	libavfilter/vf_minterpolate.o
+CC	libavfilter/vf_mix.o
+CC	libavfilter/vf_monochrome.o
+CC	libavfilter/vf_morpho.o
+CC	libavfilter/vf_mpdecimate.o
+CC	libavfilter/vf_multiply.o
+CC	libavfilter/vf_negate.o
+CC	libavfilter/vf_neighbor.o
+CC	libavfilter/vf_nlmeans.o
+CC	libavfilter/vf_noise.o
+CC	libavfilter/vf_normalize.o
+CC	libavfilter/vf_nnedi.o
+CC	libavfilter/vf_null.o
+CC	libavfilter/vf_opencolorio.o
+CC	libavfilter/vf_owdenoise.o
+CC	libavfilter/vf_overlay.o
+CC	libavfilter/vf_palettegen.o
+CC	libavfilter/vf_pad.o
+CC	libavfilter/vf_perspective.o
+CC	libavfilter/vf_paletteuse.o
+CC	libavfilter/vf_phase.o
+CC	libavfilter/vf_photosensitivity.o
+CC	libavfilter/vf_pixelize.o
+CC	libavfilter/vf_pixdesctest.o
+CC	libavfilter/vf_pp7.o
+CC	libavfilter/vf_premultiply.o
+CC	libavfilter/vf_pseudocolor.o
+CC	libavfilter/vf_psnr.o
+CC	libavfilter/vf_pullup.o
+CC	libavfilter/vf_random.o
+CC	libavfilter/vf_qp.o
+CC	libavfilter/vf_readeia608.o
+CC	libavfilter/vf_readvitc.o
+CC	libavfilter/vf_remap.o
+CC	libavfilter/vf_removegrain.o
+CC	libavfilter/vf_removelogo.o
+CC	libavfilter/vf_repeatfields.o
+CC	libavfilter/vf_rotate.o
+CC	libavfilter/vf_sab.o
+CC	libavfilter/vf_scale.o
+CC	libavfilter/vf_scale_d3d11.o
+CC	libavfilter/vf_scale_d3d12.o
+CC	libavfilter/vf_scdet.o
+CC	libavfilter/vf_scroll.o
+CC	libavfilter/vf_selectivecolor.o
+CC	libavfilter/vf_setparams.o
+CC	libavfilter/vf_separatefields.o
+CC	libavfilter/vf_shear.o
+CC	libavfilter/vf_showinfo.o
+CC	libavfilter/vf_showpalette.o
+CC	libavfilter/vf_shuffleframes.o
+CC	libavfilter/vf_shufflepixels.o
+CC	libavfilter/vf_shuffleplanes.o
+CC	libavfilter/vf_signalstats.o
+CC	libavfilter/vf_signature.o
+CC	libavfilter/vf_siti.o
+CC	libavfilter/vf_smartblur.o
+CC	libavfilter/vf_ssim.o
+CC	libavfilter/vf_spp.o
+CC	libavfilter/vf_ssim360.o
+CC	libavfilter/vf_stack.o
+CC	libavfilter/vf_stereo3d.o
+CC	libavfilter/vf_super2xsai.o
+CC	libavfilter/vf_swaprect.o
+CC	libavfilter/vf_swapuv.o
+CC	libavfilter/vf_telecine.o
+CC	libavfilter/vf_threshold.o
+CC	libavfilter/vf_thumbnail.o
+CC	libavfilter/vf_tile.o
+CC	libavfilter/vf_tiltandshift.o
+CC	libavfilter/vf_tinterlace.o
+CC	libavfilter/vf_tmidequalizer.o
+CC	libavfilter/vf_tonemap.o
+CC	libavfilter/vf_tpad.o
+CC	libavfilter/vf_transpose.o
+CC	libavfilter/vf_unsharp.o
+CC	libavfilter/vf_untile.o
+CC	libavfilter/vf_v360.o
+CC	libavfilter/vf_uspp.o
+CC	libavfilter/vf_vaguedenoiser.o
+CC	libavfilter/vf_varblur.o
+CC	libavfilter/vf_vflip.o
+CC	libavfilter/vf_vectorscope.o
+CC	libavfilter/vf_vfrdet.o
+CC	libavfilter/vf_vibrance.o
+CC	libavfilter/vf_vif.o
+CC	libavfilter/vf_vignette.o
+CC	libavfilter/vf_vmafmotion.o
+CC	libavfilter/vf_w3fdif.o
+CC	libavfilter/vf_weave.o
+CC	libavfilter/vf_waveform.o
+CC	libavfilter/vf_xbr.o
+CC	libavfilter/vf_xfade.o
+CC	libavfilter/vf_xpsnr.o
+CC	libavfilter/vf_xmedian.o
+CC	libavfilter/vf_yadif.o
+CC	libavfilter/vf_yaepblur.o
+CC	libavfilter/vf_zoompan.o
+CC	libavfilter/video.o
+CC	libavfilter/vsink_nullsink.o
+CC	libavfilter/vsrc_cellauto.o
+CC	libavfilter/vsrc_ddagrab.o
+CC	libavfilter/vsrc_gfxcapture.o
+CXX	libavfilter/vsrc_gfxcapture_winrt.o
+CC	libavfilter/vsrc_gradients.o
+CC	libavfilter/vsrc_life.o
+CC	libavfilter/vsrc_mptestsrc.o
+CC	libavfilter/vsrc_perlin.o
+CC	libavfilter/vsrc_mandelbrot.o
+CC	libavfilter/vsrc_sierpinski.o
+CC	libavfilter/vsrc_testsrc.o
+X86ASM	libavfilter/x86/af_afir.o
+CC	libavfilter/x86/af_afir_init.o
+X86ASM	libavfilter/x86/af_anlmdn.o
+CC	libavfilter/x86/af_anlmdn_init.o
+X86ASM	libavfilter/x86/af_volume.o
+STRIP	libavfilter/x86/af_anlmdn.o
+CC	libavfilter/x86/af_volume_init.o
+X86ASM	libavfilter/x86/avf_showcqt.o
+CC	libavfilter/x86/avf_showcqt_init.o
+STRIP	libavfilter/x86/af_afir.o
+STRIP	libavfilter/x86/af_volume.o
+X86ASM	libavfilter/x86/colorspacedsp.o
+CC	libavfilter/x86/colorspacedsp_init.o
+X86ASM	libavfilter/x86/f_ebur128.o
+CC	libavfilter/x86/f_ebur128_init.o
+X86ASM	libavfilter/x86/scene_sad.o
+CC	libavfilter/x86/scene_sad_init.o
+X86ASM	libavfilter/x86/vf_atadenoise.o
+CC	libavfilter/x86/vf_atadenoise_init.o
+X86ASM	libavfilter/x86/vf_blackdetect.o
+CC	libavfilter/x86/vf_blackdetect_init.o
+X86ASM	libavfilter/x86/vf_blend.o
+CC	libavfilter/x86/vf_blend_init.o
+STRIP	libavfilter/x86/f_ebur128.o
+STRIP	libavfilter/x86/scene_sad.o
+X86ASM	libavfilter/x86/vf_bwdif.o
+STRIP	libavfilter/x86/avf_showcqt.o
+STRIP	libavfilter/x86/vf_blackdetect.o
+STRIP	libavfilter/x86/vf_atadenoise.o
+CC	libavfilter/x86/vf_bwdif_init.o
+X86ASM	libavfilter/x86/vf_colordetect.o
+CC	libavfilter/x86/vf_colordetect_init.o
+CC	libavfilter/x86/vf_convolution_init.o
+X86ASM	libavfilter/x86/vf_convolution.o
+X86ASM	libavfilter/x86/vf_eq.o
+CC	libavfilter/x86/vf_eq_init.o
+CC	libavfilter/x86/vf_framerate_init.o
+X86ASM	libavfilter/x86/vf_framerate.o
+X86ASM	libavfilter/x86/vf_fspp.o
+CC	libavfilter/x86/vf_fspp_init.o
+CC	libavfilter/x86/vf_gblur_init.o
+X86ASM	libavfilter/x86/vf_gradfun.o
+X86ASM	libavfilter/x86/vf_gblur.o
+STRIP	libavfilter/x86/vf_eq.o
+CC	libavfilter/x86/vf_gradfun_init.o
+STRIP	libavfilter/x86/vf_convolution.o
+STRIP	libavfilter/x86/vf_colordetect.o
+STRIP	libavfilter/x86/vf_framerate.o
+X86ASM	libavfilter/x86/vf_hflip.o
+CC	libavfilter/x86/vf_hflip_init.o
+X86ASM	libavfilter/x86/vf_hqdn3d.o
+STRIP	libavfilter/x86/vf_gradfun.o
+CC	libavfilter/x86/vf_hqdn3d_init.o
+X86ASM	libavfilter/x86/vf_idetdsp.o
+CC	libavfilter/x86/vf_idetdsp_init.o
+STRIP	libavfilter/x86/vf_hflip.o
+X86ASM	libavfilter/x86/vf_interlace.o
+STRIP	libavfilter/x86/vf_blend.o
+STRIP	libavfilter/x86/vf_hqdn3d.o
+X86ASM	libavfilter/x86/vf_limiter.o
+CC	libavfilter/x86/vf_limiter_init.o
+STRIP	libavfilter/x86/vf_fspp.o
+X86ASM	libavfilter/x86/vf_lut3d.o
+CC	libavfilter/x86/vf_lut3d_init.o
+X86ASM	libavfilter/x86/vf_maskedclamp.o
+CC	libavfilter/x86/vf_maskedclamp_init.o
+STRIP	libavfilter/x86/vf_idetdsp.o
+STRIP	libavfilter/x86/vf_limiter.o
+X86ASM	libavfilter/x86/vf_maskedmerge.o
+CC	libavfilter/x86/vf_maskedmerge_init.o
+X86ASM	libavfilter/x86/vf_nlmeans.o
+STRIP	libavfilter/x86/vf_interlace.o
+STRIP	libavfilter/x86/vf_gblur.o
+STRIP	libavfilter/x86/vf_maskedclamp.o
+CC	libavfilter/x86/vf_nlmeans_init.o
+CC	libavfilter/x86/vf_noise.o
+X86ASM	libavfilter/x86/vf_overlay.o
+CC	libavfilter/x86/vf_overlay_init.o
+STRIP	libavfilter/x86/vf_maskedmerge.o
+STRIP	libavfilter/x86/vf_nlmeans.o
+CC	libavfilter/x86/vf_pp7_init.o
+X86ASM	libavfilter/x86/vf_pp7.o
+X86ASM	libavfilter/x86/vf_psnr.o
+CC	libavfilter/x86/vf_psnr_init.o
+X86ASM	libavfilter/x86/vf_pullup.o
+CC	libavfilter/x86/vf_pullup_init.o
+STRIP	libavfilter/x86/vf_overlay.o
+X86ASM	libavfilter/x86/vf_removegrain.o
+CC	libavfilter/x86/vf_removegrain_init.o
+STRIP	libavfilter/x86/vf_pp7.o
+CC	libavfilter/x86/vf_spp.o
+STRIP	libavfilter/x86/vf_psnr.o
+X86ASM	libavfilter/x86/vf_ssim.o
+STRIP	libavfilter/x86/vf_pullup.o
+STRIP	libavfilter/x86/vf_bwdif.o
+CC	libavfilter/x86/vf_ssim_init.o
+X86ASM	libavfilter/x86/vf_stereo3d.o
+CC	libavfilter/x86/vf_stereo3d_init.o
+X86ASM	libavfilter/x86/vf_threshold.o
+CC	libavfilter/x86/vf_threshold_init.o
+CC	libavfilter/x86/vf_tinterlace_init.o
+X86ASM	libavfilter/x86/vf_transpose.o
+CC	libavfilter/x86/vf_transpose_init.o
+X86ASM	libavfilter/x86/vf_v360.o
+STRIP	libavfilter/x86/vf_ssim.o
+CC	libavfilter/x86/vf_v360_init.o
+STRIP	libavfilter/x86/vf_stereo3d.o
+X86ASM	libavfilter/x86/vf_w3fdif.o
+STRIP	libavfilter/x86/vf_threshold.o
+CC	libavfilter/x86/vf_w3fdif_init.o
+STRIP	libavfilter/x86/vf_transpose.o
+X86ASM	libavfilter/x86/vf_yadif.o
+CC	libavfilter/x86/vf_yadif_init.o
+X86ASM	libavfilter/x86/yadif-10.o
+STRIP	libavfilter/x86/vf_v360.o
+X86ASM	libavfilter/x86/yadif-16.o
+CC	libavfilter/yadif_common.o
+WINDRES	libavfilter/avfilterres.o
+STRIP	libavfilter/x86/vf_w3fdif.o
+CC	libswscale/alphablend.o
+CC	libswscale/cms.o
+CC	libswscale/csputils.o
+CC	libswscale/format.o
+CC	libswscale/gamma.o
+CC	libswscale/graph.o
+CC	libswscale/hscale.o
+CC	libswscale/lut3d.o
+CC	libswscale/input.o
+CC	libswscale/ops.o
+CC	libswscale/ops_backend.o
+STRIP	libavfilter/x86/vf_removegrain.o
+CC	libswscale/ops_chain.o
+CC	libswscale/hscale_fast_bilinear.o
+STRIP	libavfilter/x86/vf_lut3d.o
+CC	libswscale/ops_memcpy.o
+CC	libswscale/ops_optimizer.o
+CC	libswscale/options.o
+CC	libswscale/output.o
+CC	libswscale/rgb2rgb.o
+STRIP	libavfilter/x86/vf_yadif.o
+CC	libswscale/slice.o
+STRIP	libavfilter/x86/yadif-10.o
+CC	libswscale/swscale.o
+CC	libswscale/swscale_unscaled.o
+CC	libswscale/utils.o
+CC	libswscale/version.o
+CC	libswscale/vscale.o
+CC	libswscale/x86/hscale_fast_bilinear_simd.o
+X86ASM	libswscale/x86/input.o
+CC	libswscale/x86/ops.o
+X86ASM	libswscale/x86/ops_float.o
+STRIP	libavfilter/x86/colorspacedsp.o
+X86ASM	libswscale/x86/ops_int.o
+X86ASM	libswscale/x86/output.o
+STRIP	libavfilter/x86/yadif-16.o
+X86ASM	libswscale/x86/range_convert.o
+CC	libswscale/x86/rgb2rgb.o
+X86ASM	libswscale/x86/rgb_2_rgb.o
+X86ASM	libswscale/x86/scale.o
+X86ASM	libswscale/x86/scale_avx2.o
+CC	libswscale/x86/yuv2rgb.o
+CC	libswscale/x86/swscale.o
+X86ASM	libswscale/x86/yuv2yuvX.o
+X86ASM	libswscale/x86/yuv_2_rgb.o
+CC	libswscale/yuv2rgb.o
+STRIP	libswscale/x86/scale_avx2.o
+STRIP	libswscale/x86/range_convert.o
+STRIP	libswscale/x86/yuv2yuvX.o
+CC	libswscale/half2float.o
+WINDRES	libswscale/swscaleres.o
+STRIP	libswscale/x86/rgb_2_rgb.o
+CC	libavutil/adler32.o
+CC	libavutil/aes.o
+CC	libavutil/aes_ctr.o
+STRIP	libswscale/x86/ops_float.o
+CC	libavutil/ambient_viewing_environment.o
+STRIP	libswscale/x86/yuv_2_rgb.o
+CC	libavutil/avsscanf.o
+CC	libavutil/avstring.o
+CC	libavutil/base64.o
+CC	libavutil/blowfish.o
+CC	libavutil/buffer.o
+CC	libavutil/camellia.o
+CC	libavutil/cast5.o
+CC	libavutil/container_fifo.o
+CC	libavutil/channel_layout.o
+CC	libavutil/cpu.o
+CC	libavutil/crc.o
+CC	libavutil/des.o
+CC	libavutil/detection_bbox.o
+CC	libavutil/dict.o
+CC	libavutil/display.o
+CC	libavutil/downmix_info.o
+CC	libavutil/encryption_info.o
+CC	libavutil/error.o
+CC	libavutil/eval.o
+CC	libavutil/executor.o
+CC	libavutil/fifo.o
+CC	libavutil/file.o
+CC	libavutil/file_open.o
+STRIP	libswscale/x86/scale.o
+CC	libavutil/film_grain_params.o
+CC	libavutil/fixed_dsp.o
+CC	libavutil/float_dsp.o
+CC	libavutil/hash.o
+CC	libavutil/frame.o
+CC	libavutil/hdr_dynamic_metadata.o
+CC	libavutil/hdr_dynamic_vivid_metadata.o
+CC	libavutil/hwcontext.o
+STRIP	libswscale/x86/ops_int.o
+CC	libavutil/hwcontext_d3d11va.o
+CC	libavutil/hwcontext_d3d12va.o
+CC	libavutil/hwcontext_dxva2.o
+CC	libavutil/hwcontext_stub.o
+CC	libavutil/iamf.o
+CC	libavutil/imgutils.o
+CC	libavutil/integer.o
+CC	libavutil/intmath.o
+CC	libavutil/lfg.o
+CC	libavutil/lls.o
+CC	libavutil/log.o
+CC	libavutil/lzo.o
+CC	libavutil/mastering_display_metadata.o
+CC	libavutil/mathematics.o
+CC	libavutil/md5.o
+CC	libavutil/mem.o
+CC	libavutil/murmur3.o
+CC	libavutil/opt.o
+STRIP	libswscale/x86/input.o
+CC	libavutil/parseutils.o
+CC	libavutil/pixdesc.o
+CC	libavutil/pixelutils.o
+CC	libavutil/random_seed.o
+CC	libavutil/rational.o
+CC	libavutil/refstruct.o
+CC	libavutil/ripemd.o
+CC	libavutil/sha.o
+CC	libavutil/sha512.o
+CC	libavutil/side_data.o
+CC	libavutil/slicethread.o
+CC	libavutil/tdrdi.o
+CC	libavutil/stereo3d.o
+CC	libavutil/threadmessage.o
+CC	libavutil/tea.o
+CC	libavutil/time.o
+CC	libavutil/timecode.o
+CC	libavutil/timestamp.o
+CC	libavutil/twofish.o
+CC	libavutil/tx.o
+CC	libavutil/tx_double.o
+CC	libavutil/tx_float.o
+CC	libavutil/utils.o
+CC	libavutil/tx_int32.o
+CC	libavutil/version.o
+CC	libavutil/video_enc_params.o
+CC	libavutil/video_hint.o
+X86ASM	libavutil/x86/aes.o
+CC	libavutil/x86/aes_init.o
+CC	libavutil/x86/cpu.o
+X86ASM	libavutil/x86/cpuid.o
+X86ASM	libavutil/x86/crc.o
+X86ASM	libavutil/x86/fixed_dsp.o
+CC	libavutil/x86/fixed_dsp_init.o
+X86ASM	libavutil/x86/float_dsp.o
+CC	libavutil/x86/float_dsp_init.o
+STRIP	libavutil/x86/aes.o
+STRIP	libavutil/x86/cpuid.o
+X86ASM	libavutil/x86/imgutils.o
+CC	libavutil/x86/imgutils_init.o
+STRIP	libavutil/x86/fixed_dsp.o
+X86ASM	libavutil/x86/lls.o
+CC	libavutil/x86/lls_init.o
+STRIP	libavutil/x86/crc.o
+X86ASM	libavutil/x86/pixelutils.o
+CC	libavutil/x86/pixelutils_init.o
+X86ASM	libavutil/x86/tx_float.o
+STRIP	libavutil/x86/imgutils.o
+CC	libavutil/x86/tx_float_init.o
+CC	libavutil/xga_font_data.o
+CC	libavutil/xtea.o
+WINDRES	libavutil/avutilres.o
+CC	libavformat/3dostr.o
+STRIP	libavutil/x86/lls.o
+CC	libavformat/4xm.o
+CC	libavformat/a64.o
+CC	libavformat/aadec.o
+CC	libavformat/aacdec.o
+STRIP	libavutil/x86/pixelutils.o
+STRIP	libavutil/x86/float_dsp.o
+CC	libavformat/aaxdec.o
+CC	libavformat/ac3dec.o
+CC	libavformat/ac4dec.o
+CC	libavformat/ac4enc.o
+CC	libavformat/acedec.o
+CC	libavformat/acm.o
+CC	libavformat/act.o
+CC	libavformat/adp.o
+CC	libavformat/ads.o
+CC	libavformat/adtsenc.o
+CC	libavformat/adxdec.o
+CC	libavformat/aeadec.o
+CC	libavformat/aeaenc.o
+CC	libavformat/afc.o
+CC	libavformat/aiff.o
+CC	libavformat/aiffdec.o
+CC	libavformat/aiffenc.o
+CC	libavformat/aixdec.o
+CC	libavformat/allformats.o
+CC	libavformat/alp.o
+CC	libavformat/amvenc.o
+CC	libavformat/amr.o
+CC	libavformat/apac.o
+CC	libavformat/anm.o
+CC	libavformat/apc.o
+CC	libavformat/apetag.o
+CC	libavformat/ape.o
+CC	libavformat/apm.o
+CC	libavformat/apngdec.o
+CC	libavformat/apngenc.o
+CC	libavformat/aptxdec.o
+CC	libavformat/apv.o
+CC	libavformat/apvdec.o
+CC	libavformat/apvenc.o
+CC	libavformat/aqtitledec.o
+STRIP	libswscale/x86/output.o
+CC	libavformat/argo_asf.o
+CC	libavformat/argo_cvg.o
+CC	libavformat/argo_brp.o
+CC	libavformat/asf.o
+CC	libavformat/asf_tags.o
+CC	libavformat/asfcrypt.o
+CC	libavformat/asfdec_f.o
+CC	libavformat/asfdec_o.o
+CC	libavformat/asfenc.o
+CC	libavformat/assdec.o
+CC	libavformat/assenc.o
+CC	libavformat/astdec.o
+CC	libavformat/ast.o
+CC	libavformat/async.o
+CC	libavformat/astenc.o
+CC	libavformat/au.o
+CC	libavformat/av1.o
+CC	libavformat/avc.o
+CC	libavformat/av1dec.o
+CC	libavformat/avformat.o
+CC	libavformat/avidec.o
+CC	libavformat/avienc.o
+CC	libavformat/avio.o
+CC	libavformat/aviobuf.o
+CC	libavformat/avr.o
+CC	libavformat/avs2dec.o
+CC	libavformat/avs3dec.o
+CC	libavformat/avs.o
+CC	libavformat/bethsoftvid.o
+CC	libavformat/bfi.o
+CC	libavformat/bink.o
+CC	libavformat/bintext.o
+CC	libavformat/binka.o
+CC	libavformat/bit.o
+CC	libavformat/bmv.o
+CC	libavformat/boadec.o
+CC	libavformat/bonk.o
+CC	libavformat/brstm.o
+CC	libavformat/c93.o
+CC	libavformat/cache.o
+CC	libavformat/caf.o
+CC	libavformat/cafenc.o
+CC	libavformat/cafdec.o
+CC	libavformat/cavsvideodec.o
+CC	libavformat/cbs.o
+CC	libavformat/cbs_apv.o
+CC	libavformat/cbs_av1.o
+CC	libavformat/cdg.o
+CC	libavformat/cdxl.o
+CC	libavformat/cinedec.o
+CC	libavformat/codec2.o
+CC	libavformat/codecstring.o
+CC	libavformat/concat.o
+CC	libavformat/concatdec.o
+CC	libavformat/crcenc.o
+CC	libavformat/crypto.o
+CC	libavformat/dash.o
+CC	libavformat/dashenc.o
+CC	libavformat/data_uri.o
+CC	libavformat/dauddec.o
+CC	libavformat/daudenc.o
+CC	libavformat/dcstr.o
+CC	libavformat/demux.o
+CC	libavformat/demux_utils.o
+CC	libavformat/derf.o
+CC	libavformat/dfa.o
+CC	libavformat/dfpwmdec.o
+CC	libavformat/dhav.o
+CC	libavformat/diracdec.o
+CC	libavformat/dnxhddec.o
+CC	libavformat/dovi_isom.o
+CC	libavformat/dsfdec.o
+CC	libavformat/dsicin.o
+CC	libavformat/dss.o
+CC	libavformat/dtsdec.o
+CC	libavformat/dtshddec.o
+CC	libavformat/dump.o
+CC	libavformat/dv.o
+CC	libavformat/dvbsub.o
+CC	libavformat/dvbtxt.o
+CC	libavformat/dvdclut.o
+CC	libavformat/dvenc.o
+CC	libavformat/dxa.o
+CC	libavformat/eacdata.o
+CC	libavformat/electronicarts.o
+CC	libavformat/epafdec.o
+CC	libavformat/evc.o
+CC	libavformat/evcdec.o
+libavformat/dashenc.c: In function 'dash_init':
+libavformat/dashenc.c:1449:65: warning: '-stream' directive output may be truncated writing 7 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+ 1449 |                 snprintf(os->initfile, sizeof(os->initfile), "%s-stream%d.%s", basename, i, os->format_name);
+      |                                                                 ^~~~~~~
+libavformat/dashenc.c:1449:62: note: directive argument in the range [0, 2147483647]
+ 1449 |                 snprintf(os->initfile, sizeof(os->initfile), "%s-stream%d.%s", basename, i, os->format_name);
+      |                                                              ^~~~~~~~~~~~~~~~
+libavformat/dashenc.c:1449:17: note: 'snprintf' output 10 or more bytes (assuming 1042) into a destination of size 1024
+ 1449 |                 snprintf(os->initfile, sizeof(os->initfile), "%s-stream%d.%s", basename, i, os->format_name);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavformat/dashenc.c:1453:49: warning: '%s' directive output may be truncated writing up to 1023 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+ 1453 |         snprintf(filename, sizeof(filename), "%s%s", c->dirname, os->initfile);
+      |                                                 ^~
+libavformat/dashenc.c:1453:9: note: 'snprintf' output between 1 and 2047 bytes into a destination of size 1024
+ 1453 |         snprintf(filename, sizeof(filename), "%s%s", c->dirname, os->initfile);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CC	libavformat/ffmetadec.o
+CC	libavformat/ffmetaenc.o
+CC	libavformat/fifo.o
+libavformat/dashenc.c: In function 'flush_init_segment':
+libavformat/dashenc.c:465:49: warning: '%s' directive output may be truncated writing up to 1023 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+  465 |         snprintf(filename, sizeof(filename), "%s%s", c->dirname, os->initfile);
+      |                                                 ^~
+libavformat/dashenc.c:465:9: note: 'snprintf' output between 1 and 2047 bytes into a destination of size 1024
+  465 |         snprintf(filename, sizeof(filename), "%s%s", c->dirname, os->initfile);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavformat/dashenc.c: In function 'write_hls_media_playlist':
+libavformat/dashenc.c:359:49: warning: 'media_' directive output may be truncated writing 6 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+  359 |         snprintf(playlist_name, string_size, "%smedia_%d.m3u8", base_url, id);
+      |                                                 ^~~~~~
+In function 'get_hls_playlist_name',
+    inlined from 'write_hls_media_playlist' at libavformat/dashenc.c:395:5:
+libavformat/dashenc.c:359:9: note: 'snprintf' output between 13 and 1046 bytes into a destination of size 1024
+  359 |         snprintf(playlist_name, string_size, "%smedia_%d.m3u8", base_url, id);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CC	libavformat/filmstripdec.o
+CC	libavformat/file.o
+CC	libavformat/filmstripenc.o
+CC	libavformat/fitsdec.o
+CC	libavformat/flac_picture.o
+CC	libavformat/fitsenc.o
+CC	libavformat/flacdec.o
+CC	libavformat/flacenc.o
+CC	libavformat/flacenc_header.o
+CC	libavformat/flic.o
+libavformat/dashenc.c: In function 'dash_flush':
+libavformat/dashenc.c:1830:63: warning: '%s' directive output may be truncated writing up to 1023 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+ 1830 |             snprintf(os->full_path, sizeof(os->full_path), "%s%s", c->dirname, os->initfile);
+      |                                                               ^~
+libavformat/dashenc.c:1830:13: note: 'snprintf' output between 1 and 2047 bytes into a destination of size 1024
+ 1830 |             snprintf(os->full_path, sizeof(os->full_path), "%s%s", c->dirname, os->initfile);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavformat/dashenc.c:1830:63: warning: '%s' directive output may be truncated writing up to 1023 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+ 1830 |             snprintf(os->full_path, sizeof(os->full_path), "%s%s", c->dirname, os->initfile);
+      |                                                               ^~
+libavformat/dashenc.c:1830:13: note: 'snprintf' output between 1 and 2047 bytes into a destination of size 1024
+ 1830 |             snprintf(os->full_path, sizeof(os->full_path), "%s%s", c->dirname, os->initfile);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CC	libavformat/flvdec.o
+CC	libavformat/flvenc.o
+libavformat/dashenc.c: In function 'dash_write_trailer':
+libavformat/dashenc.c:359:49: warning: 'media_' directive output may be truncated writing 6 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+  359 |         snprintf(playlist_name, string_size, "%smedia_%d.m3u8", base_url, id);
+      |                                                 ^~~~~~
+In function 'get_hls_playlist_name',
+    inlined from 'dash_write_trailer' at libavformat/dashenc.c:2193:17:
+libavformat/dashenc.c:359:46: note: directive argument in the range [0, 2147483647]
+  359 |         snprintf(playlist_name, string_size, "%smedia_%d.m3u8", base_url, id);
+      |                                              ^~~~~~~~~~~~~~~~~
+libavformat/dashenc.c:359:9: note: 'snprintf' output between 13 and 1045 bytes into a destination of size 1024
+  359 |         snprintf(playlist_name, string_size, "%smedia_%d.m3u8", base_url, id);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CC	libavformat/format.o
+libavformat/dashenc.c: In function 'dash_write_packet':
+libavformat/dashenc.c:2127:59: warning: '%s' directive output may be truncated writing up to 1023 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+ 2127 |         snprintf(os->full_path, sizeof(os->full_path), "%s%s", c->dirname,
+      |                                                           ^~
+libavformat/dashenc.c:2127:9: note: 'snprintf' output between 1 and 2047 bytes into a destination of size 1024
+ 2127 |         snprintf(os->full_path, sizeof(os->full_path), "%s%s", c->dirname,
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 2128 |                  os->filename);
+      |                  ~~~~~~~~~~~~~
+CC	libavformat/framecrcenc.o
+CC	libavformat/framehash.o
+CC	libavformat/frmdec.o
+CC	libavformat/ftp.o
+CC	libavformat/fsb.o
+CC	libavformat/fwse.o
+CC	libavformat/g722.o
+CC	libavformat/g723_1.o
+CC	libavformat/g728dec.o
+CC	libavformat/g726.o
+CC	libavformat/g729dec.o
+CC	libavformat/gdv.o
+CC	libavformat/genh.o
+CC	libavformat/gif.o
+CC	libavformat/gifdec.o
+CC	libavformat/gopher.o
+CC	libavformat/gsmdec.o
+CC	libavformat/gxf.o
+CC	libavformat/gxfenc.o
+CC	libavformat/h261dec.o
+CC	libavformat/h263dec.o
+CC	libavformat/h264dec.o
+CC	libavformat/hashenc.o
+CC	libavformat/hca.o
+CC	libavformat/hcom.o
+CC	libavformat/hdsenc.o
+CC	libavformat/hevc.o
+CC	libavformat/hevcdec.o
+CC	libavformat/hls.o
+CC	libavformat/hls_sample_encryption.o
+CC	libavformat/hlsenc.o
+CC	libavformat/hlsplaylist.o
+CC	libavformat/hlsproto.o
+CC	libavformat/hnm.o
+CC	libavformat/http.o
+CC	libavformat/httpauth.o
+CC	libavformat/hxvs.o
+CC	libavformat/iamf.o
+CC	libavformat/iamf_parse.o
+CC	libavformat/iamf_reader.o
+CC	libavformat/iamf_writer.o
+CC	libavformat/iamfdec.o
+CC	libavformat/iamfenc.o
+CC	libavformat/icecast.o
+CC	libavformat/icodec.o
+CC	libavformat/icoenc.o
+CC	libavformat/id3v1.o
+CC	libavformat/id3v2.o
+CC	libavformat/id3v2enc.o
+CC	libavformat/idcin.o
+CC	libavformat/idroqenc.o
+CC	libavformat/iff.o
+CC	libavformat/ifv.o
+CC	libavformat/idroqdec.o
+CC	libavformat/img2.o
+CC	libavformat/ilbc.o
+libavformat/hlsenc.c: In function 'get_default_pattern_localtime_fmt':
+libavformat/hlsenc.c:1858:57: warning: unknown conversion type character 's' in format [-Wformat=]
+ 1858 |     int strftime_s_supported = strftime(b, sizeof(b), "%s", p) && strcmp(b, "%s");
+      |                                                         ^
+CC	libavformat/img2_brender_pix.o
+CC	libavformat/img2_alias_pix.o
+CC	libavformat/img2dec.o
+CC	libavformat/img2enc.o
+CC	libavformat/imx.o
+CC	libavformat/ingenientdec.o
+CC	libavformat/ip.o
+CC	libavformat/ipfsgateway.o
+CC	libavformat/ipmovie.o
+CC	libavformat/ipudec.o
+CC	libavformat/ircam.o
+CC	libavformat/ircamdec.o
+CC	libavformat/ircamenc.o
+CC	libavformat/isom.o
+CC	libavformat/isom_tags.o
+CC	libavformat/iss.o
+CC	libavformat/iv8.o
+CC	libavformat/ivfdec.o
+CC	libavformat/ivfenc.o
+CC	libavformat/jacosubdec.o
+CC	libavformat/jacosubenc.o
+CC	libavformat/jpegxl_anim_dec.o
+CC	libavformat/jvdec.o
+CC	libavformat/kvag.o
+CC	libavformat/lafdec.o
+CC	libavformat/latmenc.o
+CC	libavformat/lc3.o
+CC	libavformat/lmlm4.o
+CC	libavformat/loasdec.o
+CC	libavformat/lrc.o
+CC	libavformat/lrcdec.o
+CC	libavformat/lrcenc.o
+CC	libavformat/luodatdec.o
+CC	libavformat/lvfdec.o
+CC	libavformat/lxfdec.o
+CC	libavformat/m4vdec.o
+CC	libavformat/matroska.o
+CC	libavformat/matroskadec.o
+CC	libavformat/matroskaenc.o
+CC	libavformat/mca.o
+CC	libavformat/mccdec.o
+CC	libavformat/mccenc.o
+CC	libavformat/md5proto.o
+CC	libavformat/metadata.o
+CC	libavformat/mgsts.o
+CC	libavformat/microdvddec.o
+CC	libavformat/microdvdenc.o
+CC	libavformat/mj2kdec.o
+CC	libavformat/mkvtimestamp_v2.o
+CC	libavformat/mlpdec.o
+CC	libavformat/mlvdec.o
+CC	libavformat/mm.o
+CC	libavformat/mmf.o
+CC	libavformat/mms.o
+CC	libavformat/mmst.o
+CC	libavformat/mmsh.o
+CC	libavformat/mods.o
+CC	libavformat/moflex.o
+CC	libavformat/mov.o
+CC	libavformat/mov_chan.o
+CC	libavformat/mov_esds.o
+CC	libavformat/movenc.o
+CC	libavformat/movenc_ttml.o
+CC	libavformat/movenccenc.o
+CC	libavformat/movenchint.o
+CC	libavformat/mp3dec.o
+CC	libavformat/mp3enc.o
+CC	libavformat/mpc.o
+CC	libavformat/mpc8.o
+CC	libavformat/mpeg.o
+CC	libavformat/mpegenc.o
+CC	libavformat/mpegts.o
+CC	libavformat/mpegtsenc.o
+libavformat/matroskaenc.c: In function 'mkv_write_trailer':
+libavformat/matroskaenc.c:3403:79: warning: '%012.9f' directive output may be truncated writing between 12 and 320 bytes into a region of size between 8 and 14 [-Wformat-truncation=]
+ 3403 |                 snprintf(duration_string, sizeof(duration_string), "%02d:%02d:%012.9f",
+      |                                                                               ^~~~~~~
+libavformat/matroskaenc.c:3403:17: note: 'snprintf' output between 19 and 333 bytes into a destination of size 20
+ 3403 |                 snprintf(duration_string, sizeof(duration_string), "%02d:%02d:%012.9f",
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 3404 |                          (int) duration_sec / 3600, ((int) duration_sec / 60) % 60,
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 3405 |                          fmod(duration_sec, 60));
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~
+CC	libavformat/mpegvideodec.o
+CC	libavformat/mpjpegdec.o
+CC	libavformat/mpjpeg.o
+CC	libavformat/mpsubdec.o
+CC	libavformat/mpl2dec.o
+CC	libavformat/msf.o
+CC	libavformat/msnwc_tcp.o
+CC	libavformat/mspdec.o
+CC	libavformat/mtaf.o
+CC	libavformat/mtv.o
+CC	libavformat/musx.o
+CC	libavformat/mux.o
+CC	libavformat/mux_utils.o
+CC	libavformat/mvdec.o
+CC	libavformat/mxf.o
+CC	libavformat/mvi.o
+CC	libavformat/mxfdec.o
+CC	libavformat/mxfenc.o
+CC	libavformat/mxg.o
+CC	libavformat/ncdec.o
+CC	libavformat/network.o
+CC	libavformat/nistspheredec.o
+CC	libavformat/nspdec.o
+CC	libavformat/nsvdec.o
+CC	libavformat/nut.o
+CC	libavformat/nullenc.o
+CC	libavformat/nutdec.o
+CC	libavformat/nutenc.o
+CC	libavformat/nuv.o
+CC	libavformat/oggdec.o
+CC	libavformat/oggenc.o
+CC	libavformat/oggparsecelt.o
+CC	libavformat/oggparseflac.o
+CC	libavformat/oggparsedirac.o
+CC	libavformat/oggparseogm.o
+CC	libavformat/oggparseskeleton.o
+CC	libavformat/oggparseopus.o
+CC	libavformat/oggparsespeex.o
+CC	libavformat/oggparsetheora.o
+CC	libavformat/oggparsevorbis.o
+CC	libavformat/oggparsevp8.o
+CC	libavformat/oma.o
+CC	libavformat/omadec.o
+CC	libavformat/omaenc.o
+CC	libavformat/options.o
+CC	libavformat/os_support.o
+CC	libavformat/paf.o
+CC	libavformat/osq.o
+CC	libavformat/pcm.o
+CC	libavformat/pcmenc.o
+CC	libavformat/pdvdec.o
+CC	libavformat/pcmdec.o
+CC	libavformat/pjsdec.o
+CC	libavformat/pmpdec.o
+CC	libavformat/pp_bnk.o
+CC	libavformat/prompeg.o
+CC	libavformat/psxstr.o
+CC	libavformat/pva.o
+CC	libavformat/pvfdec.o
+CC	libavformat/qcp.o
+CC	libavformat/qtpalette.o
+CC	libavformat/r3d.o
+CC	libavformat/qoadec.o
+CC	libavformat/rawenc.o
+CC	libavformat/rawdec.o
+CC	libavformat/rawutils.o
+CC	libavformat/rawvideodec.o
+CC	libavformat/rcwtdec.o
+CC	libavformat/rcwtenc.o
+CC	libavformat/rdt.o
+CC	libavformat/realtextdec.o
+CC	libavformat/replaygain.o
+CC	libavformat/redspark.o
+CC	libavformat/riff.o
+CC	libavformat/riffdec.o
+CC	libavformat/riffenc.o
+CC	libavformat/rka.o
+CC	libavformat/rl2.o
+CC	libavformat/rm.o
+CC	libavformat/rmdec.o
+CC	libavformat/rmenc.o
+CC	libavformat/rpl.o
+CC	libavformat/rsd.o
+CC	libavformat/rso.o
+CC	libavformat/rsodec.o
+CC	libavformat/rsoenc.o
+CC	libavformat/rtmpdigest.o
+CC	libavformat/rtmphttp.o
+CC	libavformat/rtmppkt.o
+CC	libavformat/rtmpproto.o
+CC	libavformat/rtpdec.o
+CC	libavformat/rtp.o
+CC	libavformat/rtpdec_ac3.o
+CC	libavformat/rtpdec_amr.o
+CC	libavformat/rtpdec_asf.o
+CC	libavformat/rtpdec_av1.o
+CC	libavformat/rtpdec_dv.o
+CC	libavformat/rtpdec_g726.o
+CC	libavformat/rtpdec_h261.o
+CC	libavformat/rtpdec_h263.o
+CC	libavformat/rtpdec_h263_rfc2190.o
+CC	libavformat/rtpdec_h264.o
+CC	libavformat/rtpdec_hevc.o
+CC	libavformat/rtpdec_ilbc.o
+CC	libavformat/rtpdec_jpeg.o
+CC	libavformat/rtpdec_latm.o
+CC	libavformat/rtpdec_mpa_robust.o
+CC	libavformat/rtpdec_mpeg12.o
+CC	libavformat/rtpdec_mpeg4.o
+CC	libavformat/rtpdec_mpegts.o
+CC	libavformat/rtpdec_opus.o
+CC	libavformat/rtpdec_qcelp.o
+CC	libavformat/rtpdec_qdm2.o
+CC	libavformat/rtpdec_qt.o
+CC	libavformat/rtpdec_rfc4175.o
+CC	libavformat/rtpdec_svq3.o
+CC	libavformat/rtpdec_vc2hq.o
+CC	libavformat/rtpdec_vp8.o
+CC	libavformat/rtpdec_vp9.o
+CC	libavformat/rtpdec_xiph.o
+CC	libavformat/rtpenc.o
+CC	libavformat/rtpenc_aac.o
+CC	libavformat/rtpenc_amr.o
+CC	libavformat/rtpenc_av1.o
+CC	libavformat/rtpenc_chain.o
+CC	libavformat/rtpenc_h261.o
+CC	libavformat/rtpenc_h263.o
+CC	libavformat/rtpenc_h263_rfc2190.o
+CC	libavformat/rtpenc_h264_hevc.o
+CC	libavformat/rtpenc_jpeg.o
+CC	libavformat/rtpenc_latm.o
+CC	libavformat/rtpenc_mpegts.o
+CC	libavformat/rtpenc_mpv.o
+CC	libavformat/rtpenc_rfc4175.o
+CC	libavformat/rtpenc_vc2hq.o
+CC	libavformat/rtpenc_vp8.o
+CC	libavformat/rtpenc_vp9.o
+CC	libavformat/rtpenc_xiph.o
+CC	libavformat/rtpproto.o
+CC	libavformat/rtsp.o
+CC	libavformat/rtspdec.o
+CC	libavformat/rtspenc.o
+CC	libavformat/s337m.o
+CC	libavformat/samidec.o
+CC	libavformat/sapdec.o
+CC	libavformat/sapenc.o
+CC	libavformat/sauce.o
+CC	libavformat/sbcdec.o
+CC	libavformat/sbgdec.o
+CC	libavformat/sccdec.o
+CC	libavformat/sccenc.o
+CC	libavformat/scd.o
+CC	libavformat/sdns.o
+CC	libavformat/sdp.o
+CC	libavformat/sdr2.o
+CC	libavformat/sdsdec.o
+CC	libavformat/sdxdec.o
+CC	libavformat/seek.o
+CC	libavformat/segafilm.o
+CC	libavformat/segafilmenc.o
+CC	libavformat/segment.o
+CC	libavformat/serdec.o
+CC	libavformat/sga.o
+CC	libavformat/shortendec.o
+CC	libavformat/sierravmd.o
+CC	libavformat/siff.o
+CC	libavformat/smacker.o
+CC	libavformat/smjpeg.o
+CC	libavformat/smjpegdec.o
+CC	libavformat/smjpegenc.o
+CC	libavformat/smoothstreamingenc.o
+CC	libavformat/smush.o
+CC	libavformat/sol.o
+CC	libavformat/soxdec.o
+CC	libavformat/soxenc.o
+CC	libavformat/spdif.o
+CC	libavformat/spdifdec.o
+CC	libavformat/spdifenc.o
+CC	libavformat/srtdec.o
+CC	libavformat/srtenc.o
+CC	libavformat/srtp.o
+CC	libavformat/srtpproto.o
+CC	libavformat/stldec.o
+libavformat/rtsp.c: In function 'ff_rtsp_make_setup_request':
+libavformat/rtsp.c:1735:30: warning: '%s' directive output may be truncated writing up to 4095 bytes into a region of size 4085 [-Wformat-truncation=]
+ 1735 |                  "Transport: %s\r\n",
+      |                              ^~
+ 1736 |                  transport);
+      |                  ~~~~~~~~~    
+libavformat/rtsp.c:1734:9: note: 'snprintf' output between 14 and 4109 bytes into a destination of size 4096
+ 1734 |         snprintf(cmd, sizeof(cmd),
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1735 |                  "Transport: %s\r\n",
+      |                  ~~~~~~~~~~~~~~~~~~~~
+ 1736 |                  transport);
+      |                  ~~~~~~~~~~
+CC	libavformat/subtitles.o
+CC	libavformat/subviewer1dec.o
+CC	libavformat/subfile.o
+CC	libavformat/subviewerdec.o
+CC	libavformat/supdec.o
+CC	libavformat/supenc.o
+CC	libavformat/svag.o
+CC	libavformat/svs.o
+CC	libavformat/swf.o
+CC	libavformat/swfdec.o
+CC	libavformat/swfenc.o
+CC	libavformat/takdec.o
+CC	libavformat/tcp.o
+CC	libavformat/tedcaptionsdec.o
+CC	libavformat/tee.o
+CC	libavformat/tee_common.o
+CC	libavformat/thp.o
+CC	libavformat/tiertexseq.o
+CC	libavformat/tls.o
+libavformat/smoothstreamingenc.c: In function 'ism_flush':
+libavformat/smoothstreamingenc.c:512:49: warning: '/temp' directive output may be truncated writing 5 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+  512 |         snprintf(filename, sizeof(filename), "%s/temp", os->dirname);
+      |                                                 ^~~~~
+libavformat/smoothstreamingenc.c:512:9: note: 'snprintf' output between 6 and 1029 bytes into a destination of size 1024
+  512 |         snprintf(filename, sizeof(filename), "%s/temp", os->dirname);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavformat/smoothstreamingenc.c:540:53: warning: '/temp' directive output may be truncated writing 5 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+  540 |             snprintf(filename, sizeof(filename), "%s/temp", os->dirname);
+      |                                                     ^~~~~
+libavformat/smoothstreamingenc.c:540:13: note: 'snprintf' output between 6 and 1029 bytes into a destination of size 1024
+  540 |             snprintf(filename, sizeof(filename), "%s/temp", os->dirname);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavformat/smoothstreamingenc.c:547:63: warning: '/FragmentInfo(' directive output may be truncated writing 14 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+  547 |         snprintf(header_filename, sizeof(header_filename), "%s/FragmentInfo(%s=%"PRIu64")", os->dirname, os->stream_type_tag, start_ts);
+      |                                                               ^~~~~~~~~~~~~~
+libavformat/smoothstreamingenc.c:547:9: note: 'snprintf' output 18 or more bytes (assuming 1041) into a destination of size 1024
+  547 |         snprintf(header_filename, sizeof(header_filename), "%s/FragmentInfo(%s=%"PRIu64")", os->dirname, os->stream_type_tag, start_ts);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavformat/smoothstreamingenc.c:548:63: warning: '/Fragments(' directive output may be truncated writing 11 bytes into a region of size between 1 and 1024 [-Wformat-truncation=]
+  548 |         snprintf(target_filename, sizeof(target_filename), "%s/Fragments(%s=%"PRIu64")", os->dirname, os->stream_type_tag, start_ts);
+      |                                                               ^~~~~~~~~~~
+libavformat/smoothstreamingenc.c:548:9: note: 'snprintf' output 15 or more bytes (assuming 1038) into a destination of size 1024
+  548 |         snprintf(target_filename, sizeof(target_filename), "%s/Fragments(%s=%"PRIu64")", os->dirname, os->stream_type_tag, start_ts);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CC	libavformat/tls_schannel.o
+CC	libavformat/tmv.o
+CC	libavformat/tta.o
+CC	libavformat/ttaenc.o
+CC	libavformat/ttmlenc.o
+CC	libavformat/tty.o
+CC	libavformat/txd.o
+CC	libavformat/ty.o
+CC	libavformat/udp.o
+CC	libavformat/uncodedframecrcenc.o
+CC	libavformat/url.o
+CC	libavformat/usmdec.o
+CC	libavformat/vag.o
+CC	libavformat/utils.o
+CC	libavformat/vc1dec.o
+CC	libavformat/vc1test.o
+CC	libavformat/vc1testenc.o
+CC	libavformat/vividas.o
+CC	libavformat/version.o
+CC	libavformat/vivo.o
+CC	libavformat/voc.o
+CC	libavformat/vocdec.o
+CC	libavformat/voc_packet.o
+CC	libavformat/vocenc.o
+CC	libavformat/vorbiscomment.o
+CC	libavformat/vpcc.o
+CC	libavformat/vpk.o
+CC	libavformat/vplayerdec.o
+CC	libavformat/vqf.o
+CC	libavformat/vvc.o
+CC	libavformat/vvcdec.o
+CC	libavformat/wady.o
+CC	libavformat/wavarc.o
+CC	libavformat/wavdec.o
+CC	libavformat/wavenc.o
+CC	libavformat/wc3movie.o
+CC	libavformat/webm_chunk.o
+CC	libavformat/webmdashenc.o
+CC	libavformat/webpenc.o
+CC	libavformat/webvttdec.o
+CC	libavformat/webvttenc.o
+CC	libavformat/westwood_aud.o
+CC	libavformat/westwood_audenc.o
+CC	libavformat/whip.o
+CC	libavformat/westwood_vqa.o
+CC	libavformat/wsddec.o
+CC	libavformat/wtv_common.o
+CC	libavformat/wtvdec.o
+CC	libavformat/wtvenc.o
+CC	libavformat/wv.o
+CC	libavformat/wvdec.o
+CC	libavformat/wvedec.o
+CC	libavformat/wvenc.o
+CC	libavformat/xa.o
+CC	libavformat/xmd.o
+CC	libavformat/xmv.o
+CC	libavformat/xvag.o
+CC	libavformat/xwma.o
+CC	libavformat/yop.o
+CC	libavformat/yuv4mpegdec.o
+CC	libavformat/yuv4mpegenc.o
+WINDRES	libavformat/avformatres.o
+CC	libavformat/jpegxl_parse.o
+CC	libavformat/rangecoder_dec.o
+CC	libavformat/to_upper4.o
+CC	libavcodec/012v.o
+CC	libavcodec/4xm.o
+CC	libavcodec/8bps.o
+CC	libavcodec/8svx.o
+CC	libavcodec/a64multienc.o
+CC	libavcodec/aac/aacdec.o
+CC	libavcodec/aac/aacdec_ac.o
+CC	libavcodec/aac/aacdec_fixed.o
+CC	libavcodec/aac/aacdec_float.o
+CC	libavcodec/aac/aacdec_lpd.o
+CC	libavcodec/aac/aacdec_tab.o
+CC	libavcodec/aac/aacdec_usac.o
+CC	libavcodec/aac/aacdec_usac_mps212.o
+CC	libavcodec/aac_ac3_parser.o
+CC	libavcodec/aac_parser.o
+CC	libavcodec/aaccoder.o
+CC	libavcodec/aacenc.o
+CC	libavcodec/aacenc_is.o
+CC	libavcodec/aacps_common.o
+CC	libavcodec/aacenc_tns.o
+CC	libavcodec/aacps_fixed.o
+CC	libavcodec/aacps_float.o
+CC	libavcodec/aacpsdsp_fixed.o
+CC	libavcodec/aacpsdsp_float.o
+CC	libavcodec/aacpsy.o
+CC	libavcodec/aacsbr.o
+CC	libavcodec/aacsbr_fixed.o
+CC	libavcodec/aactab.o
+CC	libavcodec/aasc.o
+CC	libavcodec/ac3.o
+CC	libavcodec/ac3_parser.o
+CC	libavcodec/ac3dec_data.o
+CC	libavcodec/ac3dec_fixed.o
+CC	libavcodec/ac3dec_float.o
+CC	libavcodec/ac3dsp.o
+CC	libavcodec/ac3enc.o
+CC	libavcodec/ac3enc_fixed.o
+CC	libavcodec/ac3enc_float.o
+CC	libavcodec/acelp_filters.o
+CC	libavcodec/acelp_pitch_delay.o
+CC	libavcodec/acelp_vectors.o
+CC	libavcodec/adpcm.o
+CC	libavcodec/adpcmenc.o
+CC	libavcodec/adts_header.o
+CC	libavcodec/adx.o
+CC	libavcodec/adx_parser.o
+CC	libavcodec/adts_parser.o
+In file included from libavcodec/aacsbr.c:383:
+libavcodec/aacsbr_template.c: In function 'read_sbr_grid':
+libavcodec/aacsbr_template.c:729:57: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  729 |             ch_data->t_env[ch_data->bs_num_env - 1 - i] =
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  730 |                 ch_data->t_env[ch_data->bs_num_env - i] - 2 * get_bits(gb, 2) - 2;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from libavcodec/aacsbr.c:31:
+libavcodec/sbr.h:106:24: note: at offset [2147483649, 4294967295] into destination object 't_env' of size 9
+  106 |     uint8_t            t_env[9];
+      |                        ^~~~~
+libavcodec/aacsbr_template.c:729:57: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  729 |             ch_data->t_env[ch_data->bs_num_env - 1 - i] =
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  730 |                 ch_data->t_env[ch_data->bs_num_env - i] - 2 * get_bits(gb, 2) - 2;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/sbr.h:106:24: note: at offset [2147483649, 4294967294] into destination object 't_env' of size 9
+  106 |     uint8_t            t_env[9];
+      |                        ^~~~~
+libavcodec/aacsbr_template.c:729:57: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  729 |             ch_data->t_env[ch_data->bs_num_env - 1 - i] =
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  730 |                 ch_data->t_env[ch_data->bs_num_env - i] - 2 * get_bits(gb, 2) - 2;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/sbr.h:106:24: note: at offset [2147483649, 4294967293] into destination object 't_env' of size 9
+  106 |     uint8_t            t_env[9];
+      |                        ^~~~~
+libavcodec/aacsbr_template.c:729:57: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  729 |             ch_data->t_env[ch_data->bs_num_env - 1 - i] =
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  730 |                 ch_data->t_env[ch_data->bs_num_env - i] - 2 * get_bits(gb, 2) - 2;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/sbr.h:106:24: note: at offset [2147483649, 4294967292] into destination object 't_env' of size 9
+  106 |     uint8_t            t_env[9];
+      |                        ^~~~~
+CC	libavcodec/adxdec.o
+CC	libavcodec/adxenc.o
+CC	libavcodec/aic.o
+In file included from libavcodec/aacsbr_fixed.c:610:
+libavcodec/aacsbr_template.c: In function 'read_sbr_grid':
+libavcodec/aacsbr_template.c:729:57: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  729 |             ch_data->t_env[ch_data->bs_num_env - 1 - i] =
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  730 |                 ch_data->t_env[ch_data->bs_num_env - i] - 2 * get_bits(gb, 2) - 2;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from libavcodec/aacsbr_fixed.c:60:
+libavcodec/sbr.h:106:24: note: at offset [-2147483647, -1] into destination object 't_env' of size 9
+  106 |     uint8_t            t_env[9];
+      |                        ^~~~~
+libavcodec/aacsbr_template.c:729:57: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  729 |             ch_data->t_env[ch_data->bs_num_env - 1 - i] =
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  730 |                 ch_data->t_env[ch_data->bs_num_env - i] - 2 * get_bits(gb, 2) - 2;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/sbr.h:106:24: note: at offset [-2147483647, -2] into destination object 't_env' of size 9
+  106 |     uint8_t            t_env[9];
+      |                        ^~~~~
+libavcodec/aacsbr_template.c:729:57: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  729 |             ch_data->t_env[ch_data->bs_num_env - 1 - i] =
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  730 |                 ch_data->t_env[ch_data->bs_num_env - i] - 2 * get_bits(gb, 2) - 2;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/sbr.h:106:24: note: at offset [-2147483647, -3] into destination object 't_env' of size 9
+  106 |     uint8_t            t_env[9];
+      |                        ^~~~~
+libavcodec/aacsbr_template.c:729:57: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  729 |             ch_data->t_env[ch_data->bs_num_env - 1 - i] =
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  730 |                 ch_data->t_env[ch_data->bs_num_env - i] - 2 * get_bits(gb, 2) - 2;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/sbr.h:106:24: note: at offset [-2147483647, -4] into destination object 't_env' of size 9
+  106 |     uint8_t            t_env[9];
+      |                        ^~~~~
+CC	libavcodec/agm.o
+CC	libavcodec/alac.o
+CC	libavcodec/ahx_parser.o
+CC	libavcodec/alacenc.o
+CC	libavcodec/alacdsp.o
+CC	libavcodec/aliaspixdec.o
+CC	libavcodec/aliaspixenc.o
+CC	libavcodec/allcodecs.o
+CC	libavcodec/alsdec.o
+CC	libavcodec/amrwbdec.o
+CC	libavcodec/amr_parser.o
+CC	libavcodec/amrnbdec.o
+CC	libavcodec/anm.o
+CC	libavcodec/ansi.o
+CC	libavcodec/aom_film_grain.o
+CC	libavcodec/apac.o
+STRIP	libavutil/x86/tx_float.o
+CC	libavcodec/apedec.o
+CC	libavcodec/aptx.o
+CC	libavcodec/aptxenc.o
+CC	libavcodec/aptxdec.o
+CC	libavcodec/apv_decode.o
+CC	libavcodec/apv_dsp.o
+CC	libavcodec/apv_entropy.o
+CC	libavcodec/apv_parser.o
+CC	libavcodec/ass.o
+CC	libavcodec/assdec.o
+CC	libavcodec/arbc.o
+CC	libavcodec/argo.o
+CC	libavcodec/assenc.o
+CC	libavcodec/asv.o
+CC	libavcodec/asvdec.o
+CC	libavcodec/asvenc.o
+CC	libavcodec/atrac.o
+CC	libavcodec/atrac3.o
+CC	libavcodec/atrac3plus.o
+CC	libavcodec/atrac1.o
+CC	libavcodec/atrac3plusdec.o
+CC	libavcodec/atrac3plusdsp.o
+CC	libavcodec/atrac9dec.o
+CC	libavcodec/atsc_a53.o
+CC	libavcodec/audio_frame_queue.o
+CC	libavcodec/audiodsp.o
+CC	libavcodec/aura.o
+CC	libavcodec/av1_parse.o
+CC	libavcodec/av1_parser.o
+CC	libavcodec/av1dec.o
+CC	libavcodec/avcodec.o
+CC	libavcodec/avdct.o
+CC	libavcodec/avrndec.o
+CC	libavcodec/avs.o
+CC	libavcodec/avs2_parser.o
+CC	libavcodec/avs3_parser.o
+CC	libavcodec/avuidec.o
+CC	libavcodec/avuienc.o
+CC	libavcodec/bethsoftvideo.o
+CC	libavcodec/bfi.o
+CC	libavcodec/bgmc.o
+CC	libavcodec/bink.o
+CC	libavcodec/binkaudio.o
+CC	libavcodec/bintext.o
+CC	libavcodec/bitstream.o
+CC	libavcodec/bitpacked_enc.o
+CC	libavcodec/bitstream_filters.o
+CC	libavcodec/bitpacked_dec.o
+CC	libavcodec/bmp.o
+CC	libavcodec/blockdsp.o
+CC	libavcodec/bmp_parser.o
+CC	libavcodec/bmpenc.o
+CC	libavcodec/bmvaudio.o
+CC	libavcodec/bonk.o
+CC	libavcodec/bmvvideo.o
+CC	libavcodec/brenderpix.o
+CC	libavcodec/bsf.o
+CC	libavcodec/bsf/aac_adtstoasc.o
+CC	libavcodec/bsf/ahx_to_mp2.o
+CC	libavcodec/bsf/apv_metadata.o
+CC	libavcodec/bsf/av1_frame_split.o
+CC	libavcodec/bsf/av1_frame_merge.o
+CC	libavcodec/bsf/chomp.o
+CC	libavcodec/bsf/av1_metadata.o
+CC	libavcodec/bsf/dca_core.o
+CC	libavcodec/bsf/dovi_rpu.o
+CC	libavcodec/bsf/dts2pts.o
+CC	libavcodec/bsf/dump_extradata.o
+CC	libavcodec/bsf/dv_error_marker.o
+CC	libavcodec/bsf/eac3_core.o
+CC	libavcodec/bsf/eia608_to_smpte436m.o
+CC	libavcodec/bsf/evc_frame_merge.o
+CC	libavcodec/bsf/extract_extradata.o
+CC	libavcodec/bsf/h264_metadata.o
+CC	libavcodec/bsf/h264_mp4toannexb.o
+CC	libavcodec/bsf/filter_units.o
+CC	libavcodec/bsf/h264_redundant_pps.o
+CC	libavcodec/bsf/h266_metadata.o
+CC	libavcodec/bsf/h265_metadata.o
+CC	libavcodec/bsf/hevc_mp4toannexb.o
+CC	libavcodec/bsf/hapqa_extract.o
+CC	libavcodec/bsf/media100_to_mjpegb.o
+CC	libavcodec/bsf/imx_dump_header.o
+CC	libavcodec/bsf/mjpeg2jpeg.o
+CC	libavcodec/bsf/mjpega_dump_header.o
+CC	libavcodec/bsf/movsub.o
+CC	libavcodec/bsf/mpeg2_metadata.o
+CC	libavcodec/bsf/mpeg4_unpack_bframes.o
+CC	libavcodec/bsf/noise.o
+CC	libavcodec/bsf/null.o
+CC	libavcodec/bsf/opus_metadata.o
+CC	libavcodec/bsf/pcm_rechunk.o
+CC	libavcodec/bsf/pgs_frame_merge.o
+CC	libavcodec/bsf/prores_metadata.o
+CC	libavcodec/bsf/remove_extradata.o
+CC	libavcodec/bsf/setts.o
+CC	libavcodec/bsf/showinfo.o
+CC	libavcodec/bsf/smpte436m_to_eia608.o
+CC	libavcodec/bsf/trace_headers.o
+CC	libavcodec/bsf/truehd_core.o
+CC	libavcodec/bsf/vp9_metadata.o
+CC	libavcodec/bsf/vp9_raw_reorder.o
+CC	libavcodec/bsf/vp9_superframe.o
+CC	libavcodec/bsf/vp9_superframe_split.o
+CC	libavcodec/bsf/vvc_mp4toannexb.o
+CC	libavcodec/bswapdsp.o
+CC	libavcodec/c93.o
+CC	libavcodec/cabac.o
+CC	libavcodec/canopus.o
+CC	libavcodec/cavs.o
+CC	libavcodec/cavs_parser.o
+CC	libavcodec/cavsdata.o
+CC	libavcodec/cavsdec.o
+CC	libavcodec/cavsdsp.o
+CC	libavcodec/cbrt_data.o
+CC	libavcodec/cbrt_data_fixed.o
+CC	libavcodec/cbrt_tablegen_common.o
+CC	libavcodec/cbs.o
+CC	libavcodec/cbs_apv.o
+CC	libavcodec/cbs_av1.o
+CC	libavcodec/cbs_h2645.o
+CC	libavcodec/cbs_bsf.o
+CC	libavcodec/cbs_mpeg2.o
+CC	libavcodec/cbs_sei.o
+CC	libavcodec/cbs_vp8.o
+CC	libavcodec/cbs_vp9.o
+CC	libavcodec/ccaption_dec.o
+CC	libavcodec/cdgraphics.o
+CC	libavcodec/cdxl.o
+CC	libavcodec/cdtoons.o
+CC	libavcodec/celp_filters.o
+CC	libavcodec/cfhd.o
+CC	libavcodec/cfhddata.o
+CC	libavcodec/celp_math.o
+CC	libavcodec/cfhddsp.o
+CC	libavcodec/cfhdenc.o
+CC	libavcodec/cfhdencdsp.o
+CC	libavcodec/cinepak.o
+CC	libavcodec/cinepakenc.o
+CC	libavcodec/clearvideo.o
+CC	libavcodec/cljrdec.o
+CC	libavcodec/cljrenc.o
+CC	libavcodec/cllc.o
+CC	libavcodec/cngdec.o
+CC	libavcodec/codec_desc.o
+CC	libavcodec/cngenc.o
+CC	libavcodec/codec_par.o
+CC	libavcodec/cook.o
+CC	libavcodec/cook_parser.o
+CC	libavcodec/cpia.o
+CC	libavcodec/cri.o
+CC	libavcodec/cri_parser.o
+CC	libavcodec/cscd.o
+CC	libavcodec/d3d11va.o
+CC	libavcodec/cyuv.o
+CC	libavcodec/d3d12va_av1.o
+CC	libavcodec/d3d12va_decode.o
+CC	libavcodec/d3d12va_encode.o
+CC	libavcodec/d3d12va_encode_av1.o
+CC	libavcodec/d3d12va_encode_h264.o
+CC	libavcodec/d3d12va_encode_hevc.o
+CC	libavcodec/d3d12va_h264.o
+CC	libavcodec/d3d12va_hevc.o
+CC	libavcodec/d3d12va_mpeg2.o
+CC	libavcodec/d3d12va_vc1.o
+CC	libavcodec/d3d12va_vp9.o
+CC	libavcodec/dca.o
+CC	libavcodec/dca_core.o
+CC	libavcodec/dca_exss.o
+CC	libavcodec/dca_lbr.o
+CC	libavcodec/dca_parser.o
+CC	libavcodec/dcaadpcm.o
+CC	libavcodec/dca_xll.o
+CC	libavcodec/dcadata.o
+CC	libavcodec/dcadct.o
+CC	libavcodec/dcadec.o
+CC	libavcodec/dcaenc.o
+CC	libavcodec/dcadsp.o
+CC	libavcodec/dct32_fixed.o
+CC	libavcodec/dct32_float.o
+CC	libavcodec/dds.o
+CC	libavcodec/dfa.o
+CC	libavcodec/decode.o
+CC	libavcodec/dfpwmdec.o
+CC	libavcodec/dfpwmenc.o
+CC	libavcodec/dirac.o
+CC	libavcodec/dirac_arith.o
+CC	libavcodec/dirac_dwt.o
+CC	libavcodec/dirac_parser.o
+CC	libavcodec/diracdec.o
+CC	libavcodec/dirac_vlc.o
+CC	libavcodec/diracdsp.o
+CC	libavcodec/dnxhd_parser.o
+CC	libavcodec/dnxhddata.o
+CC	libavcodec/dnxhddec.o
+CC	libavcodec/dnxuc_parser.o
+CC	libavcodec/dnxhdenc.o
+CC	libavcodec/dolby_e.o
+CC	libavcodec/dolby_e_parse.o
+CC	libavcodec/dolby_e_parser.o
+CC	libavcodec/dovi_rpu.o
+CC	libavcodec/dovi_rpudec.o
+CC	libavcodec/dovi_rpuenc.o
+CC	libavcodec/dpcm.o
+CC	libavcodec/dpx.o
+CC	libavcodec/dpx_parser.o
+CC	libavcodec/dpxenc.o
+CC	libavcodec/dsd.o
+CC	libavcodec/dsddec.o
+CC	libavcodec/dsicinaudio.o
+CC	libavcodec/dss_sp.o
+CC	libavcodec/dsicinvideo.o
+CC	libavcodec/dstdec.o
+CC	libavcodec/dv_profile.o
+CC	libavcodec/dvaudio_parser.o
+CC	libavcodec/dvaudiodec.o
+CC	libavcodec/dvbsubdec.o
+CC	libavcodec/dvbsub_parser.o
+CC	libavcodec/dvbsubenc.o
+CC	libavcodec/dvdec.o
+CC	libavcodec/dvd_nav_parser.o
+CC	libavcodec/dvdsub_parser.o
+CC	libavcodec/dvdsubdec.o
+CC	libavcodec/dvdsubenc.o
+CC	libavcodec/dvenc.o
+CC	libavcodec/dxa.o
+CC	libavcodec/dxtory.o
+CC	libavcodec/dxv.o
+CC	libavcodec/dxva2.o
+CC	libavcodec/dxva2_av1.o
+CC	libavcodec/dxva2_h264.o
+CC	libavcodec/dxva2_hevc.o
+CC	libavcodec/dxva2_mpeg2.o
+CC	libavcodec/dxva2_vc1.o
+CC	libavcodec/dxva2_vp9.o
+CC	libavcodec/dxvenc.o
+CC	libavcodec/dynamic_hdr_vivid.o
+CC	libavcodec/eacmv.o
+CC	libavcodec/eac3enc.o
+CC	libavcodec/eaidct.o
+CC	libavcodec/eamad.o
+CC	libavcodec/eatgq.o
+CC	libavcodec/eatgv.o
+CC	libavcodec/eatqi.o
+CC	libavcodec/elbg.o
+CC	libavcodec/elsdec.o
+CC	libavcodec/encode.o
+CC	libavcodec/error_resilience.o
+CC	libavcodec/escape124.o
+CC	libavcodec/escape130.o
+CC	libavcodec/evc_parse.o
+CC	libavcodec/evc_parser.o
+CC	libavcodec/evc_ps.o
+CC	libavcodec/evrcdec.o
+CC	libavcodec/executor.o
+CC	libavcodec/exif.o
+CC	libavcodec/exr.o
+CC	libavcodec/exrdsp.o
+CC	libavcodec/faandct.o
+CC	libavcodec/exrenc.o
+CC	libavcodec/faanidct.o
+CC	libavcodec/fastaudio.o
+CC	libavcodec/faxcompr.o
+CC	libavcodec/fdctdsp.o
+CC	libavcodec/ffv1.o
+CC	libavcodec/ffv1_parser.o
+CC	libavcodec/ffv1dec.o
+CC	libavcodec/ffwavesynth.o
+CC	libavcodec/ffv1_parse.o
+CC	libavcodec/fic.o
+CC	libavcodec/ffv1enc.o
+CC	libavcodec/fitsdec.o
+CC	libavcodec/fitsenc.o
+CC	libavcodec/flac_parser.o
+CC	libavcodec/flacenc.o
+CC	libavcodec/flac.o
+CC	libavcodec/flacdsp.o
+CC	libavcodec/flacdec.o
+CC	libavcodec/flashsv.o
+CC	libavcodec/flashsvenc.o
+CC	libavcodec/flicvideo.o
+CC	libavcodec/flashsv2enc.o
+CC	libavcodec/flacencdsp.o
+CC	libavcodec/flvdec.o
+CC	libavcodec/flvenc.o
+CC	libavcodec/fmtconvert.o
+CC	libavcodec/fmvc.o
+CC	libavcodec/frame_thread_encoder.o
+CC	libavcodec/fraps.o
+CC	libavcodec/frwu.o
+CC	libavcodec/ftr_parser.o
+CC	libavcodec/ftr.o
+CC	libavcodec/g2meet.o
+CC	libavcodec/g722dec.o
+CC	libavcodec/g722dsp.o
+CC	libavcodec/g722.o
+CC	libavcodec/g723_1.o
+CC	libavcodec/g722enc.o
+CC	libavcodec/g723_1_parser.o
+CC	libavcodec/g723_1enc.o
+CC	libavcodec/g726.o
+CC	libavcodec/g728dec.o
+CC	libavcodec/g723_1dec.o
+CC	libavcodec/g729_parser.o
+CC	libavcodec/g729dec.o
+CC	libavcodec/g729postfilter.o
+CC	libavcodec/gdv.o
+CC	libavcodec/gemdec.o
+CC	libavcodec/get_buffer.o
+CC	libavcodec/gif_parser.o
+CC	libavcodec/gifdec.o
+CC	libavcodec/gif.o
+CC	libavcodec/gsm_parser.o
+CC	libavcodec/gsmdec.o
+CC	libavcodec/h261.o
+CC	libavcodec/h261_parser.o
+CC	libavcodec/h261enc.o
+CC	libavcodec/h261data.o
+CC	libavcodec/h263.o
+CC	libavcodec/h261dec.o
+CC	libavcodec/h263dec.o
+CC	libavcodec/h263_parser.o
+CC	libavcodec/h2645_parse.o
+CC	libavcodec/h263dsp.o
+CC	libavcodec/h2645_sei.o
+CC	libavcodec/h2645_vui.o
+CC	libavcodec/h264_cabac.o
+CC	libavcodec/h264_cavlc.o
+CC	libavcodec/h264_direct.o
+CC	libavcodec/h264_mb.o
+CC	libavcodec/h264_loopfilter.o
+CC	libavcodec/h264_parser.o
+CC	libavcodec/h264_parse.o
+CC	libavcodec/h264_picture.o
+CC	libavcodec/h264_ps.o
+CC	libavcodec/h264_refs.o
+CC	libavcodec/h264_sei.o
+CC	libavcodec/h264_slice.o
+CC	libavcodec/h264chroma.o
+CC	libavcodec/h264data.o
+CC	libavcodec/h264dec.o
+CC	libavcodec/h264dsp.o
+CC	libavcodec/h264idct.o
+CC	libavcodec/h264pred.o
+CC	libavcodec/h264qpel.o
+CC	libavcodec/h265_profile_level.o
+CC	libavcodec/h274.o
+CC	libavcodec/hap.o
+CC	libavcodec/hcadec.o
+CC	libavcodec/hapdec.o
+CC	libavcodec/hcom.o
+CC	libavcodec/hdr_parser.o
+CC	libavcodec/hdrdec.o
+CC	libavcodec/hdrenc.o
+CC	libavcodec/hevc/cabac.o
+CC	libavcodec/hevc/dsp.o
+CC	libavcodec/hevc/filter.o
+CC	libavcodec/hevc/hevcdec.o
+CC	libavcodec/hevc/mvs.o
+CC	libavcodec/hevc/parse.o
+CC	libavcodec/hevc/parser.o
+CC	libavcodec/hevc/pred.o
+CC	libavcodec/hevc/refs.o
+CC	libavcodec/hevc/sei.o
+CC	libavcodec/hevc/ps.o
+CC	libavcodec/hnm4video.o
+CC	libavcodec/hpeldsp.o
+CC	libavcodec/hq_hqadsp.o
+CC	libavcodec/hq_hqa.o
+CC	libavcodec/hqx.o
+CC	libavcodec/hqxdsp.o
+CC	libavcodec/htmlsubtitles.o
+CC	libavcodec/huffyuv.o
+CC	libavcodec/huffyuvdec.o
+CC	libavcodec/huffyuvdsp.o
+CC	libavcodec/huffyuvenc.o
+CC	libavcodec/huffyuvencdsp.o
+CC	libavcodec/hw_base_encode.o
+CC	libavcodec/hw_base_encode_h264.o
+CC	libavcodec/hw_base_encode_h265.o
+CC	libavcodec/idcinvideo.o
+CC	libavcodec/idctdsp.o
+CC	libavcodec/iff.o
+CC	libavcodec/ilbcdec.o
+CC	libavcodec/imc.o
+CC	libavcodec/imgconvert.o
+CC	libavcodec/imm4.o
+CC	libavcodec/imm5.o
+CC	libavcodec/imx.o
+CC	libavcodec/indeo2.o
+CC	libavcodec/indeo3.o
+CC	libavcodec/indeo4.o
+CC	libavcodec/indeo5.o
+CC	libavcodec/intelh263dec.o
+CC	libavcodec/interplayacm.o
+CC	libavcodec/interplayvideo.o
+CC	libavcodec/intrax8.o
+CC	libavcodec/intrax8dsp.o
+CC	libavcodec/ipu_parser.o
+CC	libavcodec/ituh263dec.o
+CC	libavcodec/ituh263enc.o
+CC	libavcodec/ivi.o
+CC	libavcodec/ivi_dsp.o
+CC	libavcodec/j2kenc.o
+CC	libavcodec/jacosubdec.o
+CC	libavcodec/jfdctint.o
+CC	libavcodec/jni.o
+CC	libavcodec/jpeg2000.o
+CC	libavcodec/jpeg2000_parser.o
+CC	libavcodec/jpeg2000dec.o
+CC	libavcodec/jpeg2000dsp.o
+CC	libavcodec/jpeg2000htdec.o
+CC	libavcodec/jpegls.o
+CC	libavcodec/jpeglsdec.o
+CC	libavcodec/jpeglsenc.o
+CC	libavcodec/jpegxl_parse.o
+CC	libavcodec/jpegxl_parser.o
+CC	libavcodec/jrevdct.o
+CC	libavcodec/jpegxs_parser.o
+CC	libavcodec/jvdec.o
+CC	libavcodec/kgv1dec.o
+CC	libavcodec/kbdwin.o
+CC	libavcodec/kmvc.o
+CC	libavcodec/lagarith.o
+CC	libavcodec/lagarithrac.o
+CC	libavcodec/lcldec.o
+CC	libavcodec/latm_parser.o
+CC	libavcodec/lclenc.o
+CC	libavcodec/leaddec.o
+CC	libavcodec/ljpegenc.o
+CC	libavcodec/loco.o
+CC	libavcodec/lossless_audiodsp.o
+CC	libavcodec/lossless_videodsp.o
+CC	libavcodec/lossless_videoencdsp.o
+CC	libavcodec/lpc.o
+CC	libavcodec/lscrdec.o
+CC	libavcodec/lsp.o
+CC	libavcodec/lzf.o
+CC	libavcodec/lzw.o
+CC	libavcodec/lzwenc.o
+CC	libavcodec/mace.o
+CC	libavcodec/m101.o
+CC	libavcodec/magicyuv.o
+CC	libavcodec/magicyuvenc.o
+CC	libavcodec/mathtables.o
+CC	libavcodec/mdec.o
+CC	libavcodec/me_cmp.o
+CC	libavcodec/mediacodec.o
+CC	libavcodec/metasound.o
+CC	libavcodec/mf_utils.o
+CC	libavcodec/mfenc.o
+CC	libavcodec/microdvddec.o
+CC	libavcodec/midivid.o
+CC	libavcodec/mimic.o
+CC	libavcodec/misc4.o
+CC	libavcodec/misc4_parser.o
+CC	libavcodec/mjpeg_parser.o
+CC	libavcodec/mjpegdec.o
+CC	libavcodec/mjpegbdec.o
+CC	libavcodec/mjpegdec_common.o
+CC	libavcodec/mjpegenc.o
+CC	libavcodec/mjpegenc_common.o
+CC	libavcodec/mjpegenc_huffman.o
+CC	libavcodec/mlp.o
+CC	libavcodec/mlp_parse.o
+CC	libavcodec/mlp_parser.o
+CC	libavcodec/mlpdec.o
+CC	libavcodec/mlpdsp.o
+CC	libavcodec/mlpenc.o
+CC	libavcodec/mlz.o
+CC	libavcodec/mmvideo.o
+CC	libavcodec/mobiclip.o
+CC	libavcodec/motionpixels.o
+CC	libavcodec/motion_est.o
+CC	libavcodec/movtextdec.o
+CC	libavcodec/movtextenc.o
+CC	libavcodec/mpc.o
+CC	libavcodec/mpc7.o
+CC	libavcodec/mpc8.o
+CC	libavcodec/mpeg12.o
+CC	libavcodec/mpeg12dec.o
+CC	libavcodec/mpeg12enc.o
+CC	libavcodec/mpeg4audio.o
+CC	libavcodec/mpeg4video.o
+CC	libavcodec/mpeg4videodec.o
+CC	libavcodec/mpeg4videodsp.o
+CC	libavcodec/mpeg4video_parser.o
+CC	libavcodec/mpeg4videoenc.o
+CC	libavcodec/mpeg_er.o
+CC	libavcodec/mpegaudio.o
+CC	libavcodec/mpegaudio_parser.o
+CC	libavcodec/mpegaudiodata.o
+CC	libavcodec/mpegaudiodec_common.o
+CC	libavcodec/mpegaudiodec_fixed.o
+CC	libavcodec/mpegaudiodecheader.o
+CC	libavcodec/mpegaudiodec_float.o
+CC	libavcodec/mpegaudiodsp.o
+CC	libavcodec/mpegaudiodsp_fixed.o
+CC	libavcodec/mpegaudiodsp_float.o
+CC	libavcodec/mpegaudioenc.o
+CC	libavcodec/mpegpicture.o
+CC	libavcodec/mpegutils.o
+CC	libavcodec/mpegvideo.o
+CC	libavcodec/mpegvideo_dec.o
+CC	libavcodec/mpegvideo_enc.o
+CC	libavcodec/mpegvideo_motion.o
+CC	libavcodec/mpegvideo_parser.o
+CC	libavcodec/mpegvideo_unquantize.o
+CC	libavcodec/mpegvideoencdsp.o
+CC	libavcodec/mpl2dec.o
+CC	libavcodec/mqcenc.o
+CC	libavcodec/mscc.o
+CC	libavcodec/msmpeg4.o
+CC	libavcodec/msgsmdec.o
+CC	libavcodec/msmpeg4_vc1_data.o
+CC	libavcodec/msmpeg4dec.o
+CC	libavcodec/msmpeg4enc.o
+CC	libavcodec/msrle.o
+CC	libavcodec/msp2dec.o
+CC	libavcodec/msrledec.o
+CC	libavcodec/msrleenc.o
+CC	libavcodec/mss1.o
+CC	libavcodec/mss12.o
+CC	libavcodec/mss2.o
+CC	libavcodec/mss2dsp.o
+CC	libavcodec/mss3.o
+CC	libavcodec/mss34dsp.o
+CC	libavcodec/mss4.o
+CC	libavcodec/msvideo1.o
+CC	libavcodec/msvideo1enc.o
+CC	libavcodec/mv30.o
+CC	libavcodec/mvcdec.o
+CC	libavcodec/mvha.o
+CC	libavcodec/mwsc.o
+CC	libavcodec/mxpegdec.o
+CC	libavcodec/nellymoser.o
+CC	libavcodec/nellymoserdec.o
+CC	libavcodec/nellymoserenc.o
+CC	libavcodec/notchlc.o
+CC	libavcodec/null.o
+CC	libavcodec/nuv.o
+CC	libavcodec/on2avc.o
+CC	libavcodec/options.o
+CC	libavcodec/opus/celt.o
+CC	libavcodec/opus/dec.o
+CC	libavcodec/opus/dec_celt.o
+CC	libavcodec/opus/enc.o
+CC	libavcodec/opus/dsp.o
+CC	libavcodec/opus/enc_psy.o
+CC	libavcodec/opus/parse.o
+CC	libavcodec/opus/parser.o
+CC	libavcodec/opus/pvq.o
+CC	libavcodec/opus/rc.o
+CC	libavcodec/opus/tab.o
+CC	libavcodec/opus/silk.o
+CC	libavcodec/osq.o
+CC	libavcodec/packet.o
+CC	libavcodec/pafaudio.o
+CC	libavcodec/pafvideo.o
+CC	libavcodec/parser.o
+CC	libavcodec/pamenc.o
+CC	libavcodec/parsers.o
+CC	libavcodec/pcm-bluray.o
+CC	libavcodec/pcm-blurayenc.o
+CC	libavcodec/pcm-dvd.o
+CC	libavcodec/pcm-dvdenc.o
+CC	libavcodec/pcm.o
+CC	libavcodec/pcx.o
+CC	libavcodec/pcxenc.o
+CC	libavcodec/pdvdec.o
+CC	libavcodec/pgssubdec.o
+CC	libavcodec/pgxdec.o
+CC	libavcodec/photocd.o
+CC	libavcodec/pictordec.o
+CC	libavcodec/pixblockdsp.o
+CC	libavcodec/pixlet.o
+CC	libavcodec/pngdec.o
+CC	libavcodec/png_parser.o
+CC	libavcodec/pngdsp.o
+CC	libavcodec/pngenc.o
+CC	libavcodec/pnm.o
+CC	libavcodec/pnm_parser.o
+CC	libavcodec/pnmdec.o
+CC	libavcodec/pnmenc.o
+CC	libavcodec/profiles.o
+CC	libavcodec/prores_parser.o
+CC	libavcodec/prores_raw.o
+CC	libavcodec/prores_raw_parser.o
+CC	libavcodec/proresdsp.o
+CC	libavcodec/proresdec.o
+CC	libavcodec/proresenc_kostya.o
+CC	libavcodec/proresenc_anatoliy.o
+CC	libavcodec/prosumer.o
+CC	libavcodec/psd.o
+CC	libavcodec/psymodel.o
+CC	libavcodec/pthread.o
+CC	libavcodec/pthread_slice.o
+CC	libavcodec/pthread_frame.o
+CC	libavcodec/ptx.o
+CC	libavcodec/qcelpdec.o
+CC	libavcodec/qdm2.o
+CC	libavcodec/qdmc.o
+CC	libavcodec/qdrw.o
+CC	libavcodec/qoadec.o
+CC	libavcodec/qoi_parser.o
+CC	libavcodec/qoidec.o
+CC	libavcodec/qoienc.o
+CC	libavcodec/qpeg.o
+CC	libavcodec/qpeldsp.o
+CC	libavcodec/qsv_api.o
+CC	libavcodec/qtrle.o
+CC	libavcodec/qtrleenc.o
+CC	libavcodec/r210dec.o
+CC	libavcodec/r210enc.o
+CC	libavcodec/ra144.o
+CC	libavcodec/ra144dec.o
+CC	libavcodec/ra144enc.o
+CC	libavcodec/ra288.o
+CC	libavcodec/ralf.o
+CC	libavcodec/rangecoder.o
+CC	libavcodec/rasc.o
+CC	libavcodec/ratecontrol.o
+CC	libavcodec/raw.o
+CC	libavcodec/rawdec.o
+CC	libavcodec/rawenc.o
+CC	libavcodec/realtextdec.o
+CC	libavcodec/rka.o
+CC	libavcodec/roqaudioenc.o
+CC	libavcodec/rl2.o
+CC	libavcodec/roqvideo.o
+CC	libavcodec/roqvideodec.o
+CC	libavcodec/roqvideoenc.o
+CC	libavcodec/rpza.o
+CC	libavcodec/rpzaenc.o
+CC	libavcodec/rscc.o
+CC	libavcodec/rtjpeg.o
+CC	libavcodec/rtv1.o
+CC	libavcodec/rv10.o
+CC	libavcodec/rv10enc.o
+CC	libavcodec/rv20enc.o
+CC	libavcodec/rv30.o
+CC	libavcodec/rv30dsp.o
+CC	libavcodec/rv34.o
+CC	libavcodec/rv34_parser.o
+CC	libavcodec/rv34dsp.o
+CC	libavcodec/rv40dsp.o
+CC	libavcodec/rv40.o
+CC	libavcodec/rv60dec.o
+CC	libavcodec/rv60dsp.o
+CC	libavcodec/s302m.o
+CC	libavcodec/s302menc.o
+CC	libavcodec/samidec.o
+CC	libavcodec/sanm.o
+CC	libavcodec/sbc.o
+CC	libavcodec/sbc_parser.o
+CC	libavcodec/sbcdec.o
+CC	libavcodec/sbcdsp.o
+CC	libavcodec/sbcenc.o
+CC	libavcodec/sbrdsp.o
+CC	libavcodec/sbrdsp_fixed.o
+CC	libavcodec/scpr.o
+CC	libavcodec/screenpresso.o
+CC	libavcodec/sga.o
+CC	libavcodec/sgidec.o
+CC	libavcodec/sgienc.o
+CC	libavcodec/sgirledec.o
+CC	libavcodec/sheervideo.o
+CC	libavcodec/shorten.o
+CC	libavcodec/simple_idct.o
+CC	libavcodec/sinewin.o
+CC	libavcodec/sipr.o
+CC	libavcodec/sipr16k.o
+CC	libavcodec/sipr_parser.o
+CC	libavcodec/siren.o
+CC	libavcodec/smacker.o
+CC	libavcodec/smcenc.o
+CC	libavcodec/smc.o
+CC	libavcodec/smpte_436m.o
+CC	libavcodec/snappy.o
+CC	libavcodec/snow.o
+CC	libavcodec/snow_dwt.o
+CC	libavcodec/snowdec.o
+CC	libavcodec/snowenc.o
+CC	libavcodec/sonic.o
+CC	libavcodec/speedhqdec.o
+CC	libavcodec/sp5xdec.o
+CC	libavcodec/speedhqenc.o
+CC	libavcodec/speexdec.o
+CC	libavcodec/srtdec.o
+CC	libavcodec/srtenc.o
+CC	libavcodec/startcode.o
+CC	libavcodec/subviewerdec.o
+CC	libavcodec/sunrast.o
+CC	libavcodec/sunrastenc.o
+CC	libavcodec/svq1.o
+CC	libavcodec/svq1dec.o
+CC	libavcodec/svq1enc.o
+CC	libavcodec/svq3.o
+CC	libavcodec/synth_filter.o
+CC	libavcodec/tak.o
+CC	libavcodec/tak_parser.o
+CC	libavcodec/takdec.o
+CC	libavcodec/takdsp.o
+CC	libavcodec/targa.o
+CC	libavcodec/targa_y216dec.o
+CC	libavcodec/targaenc.o
+CC	libavcodec/tdsc.o
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:750:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 15 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 81 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:750:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 97 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:750:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 113 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:750:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 129 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:750:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 145 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:673:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 15 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 81 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:673:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 97 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:673:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 113 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:673:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 129 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+In function 'filter_weak',
+    inlined from 'pred_angle' at libavcodec/rv60dec.c:673:13:
+libavcodec/rv60dec.c:606:16: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  606 |         dst[i] = (src[i - 1] + 2*src[i] + src[i + 1] + 2) >> 2;
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libavcodec/rv60dec.c: In function 'pred_angle':
+libavcodec/rv60dec.c:663:13: note: at offset 145 into destination object 'filtered1' of size 96
+  663 |     uint8_t filtered1[96], filtered2[96];
+      |             ^~~~~~~~~
+CC	libavcodec/textdec.o
+CC	libavcodec/texturedsp.o
+CC	libavcodec/texturedspenc.o
+CC	libavcodec/threadprogress.o
+CC	libavcodec/tiertexseqv.o
+CC	libavcodec/tiff.o
+CC	libavcodec/tiff_common.o
+CC	libavcodec/tiffenc.o
+CC	libavcodec/tmv.o
+CC	libavcodec/to_upper4.o
+CC	libavcodec/tpeldsp.o
+CC	libavcodec/truemotion1.o
+CC	libavcodec/truemotion2.o
+CC	libavcodec/truemotion2rt.o
+CC	libavcodec/truespeech.o
+CC	libavcodec/tscc.o
+CC	libavcodec/tscc2.o
+CC	libavcodec/tta.o
+CC	libavcodec/ttadsp.o
+CC	libavcodec/ttaenc.o
+CC	libavcodec/ttaencdsp.o
+CC	libavcodec/ttmlenc.o
+CC	libavcodec/twinvqdec.o
+CC	libavcodec/twinvq.o
+CC	libavcodec/txd.o
+CC	libavcodec/ulti.o
+CC	libavcodec/utils.o
+CC	libavcodec/utvideodec.o
+CC	libavcodec/utvideodsp.o
+CC	libavcodec/utvideoenc.o
+CC	libavcodec/v210dec.o
+CC	libavcodec/v210enc.o
+CC	libavcodec/v210x.o
+CC	libavcodec/v308dec.o
+CC	libavcodec/v308enc.o
+CC	libavcodec/v408dec.o
+CC	libavcodec/v408enc.o
+CC	libavcodec/v410dec.o
+CC	libavcodec/v410enc.o
+CC	libavcodec/vble.o
+CC	libavcodec/vb.o
+CC	libavcodec/vbndec.o
+CC	libavcodec/vbnenc.o
+CC	libavcodec/vc1.o
+CC	libavcodec/vc1_block.o
+CC	libavcodec/vc1_loopfilter.o
+CC	libavcodec/vc1_mc.o
+CC	libavcodec/vc1_parser.o
+CC	libavcodec/vc1_pred.o
+CC	libavcodec/vc1data.o
+CC	libavcodec/vc1dec.o
+CC	libavcodec/vc1dsp.o
+CC	libavcodec/vc2enc.o
+CC	libavcodec/vcr1.o
+CC	libavcodec/version.o
+CC	libavcodec/videodsp.o
+CC	libavcodec/vima.o
+CC	libavcodec/vlc.o
+CC	libavcodec/vmdaudio.o
+CC	libavcodec/vmdvideo.o
+CC	libavcodec/vmixdec.o
+CC	libavcodec/vmnc.o
+CC	libavcodec/vorbis.o
+CC	libavcodec/vorbis_data.o
+CC	libavcodec/vorbis_parser.o
+CC	libavcodec/vorbisdec.o
+In function 'add_level',
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'vlc_multi_gen' at libavcodec/vlc.c:508:5,
+    inlined from 'ff_vlc_init_multi_from_lengths' at libavcodec/vlc.c:564:11:
+libavcodec/vlc.c:443:36: warning: array subscript 3 is above array bounds of 'uint16_t[3]' {aka 'short unsigned int[3]'} [-Warray-bounds=]
+  443 |             if (is16bit) info.val16[curlevel] = sym;
+      |                          ~~~~~~~~~~^~~~~~~~~~
+In file included from libavcodec/vlc.c:39:
+libavcodec/vlc.h: In function 'ff_vlc_init_multi_from_lengths':
+libavcodec/vlc.h:59:18: note: while referencing 'val16'
+   59 |         uint16_t val16[VLC_MULTI_MAX_SYMBOLS / 2];
+      |                  ^~~~~
+In function 'add_level',
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'vlc_multi_gen' at libavcodec/vlc.c:508:5,
+    inlined from 'ff_vlc_init_multi_from_lengths' at libavcodec/vlc.c:564:11:
+libavcodec/vlc.c:443:36: warning: array subscript 4 is above array bounds of 'uint16_t[3]' {aka 'short unsigned int[3]'} [-Warray-bounds=]
+  443 |             if (is16bit) info.val16[curlevel] = sym;
+      |                          ~~~~~~~~~~^~~~~~~~~~
+libavcodec/vlc.h: In function 'ff_vlc_init_multi_from_lengths':
+libavcodec/vlc.h:59:18: note: while referencing 'val16'
+   59 |         uint16_t val16[VLC_MULTI_MAX_SYMBOLS / 2];
+      |                  ^~~~~
+In function 'add_level',
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'add_level' at libavcodec/vlc.c:457:17,
+    inlined from 'vlc_multi_gen' at libavcodec/vlc.c:508:5,
+    inlined from 'ff_vlc_init_multi_from_lengths' at libavcodec/vlc.c:564:11:
+libavcodec/vlc.c:443:36: warning: array subscript 5 is above array bounds of 'uint16_t[3]' {aka 'short unsigned int[3]'} [-Warray-bounds=]
+  443 |             if (is16bit) info.val16[curlevel] = sym;
+      |                          ~~~~~~~~~~^~~~~~~~~~
+libavcodec/vlc.h: In function 'ff_vlc_init_multi_from_lengths':
+libavcodec/vlc.h:59:18: note: while referencing 'val16'
+   59 |         uint16_t val16[VLC_MULTI_MAX_SYMBOLS / 2];
+      |                  ^~~~~
+CC	libavcodec/vorbisdsp.o
+CC	libavcodec/vorbisenc.o
+CC	libavcodec/vp3.o
+CC	libavcodec/vp3_parser.o
+CC	libavcodec/vp3dsp.o
+CC	libavcodec/vp5.o
+CC	libavcodec/vp56.o
+CC	libavcodec/vp56data.o
+CC	libavcodec/vp5dsp.o
+CC	libavcodec/vp6.o
+CC	libavcodec/vp6dsp.o
+CC	libavcodec/vp8.o
+CC	libavcodec/vp8_parser.o
+CC	libavcodec/vp8dsp.o
+CC	libavcodec/vp9.o
+CC	libavcodec/vp9_parser.o
+CC	libavcodec/vp9data.o
+CC	libavcodec/vp9block.o
+CC	libavcodec/vp9dsp_10bpp.o
+CC	libavcodec/vp9dsp.o
+CC	libavcodec/vp9dsp_12bpp.o
+CC	libavcodec/vp9dsp_8bpp.o
+CC	libavcodec/vp9lpf.o
+CC	libavcodec/vp9mvs.o
+CC	libavcodec/vp9prob.o
+CC	libavcodec/vp9recon.o
+CC	libavcodec/vpx_rac.o
+CC	libavcodec/vqavideo.o
+CC	libavcodec/vqcdec.o
+CC	libavcodec/vvc/cabac.o
+CC	libavcodec/vvc/ctu.o
+CC	libavcodec/vvc/data.o
+CC	libavcodec/vvc/dec.o
+CC	libavcodec/vvc/dsp.o
+CC	libavcodec/vvc/filter.o
+CC	libavcodec/vvc/inter.o
+CC	libavcodec/vvc/intra.o
+CC	libavcodec/vvc/intra_utils.o
+CC	libavcodec/vvc/itx_1d.o
+CC	libavcodec/vvc/mvs.o
+CC	libavcodec/vvc/ps.o
+CC	libavcodec/vvc/refs.o
+CC	libavcodec/vvc/sei.o
+CC	libavcodec/vvc/thread.o
+CC	libavcodec/vvc_parser.o
+CC	libavcodec/wavarc.o
+CC	libavcodec/wavpack.o
+CC	libavcodec/wavpackdata.o
+CC	libavcodec/wavpackenc.o
+CC	libavcodec/wbmpenc.o
+CC	libavcodec/wbmpdec.o
+CC	libavcodec/wcmv.o
+CC	libavcodec/webp.o
+CC	libavcodec/webp_parser.o
+CC	libavcodec/webvttdec.o
+CC	libavcodec/webvttenc.o
+CC	libavcodec/wma.o
+CC	libavcodec/wmadec.o
+CC	libavcodec/wmaenc.o
+CC	libavcodec/wmalosslessdec.o
+CC	libavcodec/wmaprodec.o
+CC	libavcodec/wmavoice.o
+libavcodec/wmadec.c: In function 'wma_decode_block':
+libavcodec/wmadec.c:521:30: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  521 |         s->channel_coded[ch] = a;
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~
+In file included from libavcodec/wmadec.c:45:
+libavcodec/wma.h:112:13: note: at offset 2 into destination object 'channel_coded' of size 2
+  112 |     uint8_t channel_coded[MAX_CHANNELS];    ///< true if channel is coded
+      |             ^~~~~~~~~~~~~
+CC	libavcodec/wmv2dec.o
+CC	libavcodec/wmv2dsp.o
+CC	libavcodec/wmv2enc.o
+CC	libavcodec/wnv1.o
+CC	libavcodec/wrapped_avframe.o
+CC	libavcodec/ws-snd1.o
+X86ASM	libavcodec/x86/aacencdsp.o
+CC	libavcodec/x86/aacencdsp_init.o
+STRIP	libavcodec/x86/aacencdsp.o
+X86ASM	libavcodec/x86/aacpsdsp.o
+CC	libavcodec/x86/aacpsdsp_init.o
+X86ASM	libavcodec/x86/ac3dsp.o
+X86ASM	libavcodec/x86/ac3dsp_downmix.o
+X86ASM	libavcodec/x86/alacdsp.o
+CC	libavcodec/x86/ac3dsp_init.o
+CC	libavcodec/x86/alacdsp_init.o
+X86ASM	libavcodec/x86/apv_dsp.o
+CC	libavcodec/x86/apv_dsp_init.o
+STRIP	libavcodec/x86/alacdsp.o
+STRIP	libavcodec/x86/ac3dsp.o
+STRIP	libavcodec/x86/aacpsdsp.o
+STRIP	libavcodec/x86/apv_dsp.o
+X86ASM	libavcodec/x86/audiodsp.o
+CC	libavcodec/x86/audiodsp_init.o
+CC	libavcodec/x86/blockdsp_init.o
+X86ASM	libavcodec/x86/blockdsp.o
+In function 'decode_tilehdr',
+    inlined from 'decode_frame' at libavcodec/wmalosslessdec.c:1047:16:
+libavcodec/wmalosslessdec.c:370:38: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  370 |                 contains_subframe[c] = 0;
+      |                 ~~~~~~~~~~~~~~~~~~~~~^~~
+libavcodec/wmalosslessdec.c: In function 'decode_frame':
+libavcodec/wmalosslessdec.c:341:14: note: at offset 8 into destination object 'contains_subframe' of size 8
+  341 |     uint8_t  contains_subframe[WMALL_MAX_CHANNELS];   /* flag indicating if a channel contains the current subframe */
+      |              ^~~~~~~~~~~~~~~~~
+STRIP	libavcodec/x86/ac3dsp_downmix.o
+CC	libavcodec/x86/bswapdsp_init.o
+X86ASM	libavcodec/x86/bswapdsp.o
+X86ASM	libavcodec/x86/cavs_qpel.o
+CC	libavcodec/x86/cavsdsp.o
+X86ASM	libavcodec/x86/cavsidct.o
+CC	libavcodec/x86/celt_pvq_init.o
+X86ASM	libavcodec/x86/celt_pvq_search.o
+STRIP	libavcodec/x86/blockdsp.o
+STRIP	libavcodec/x86/audiodsp.o
+X86ASM	libavcodec/x86/cfhddsp.o
+CC	libavcodec/x86/cfhddsp_init.o
+STRIP	libavcodec/x86/bswapdsp.o
+X86ASM	libavcodec/x86/cfhdencdsp.o
+CC	libavcodec/x86/cfhdencdsp_init.o
+CC	libavcodec/x86/constants.o
+STRIP	libavcodec/x86/cavsidct.o
+STRIP	libavcodec/x86/cavs_qpel.o
+X86ASM	libavcodec/x86/dcadsp.o
+CC	libavcodec/x86/dcadsp_init.o
+X86ASM	libavcodec/x86/dct32.o
+X86ASM	libavcodec/x86/dirac_dwt.o
+CC	libavcodec/x86/dirac_dwt_init.o
+X86ASM	libavcodec/x86/diracdsp.o
+CC	libavcodec/x86/diracdsp_init.o
+STRIP	libavcodec/x86/cfhdencdsp.o
+STRIP	libavcodec/x86/cfhddsp.o
+X86ASM	libavcodec/x86/dnxhdenc.o
+CC	libavcodec/x86/dnxhdenc_init.o
+STRIP	libavcodec/x86/celt_pvq_search.o
+X86ASM	libavcodec/x86/exrdsp.o
+CC	libavcodec/x86/exrdsp_init.o
+STRIP	libavcodec/x86/dcadsp.o
+CC	libavcodec/x86/fdct.o
+STRIP	libavcodec/x86/dct32.o
+STRIP	libavcodec/x86/diracdsp.o
+STRIP	libavcodec/x86/dnxhdenc.o
+STRIP	libavcodec/x86/dirac_dwt.o
+CC	libavcodec/x86/fdctdsp_init.o
+STRIP	libavcodec/x86/exrdsp.o
+X86ASM	libavcodec/x86/flac_dsp_gpl.o
+X86ASM	libavcodec/x86/flacdsp.o
+CC	libavcodec/x86/flacdsp_init.o
+CC	libavcodec/x86/flacencdsp_init.o
+X86ASM	libavcodec/x86/fmtconvert.o
+CC	libavcodec/x86/fmtconvert_init.o
+X86ASM	libavcodec/x86/fpel.o
+X86ASM	libavcodec/x86/g722dsp.o
+CC	libavcodec/x86/g722dsp_init.o
+X86ASM	libavcodec/x86/h263_loopfilter.o
+STRIP	libavcodec/x86/flac_dsp_gpl.o
+CC	libavcodec/x86/h263dsp_init.o
+X86ASM	libavcodec/x86/h264_chromamc.o
+STRIP	libavcodec/x86/fmtconvert.o
+X86ASM	libavcodec/x86/h264_chromamc_10bit.o
+STRIP	libavcodec/x86/g722dsp.o
+X86ASM	libavcodec/x86/h264_deblock.o
+STRIP	libavcodec/x86/fpel.o
+X86ASM	libavcodec/x86/h264_deblock_10bit.o
+X86ASM	libavcodec/x86/h264_idct.o
+STRIP	libavcodec/x86/h263_loopfilter.o
+X86ASM	libavcodec/x86/h264_idct_10bit.o
+X86ASM	libavcodec/x86/h264_intrapred.o
+X86ASM	libavcodec/x86/h264_intrapred_10bit.o
+CC	libavcodec/x86/h264_intrapred_init.o
+CC	libavcodec/x86/h264_qpel.o
+X86ASM	libavcodec/x86/h264_qpel_10bit.o
+X86ASM	libavcodec/x86/h264_qpel_8bit.o
+X86ASM	libavcodec/x86/h264_weight.o
+X86ASM	libavcodec/x86/h264_weight_10bit.o
+CC	libavcodec/x86/h264chroma_init.o
+CC	libavcodec/x86/h264dsp_init.o
+STRIP	libavcodec/x86/h264_chromamc_10bit.o
+X86ASM	libavcodec/x86/h26x/h2656_inter.o
+CC	libavcodec/x86/h26x/h2656dsp.o
+X86ASM	libavcodec/x86/hevc/add_res.o
+STRIP	libavcodec/x86/flacdsp.o
+STRIP	libavcodec/x86/h264_chromamc.o
+X86ASM	libavcodec/x86/hevc/deblock.o
+X86ASM	libavcodec/x86/hevc/dequant.o
+STRIP	libavcodec/x86/h264_weight.o
+CC	libavcodec/x86/hevc/dsp_init.o
+X86ASM	libavcodec/x86/hevc/idct.o
+X86ASM	libavcodec/x86/hevc/mc.o
+STRIP	libavcodec/x86/h264_weight_10bit.o
+X86ASM	libavcodec/x86/hevc/sao.o
+X86ASM	libavcodec/x86/hevc/sao_10bit.o
+X86ASM	libavcodec/x86/hpeldsp.o
+STRIP	libavcodec/x86/hevc/dequant.o
+STRIP	libavcodec/x86/hevc/add_res.o
+STRIP	libavcodec/x86/h264_idct.o
+CC	libavcodec/x86/hpeldsp_init.o
+X86ASM	libavcodec/x86/huffyuvdsp.o
+STRIP	libavcodec/x86/h264_deblock_10bit.o
+CC	libavcodec/x86/huffyuvdsp_init.o
+X86ASM	libavcodec/x86/huffyuvencdsp.o
+CC	libavcodec/x86/huffyuvencdsp_init.o
+X86ASM	libavcodec/x86/idctdsp.o
+STRIP	libavcodec/x86/hpeldsp.o
+CC	libavcodec/x86/idctdsp_init.o
+STRIP	libavcodec/x86/huffyuvdsp.o
+STRIP	libavcodec/x86/h264_intrapred_10bit.o
+STRIP	libavcodec/x86/huffyuvencdsp.o
+X86ASM	libavcodec/x86/imdct36.o
+X86ASM	libavcodec/x86/jpeg2000dsp.o
+STRIP	libavcodec/x86/idctdsp.o
+CC	libavcodec/x86/jpeg2000dsp_init.o
+STRIP	libavcodec/x86/h264_qpel_8bit.o
+X86ASM	libavcodec/x86/lossless_audiodsp.o
+CC	libavcodec/x86/lossless_audiodsp_init.o
+X86ASM	libavcodec/x86/lossless_videodsp.o
+CC	libavcodec/x86/lossless_videodsp_init.o
+X86ASM	libavcodec/x86/lossless_videoencdsp.o
+STRIP	libavcodec/x86/jpeg2000dsp.o
+STRIP	libavcodec/x86/h264_qpel_10bit.o
+STRIP	libavcodec/x86/h264_deblock.o
+X86ASM	libavcodec/x86/lpc.o
+STRIP	libavcodec/x86/hevc/sao.o
+CC	libavcodec/x86/lossless_videoencdsp_init.o
+CC	libavcodec/x86/lpc_init.o
+STRIP	libavcodec/x86/h264_idct_10bit.o
+X86ASM	libavcodec/x86/me_cmp.o
+CC	libavcodec/x86/me_cmp_init.o
+X86ASM	libavcodec/x86/mlpdsp.o
+CC	libavcodec/x86/mlpdsp_init.o
+STRIP	libavcodec/x86/lossless_audiodsp.o
+STRIP	libavcodec/x86/lossless_videoencdsp.o
+CC	libavcodec/x86/mpeg4videodsp.o
+CC	libavcodec/x86/mpegaudiodsp.o
+STRIP	libavcodec/x86/h264_intrapred.o
+CC	libavcodec/x86/mpegvideo.o
+STRIP	libavcodec/x86/lossless_videodsp.o
+STRIP	libavcodec/x86/lpc.o
+CC	libavcodec/x86/mpegvideoenc.o
+STRIP	libavcodec/x86/mlpdsp.o
+X86ASM	libavcodec/x86/mpegvideoencdsp.o
+CC	libavcodec/x86/mpegvideoencdsp_init.o
+X86ASM	libavcodec/x86/opusdsp.o
+STRIP	libavcodec/x86/imdct36.o
+CC	libavcodec/x86/opusdsp_init.o
+X86ASM	libavcodec/x86/pixblockdsp.o
+CC	libavcodec/x86/pixblockdsp_init.o
+X86ASM	libavcodec/x86/pngdsp.o
+CC	libavcodec/x86/pngdsp_init.o
+X86ASM	libavcodec/x86/proresdsp.o
+CC	libavcodec/x86/proresdsp_init.o
+STRIP	libavcodec/x86/mpegvideoencdsp.o
+STRIP	libavcodec/x86/opusdsp.o
+STRIP	libavcodec/x86/pixblockdsp.o
+X86ASM	libavcodec/x86/qpel.o
+X86ASM	libavcodec/x86/qpeldsp.o
+CC	libavcodec/x86/qpeldsp_init.o
+STRIP	libavcodec/x86/me_cmp.o
+STRIP	libavcodec/x86/pngdsp.o
+X86ASM	libavcodec/x86/rv34dsp.o
+CC	libavcodec/x86/rv34dsp_init.o
+X86ASM	libavcodec/x86/rv40dsp.o
+STRIP	libavcodec/x86/qpel.o
+CC	libavcodec/x86/rv40dsp_init.o
+X86ASM	libavcodec/x86/sbcdsp.o
+CC	libavcodec/x86/sbcdsp_init.o
+STRIP	libavcodec/x86/proresdsp.o
+STRIP	libavcodec/x86/rv34dsp.o
+X86ASM	libavcodec/x86/sbrdsp.o
+CC	libavcodec/x86/sbrdsp_init.o
+CC	libavcodec/x86/snowdsp.o
+X86ASM	libavcodec/x86/simple_idct10.o
+X86ASM	libavcodec/x86/svq1enc.o
+CC	libavcodec/x86/svq1enc_init.o
+STRIP	libavcodec/x86/sbcdsp.o
+X86ASM	libavcodec/x86/synth_filter.o
+CC	libavcodec/x86/synth_filter_init.o
+X86ASM	libavcodec/x86/takdsp.o
+CC	libavcodec/x86/takdsp_init.o
+STRIP	libavcodec/x86/rv40dsp.o
+STRIP	libavcodec/x86/svq1enc.o
+STRIP	libavcodec/x86/hevc/idct.o
+X86ASM	libavcodec/x86/ttadsp.o
+CC	libavcodec/x86/ttadsp_init.o
+X86ASM	libavcodec/x86/ttaencdsp.o
+CC	libavcodec/x86/ttaencdsp_init.o
+STRIP	libavcodec/x86/sbrdsp.o
+STRIP	libavcodec/x86/takdsp.o
+X86ASM	libavcodec/x86/utvideodsp.o
+STRIP	libavcodec/x86/synth_filter.o
+CC	libavcodec/x86/utvideodsp_init.o
+STRIP	libavcodec/x86/ttadsp.o
+CC	libavcodec/x86/v210-init.o
+STRIP	libavcodec/x86/qpeldsp.o
+STRIP	libavcodec/x86/ttaencdsp.o
+X86ASM	libavcodec/x86/v210.o
+X86ASM	libavcodec/x86/v210enc.o
+CC	libavcodec/x86/v210enc_init.o
+CC	libavcodec/x86/vc1dsp_init.o
+STRIP	libavcodec/x86/utvideodsp.o
+X86ASM	libavcodec/x86/vc1dsp_loopfilter.o
+X86ASM	libavcodec/x86/vc1dsp_mc.o
+CC	libavcodec/x86/vc1dsp_mmx.o
+X86ASM	libavcodec/x86/videodsp.o
+CC	libavcodec/x86/videodsp_init.o
+X86ASM	libavcodec/x86/vorbisdsp.o
+CC	libavcodec/x86/vorbisdsp_init.o
+X86ASM	libavcodec/x86/vp3dsp.o
+CC	libavcodec/x86/vp3dsp_init.o
+STRIP	libavcodec/x86/v210.o
+STRIP	libavcodec/x86/hevc/mc.o
+STRIP	libavcodec/x86/v210enc.o
+STRIP	libavcodec/x86/hevc/sao_10bit.o
+X86ASM	libavcodec/x86/vp6dsp.o
+STRIP	libavcodec/x86/vc1dsp_mc.o
+STRIP	libavcodec/x86/vorbisdsp.o
+CC	libavcodec/x86/vp6dsp_init.o
+X86ASM	libavcodec/x86/vp8dsp.o
+CC	libavcodec/x86/vp8dsp_init.o
+X86ASM	libavcodec/x86/vp8dsp_loopfilter.o
+CC	libavcodec/x86/vp9dsp_init.o
+CC	libavcodec/x86/vp9dsp_init_10bpp.o
+CC	libavcodec/x86/vp9dsp_init_12bpp.o
+CC	libavcodec/x86/vp9dsp_init_16bpp.o
+STRIP	libavcodec/x86/vp6dsp.o
+X86ASM	libavcodec/x86/vp9intrapred.o
+X86ASM	libavcodec/x86/vp9intrapred_16bpp.o
+STRIP	libavcodec/x86/videodsp.o
+STRIP	libavcodec/x86/vc1dsp_loopfilter.o
+STRIP	libavcodec/x86/vp3dsp.o
+X86ASM	libavcodec/x86/vp9itxfm.o
+X86ASM	libavcodec/x86/vp9itxfm_16bpp.o
+X86ASM	libavcodec/x86/vp9itxfm_16bpp_avx512.o
+X86ASM	libavcodec/x86/vp9itxfm_avx2.o
+X86ASM	libavcodec/x86/vp9itxfm_avx512.o
+X86ASM	libavcodec/x86/vp9lpf.o
+X86ASM	libavcodec/x86/vp9mc.o
+X86ASM	libavcodec/x86/vp9lpf_16bpp.o
+X86ASM	libavcodec/x86/vp9mc_16bpp.o
+STRIP	libavcodec/x86/vp8dsp.o
+STRIP	libavcodec/x86/hevc/deblock.o
+X86ASM	libavcodec/x86/vvc/alf.o
+X86ASM	libavcodec/x86/vvc/dmvr.o
+CC	libavcodec/x86/vvc/dsp_init.o
+X86ASM	libavcodec/x86/vvc/mc.o
+X86ASM	libavcodec/x86/vvc/of.o
+STRIP	libavcodec/x86/vp9mc_16bpp.o
+STRIP	libavcodec/x86/simple_idct10.o
+X86ASM	libavcodec/x86/vvc/sad.o
+X86ASM	libavcodec/x86/vvc/sao.o
+STRIP	libavcodec/x86/vvc/sad.o
+STRIP	libavcodec/x86/vp9itxfm_16bpp_avx512.o
+STRIP	libavcodec/x86/vp9itxfm_avx512.o
+X86ASM	libavcodec/x86/vvc/sao_10bit.o
+X86ASM	libavcodec/x86/xvididct.o
+CC	libavcodec/x86/xvididct_init.o
+CC	libavcodec/xan.o
+CC	libavcodec/xbm_parser.o
+STRIP	libavcodec/x86/vvc/mc.o
+CC	libavcodec/xbmdec.o
+CC	libavcodec/xbmenc.o
+STRIP	libavcodec/x86/vp9itxfm_avx2.o
+STRIP	libavcodec/x86/vvc/alf.o
+STRIP	libavcodec/x86/vp8dsp_loopfilter.o
+CC	libavcodec/xface.o
+STRIP	libavcodec/x86/vvc/of.o
+CC	libavcodec/xfacedec.o
+CC	libavcodec/xfaceenc.o
+STRIP	libavcodec/x86/vp9mc.o
+STRIP	libavcodec/x86/vp9intrapred.o
+STRIP	libavcodec/x86/vvc/sao.o
+STRIP	libavcodec/x86/vvc/dmvr.o
+CC	libavcodec/xiph.o
+STRIP	libavcodec/x86/xvididct.o
+STRIP	libavcodec/x86/vp9intrapred_16bpp.o
+CC	libavcodec/xl.o
+CC	libavcodec/xma_parser.o
+CC	libavcodec/xpmdec.o
+CC	libavcodec/xsubdec.o
+CC	libavcodec/xsubenc.o
+CC	libavcodec/xvididct.o
+CC	libavcodec/xwd_parser.o
+CC	libavcodec/xwddec.o
+CC	libavcodec/xwdenc.o
+CC	libavcodec/xxan.o
+CC	libavcodec/y41pdec.o
+CC	libavcodec/y41penc.o
+CC	libavcodec/ylc.o
+CC	libavcodec/yop.o
+STRIP	libavcodec/x86/h26x/h2656_inter.o
+CC	libavcodec/yuv4dec.o
+CC	libavcodec/yuv4enc.o
+CC	libavcodec/zerocodec.o
+CC	libavcodec/zlib_wrapper.o
+CC	libavcodec/zmbv.o
+WINDRES	libavcodec/avcodecres.o
+CC	libavcodec/zmbvenc.o
+CC	libavcodec/float2half.o
+CC	libavcodec/half2float.o
+CC	libswresample/audioconvert.o
+CC	libswresample/dither.o
+CC	libswresample/options.o
+CC	libswresample/rematrix.o
+CC	libswresample/resample.o
+CC	libswresample/resample_dsp.o
+CC	libswresample/swresample.o
+CC	libswresample/swresample_frame.o
+CC	libswresample/version.o
+X86ASM	libswresample/x86/audio_convert.o
+CC	libswresample/x86/audio_convert_init.o
+X86ASM	libswresample/x86/rematrix.o
+CC	libswresample/x86/rematrix_init.o
+X86ASM	libswresample/x86/resample.o
+CC	libswresample/x86/resample_init.o
+WINDRES	libswresample/swresampleres.o
+GEN	libavdevice/libavdevice.pc
+GEN	libavfilter/libavfilter.pc
+GEN	libavformat/libavformat.pc
+GEN	libavcodec/libavcodec.pc
+GEN	libswresample/libswresample.pc
+GEN	libswscale/libswscale.pc
+GEN	libavutil/libavutil.pc
+STRIP	libswresample/x86/rematrix.o
+CC	fftools/ffmpeg_dec.o
+CC	fftools/ffmpeg_demux.o
+CC	fftools/ffmpeg_enc.o
+CC	fftools/ffmpeg_filter.o
+CC	fftools/ffmpeg_hw.o
+STRIP	libswresample/x86/resample.o
+CC	fftools/ffmpeg_mux.o
+CC	fftools/ffmpeg_mux_init.o
+CC	fftools/ffmpeg_opt.o
+CC	fftools/ffmpeg_sched.o
+CC	fftools/graph/graphprint.o
+CC	fftools/thread_queue.o
+STRIP	libavcodec/x86/vvc/sao_10bit.o
+CC	fftools/resources/resman.o
+CC	fftools/cmdutils.o
+CC	fftools/opt_common.o
+CC	fftools/ffmpeg.o
+CC	fftools/ffprobe.o
+GEN	libavfilter/libavfilter.ver
+GEN	libavdevice/libavdevice.ver
+STRIP	libswresample/x86/audio_convert.o
+GEN	libavutil/libavutil.ver
+GEN	libswscale/libswscale.ver
+GEN	libavformat/libavformat.ver
+EXTERN_PREFIX="" AR="ar" NM="nm -g" ./compat/windows/makedef libavutil/libavutil.ver libavutil/adler32.o libavutil/aes.o libavutil/aes_ctr.o libavutil/ambient_viewing_environment.o libavutil/audio_fifo.o libavutil/avsscanf.o libavutil/avstring.o libavutil/base64.o libavutil/blowfish.o libavutil/bprint.o libavutil/buffer.o libavutil/camellia.o libavutil/cast5.o libavutil/channel_layout.o libavutil/container_fifo.o libavutil/cpu.o libavutil/crc.o libavutil/csp.o libavutil/des.o libavutil/detection_bbox.o libavutil/dict.o libavutil/display.o libavutil/dovi_meta.o libavutil/downmix_info.o libavutil/encryption_info.o libavutil/error.o libavutil/eval.o libavutil/executor.o libavutil/fifo.o libavutil/file.o libavutil/file_open.o libavutil/film_grain_params.o libavutil/fixed_dsp.o libavutil/float_dsp.o libavutil/float_scalarproduct.o libavutil/frame.o libavutil/hash.o libavutil/hdr_dynamic_metadata.o libavutil/hdr_dynamic_vivid_metadata.o libavutil/hmac.o libavutil/hwcontext.o libavutil/hwcontext_d3d11va.o libavutil/hwcontext_d3d12va.o libavutil/hwcontext_dxva2.o libavutil/hwcontext_stub.o libavutil/iamf.o libavutil/imgutils.o libavutil/integer.o libavutil/intmath.o libavutil/lfg.o libavutil/lls.o libavutil/log.o libavutil/log2_tab.o libavutil/lzo.o libavutil/mastering_display_metadata.o libavutil/mathematics.o libavutil/md5.o libavutil/mem.o libavutil/murmur3.o libavutil/opt.o libavutil/parseutils.o libavutil/pixdesc.o libavutil/pixelutils.o libavutil/random_seed.o libavutil/rational.o libavutil/rc4.o libavutil/refstruct.o libavutil/reverse.o libavutil/ripemd.o libavutil/samplefmt.o libavutil/sha.o libavutil/sha512.o libavutil/side_data.o libavutil/slicethread.o libavutil/spherical.o libavutil/stereo3d.o libavutil/tdrdi.o libavutil/tea.o libavutil/threadmessage.o libavutil/time.o libavutil/timecode.o libavutil/timecode_internal.o libavutil/timestamp.o libavutil/tree.o libavutil/twofish.o libavutil/tx.o libavutil/tx_double.o libavutil/tx_float.o libavutil/tx_int32.o libavutil/utils.o libavutil/uuid.o libavutil/version.o libavutil/video_enc_params.o libavutil/video_hint.o libavutil/x86/aes.o libavutil/x86/aes_init.o libavutil/x86/cpu.o libavutil/x86/cpuid.o libavutil/x86/crc.o libavutil/x86/fixed_dsp.o libavutil/x86/fixed_dsp_init.o libavutil/x86/float_dsp.o libavutil/x86/float_dsp_init.o libavutil/x86/imgutils.o libavutil/x86/imgutils_init.o libavutil/x86/lls.o libavutil/x86/lls_init.o libavutil/x86/pixelutils.o libavutil/x86/pixelutils_init.o libavutil/x86/tx_float.o libavutil/x86/tx_float_init.o libavutil/xga_font_data.o libavutil/xtea.o libavutil/avutilres.o > libavutil/avutil-60.def
+GEN	libswresample/libswresample.ver
+STRIP	libavcodec/x86/vp9lpf_16bpp.o
+LD	libavutil/avutil-60.dll
+dlltool -m i386:x86-64 -d libavutil/avutil-60.def -l libavutil/avutil.lib -D avutil-60.dll
+STRIP	libavcodec/x86/vp9itxfm_16bpp.o
+STRIP	libavcodec/x86/vp9lpf.o
+STRIP	libavcodec/x86/vp9itxfm.o
+GEN	libavcodec/libavcodec.ver
+EXTERN_PREFIX="" AR="ar" NM="nm -g" ./compat/windows/makedef libswscale/libswscale.ver libswscale/alphablend.o libswscale/cms.o libswscale/csputils.o libswscale/format.o libswscale/gamma.o libswscale/graph.o libswscale/hscale.o libswscale/hscale_fast_bilinear.o libswscale/input.o libswscale/lut3d.o libswscale/ops.o libswscale/ops_backend.o libswscale/ops_chain.o libswscale/ops_memcpy.o libswscale/ops_optimizer.o libswscale/options.o libswscale/output.o libswscale/rgb2rgb.o libswscale/slice.o libswscale/swscale.o libswscale/swscale_unscaled.o libswscale/utils.o libswscale/version.o libswscale/vscale.o libswscale/x86/hscale_fast_bilinear_simd.o libswscale/x86/input.o libswscale/x86/ops.o libswscale/x86/ops_float.o libswscale/x86/ops_int.o libswscale/x86/output.o libswscale/x86/range_convert.o libswscale/x86/rgb2rgb.o libswscale/x86/rgb_2_rgb.o libswscale/x86/scale.o libswscale/x86/scale_avx2.o libswscale/x86/swscale.o libswscale/x86/yuv2rgb.o libswscale/x86/yuv2yuvX.o libswscale/x86/yuv_2_rgb.o libswscale/yuv2rgb.o libswscale/half2float.o libswscale/log2_tab.o libswscale/swscaleres.o > libswscale/swscale-9.def
+EXTERN_PREFIX="" AR="ar" NM="nm -g" ./compat/windows/makedef libswresample/libswresample.ver libswresample/audioconvert.o libswresample/dither.o libswresample/options.o libswresample/rematrix.o libswresample/resample.o libswresample/resample_dsp.o libswresample/swresample.o libswresample/swresample_frame.o libswresample/version.o libswresample/x86/audio_convert.o libswresample/x86/audio_convert_init.o libswresample/x86/rematrix.o libswresample/x86/rematrix_init.o libswresample/x86/resample.o libswresample/x86/resample_init.o libswresample/log2_tab.o libswresample/swresampleres.o > libswresample/swresample-6.def
+LD	libswresample/swresample-6.dll
+LD	libswscale/swscale-9.dll
+dlltool -m i386:x86-64 -d libswresample/swresample-6.def -l libswresample/swresample.lib -D swresample-6.dll
+dlltool -m i386:x86-64 -d libswscale/swscale-9.def -l libswscale/swscale.lib -D swscale-9.dll
+EXTERN_PREFIX="" AR="ar" NM="nm -g" ./compat/windows/makedef libavcodec/libavcodec.ver libavcodec/012v.o libavcodec/4xm.o libavcodec/8bps.o libavcodec/8svx.o libavcodec/a64multienc.o libavcodec/aac/aacdec.o libavcodec/aac/aacdec_ac.o libavcodec/aac/aacdec_fixed.o libavcodec/aac/aacdec_float.o libavcodec/aac/aacdec_lpd.o libavcodec/aac/aacdec_tab.o libavcodec/aac/aacdec_usac.o libavcodec/aac/aacdec_usac_mps212.o libavcodec/aac_ac3_parser.o libavcodec/aac_parser.o libavcodec/aaccoder.o libavcodec/aacenc.o libavcodec/aacenc_is.o libavcodec/aacenc_tns.o libavcodec/aacenctab.o libavcodec/aacps_common.o libavcodec/aacps_fixed.o libavcodec/aacps_float.o libavcodec/aacpsdsp_fixed.o libavcodec/aacpsdsp_float.o libavcodec/aacpsy.o libavcodec/aacsbr.o libavcodec/aacsbr_fixed.o libavcodec/aactab.o libavcodec/aandcttab.o libavcodec/aasc.o libavcodec/ac3.o libavcodec/ac3_channel_layout_tab.o libavcodec/ac3_parser.o libavcodec/ac3dec_data.o libavcodec/ac3dec_fixed.o libavcodec/ac3dec_float.o libavcodec/ac3dsp.o libavcodec/ac3enc.o libavcodec/ac3enc_fixed.o libavcodec/ac3enc_float.o libavcodec/ac3tab.o libavcodec/acelp_filters.o libavcodec/acelp_pitch_delay.o libavcodec/acelp_vectors.o libavcodec/adpcm.o libavcodec/adpcm_data.o libavcodec/adpcmenc.o libavcodec/adts_header.o libavcodec/adts_parser.o libavcodec/adx.o libavcodec/adx_parser.o libavcodec/adxdec.o libavcodec/adxenc.o libavcodec/agm.o libavcodec/ahx_parser.o libavcodec/aic.o libavcodec/alac.o libavcodec/alac_data.o libavcodec/alacdsp.o libavcodec/alacenc.o libavcodec/aliaspixdec.o libavcodec/aliaspixenc.o libavcodec/allcodecs.o libavcodec/alsdec.o libavcodec/amr_parser.o libavcodec/amrnbdec.o libavcodec/amrwbdec.o libavcodec/anm.o libavcodec/ansi.o libavcodec/aom_film_grain.o libavcodec/apac.o libavcodec/apedec.o libavcodec/aptx.o libavcodec/aptxdec.o libavcodec/aptxenc.o libavcodec/apv_decode.o libavcodec/apv_dsp.o libavcodec/apv_entropy.o libavcodec/apv_parser.o libavcodec/arbc.o libavcodec/argo.o libavcodec/ass.o libavcodec/ass_split.o libavcodec/assdec.o libavcodec/assenc.o libavcodec/asv.o libavcodec/asvdec.o libavcodec/asvenc.o libavcodec/atrac.o libavcodec/atrac1.o libavcodec/atrac3.o libavcodec/atrac3plus.o libavcodec/atrac3plusdec.o libavcodec/atrac3plusdsp.o libavcodec/atrac9dec.o libavcodec/atsc_a53.o libavcodec/audio_frame_queue.o libavcodec/audiodsp.o libavcodec/aura.o libavcodec/av1_levels.o libavcodec/av1_parse.o libavcodec/av1_parser.o libavcodec/av1dec.o libavcodec/avcodec.o libavcodec/avdct.o libavcodec/avrndec.o libavcodec/avs.o libavcodec/avs2.o libavcodec/avs2_parser.o libavcodec/avs3_parser.o libavcodec/avuidec.o libavcodec/avuienc.o libavcodec/bethsoftvideo.o libavcodec/bfi.o libavcodec/bgmc.o libavcodec/bink.o libavcodec/binkaudio.o libavcodec/binkdsp.o libavcodec/bintext.o libavcodec/bitpacked_dec.o libavcodec/bitpacked_enc.o libavcodec/bitstream.o libavcodec/bitstream_filters.o libavcodec/blockdsp.o libavcodec/bmp.o libavcodec/bmp_parser.o libavcodec/bmpenc.o libavcodec/bmvaudio.o libavcodec/bmvvideo.o libavcodec/bonk.o libavcodec/brenderpix.o libavcodec/bsf.o libavcodec/bsf/aac_adtstoasc.o libavcodec/bsf/ahx_to_mp2.o libavcodec/bsf/apv_metadata.o libavcodec/bsf/av1_frame_merge.o libavcodec/bsf/av1_frame_split.o libavcodec/bsf/av1_metadata.o libavcodec/bsf/chomp.o libavcodec/bsf/dca_core.o libavcodec/bsf/dovi_rpu.o libavcodec/bsf/dts2pts.o libavcodec/bsf/dump_extradata.o libavcodec/bsf/dv_error_marker.o libavcodec/bsf/eac3_core.o libavcodec/bsf/eia608_to_smpte436m.o libavcodec/bsf/evc_frame_merge.o libavcodec/bsf/extract_extradata.o libavcodec/bsf/filter_units.o libavcodec/bsf/h264_metadata.o libavcodec/bsf/h264_mp4toannexb.o libavcodec/bsf/h264_redundant_pps.o libavcodec/bsf/h265_metadata.o libavcodec/bsf/h266_metadata.o libavcodec/bsf/hapqa_extract.o libavcodec/bsf/hevc_mp4toannexb.o libavcodec/bsf/imx_dump_header.o libavcodec/bsf/media100_to_mjpegb.o libavcodec/bsf/mjpeg2jpeg.o libavcodec/bsf/mjpega_dump_header.o libavcodec/bsf/movsub.o libavcodec/bsf/mpeg2_metadata.o libavcodec/bsf/mpeg4_unpack_bframes.o libavcodec/bsf/noise.o libavcodec/bsf/null.o libavcodec/bsf/opus_metadata.o libavcodec/bsf/pcm_rechunk.o libavcodec/bsf/pgs_frame_merge.o libavcodec/bsf/prores_metadata.o libavcodec/bsf/remove_extradata.o libavcodec/bsf/setts.o libavcodec/bsf/showinfo.o libavcodec/bsf/smpte436m_to_eia608.o libavcodec/bsf/trace_headers.o libavcodec/bsf/truehd_core.o libavcodec/bsf/vp9_metadata.o libavcodec/bsf/vp9_raw_reorder.o libavcodec/bsf/vp9_superframe.o libavcodec/bsf/vp9_superframe_split.o libavcodec/bsf/vvc_mp4toannexb.o libavcodec/bswapdsp.o libavcodec/c93.o libavcodec/cabac.o libavcodec/canopus.o libavcodec/cavs.o libavcodec/cavs_parser.o libavcodec/cavsdata.o libavcodec/cavsdec.o libavcodec/cavsdsp.o libavcodec/cbrt_data.o libavcodec/cbrt_data_fixed.o libavcodec/cbrt_tablegen_common.o libavcodec/cbs.o libavcodec/cbs_apv.o libavcodec/cbs_av1.o libavcodec/cbs_bsf.o libavcodec/cbs_h2645.o libavcodec/cbs_mpeg2.o libavcodec/cbs_sei.o libavcodec/cbs_vp8.o libavcodec/cbs_vp9.o libavcodec/ccaption_dec.o libavcodec/cdgraphics.o libavcodec/cdtoons.o libavcodec/cdxl.o libavcodec/celp_filters.o libavcodec/celp_math.o libavcodec/cfhd.o libavcodec/cfhddata.o libavcodec/cfhddsp.o libavcodec/cfhdenc.o libavcodec/cfhdencdsp.o libavcodec/cga_data.o libavcodec/cinepak.o libavcodec/cinepakenc.o libavcodec/clearvideo.o libavcodec/cljrdec.o libavcodec/cljrenc.o libavcodec/cllc.o libavcodec/cngdec.o libavcodec/cngenc.o libavcodec/codec_desc.o libavcodec/codec_par.o libavcodec/cook.o libavcodec/cook_parser.o libavcodec/cpia.o libavcodec/cri.o libavcodec/cri_parser.o libavcodec/cscd.o libavcodec/cyuv.o libavcodec/d3d11va.o libavcodec/d3d12va_av1.o libavcodec/d3d12va_decode.o libavcodec/d3d12va_encode.o libavcodec/d3d12va_encode_av1.o libavcodec/d3d12va_encode_h264.o libavcodec/d3d12va_encode_hevc.o libavcodec/d3d12va_h264.o libavcodec/d3d12va_hevc.o libavcodec/d3d12va_mpeg2.o libavcodec/d3d12va_vc1.o libavcodec/d3d12va_vp9.o libavcodec/dca.o libavcodec/dca_core.o libavcodec/dca_exss.o libavcodec/dca_lbr.o libavcodec/dca_parser.o libavcodec/dca_sample_rate_tab.o libavcodec/dca_xll.o libavcodec/dcaadpcm.o libavcodec/dcadata.o libavcodec/dcadct.o libavcodec/dcadec.o libavcodec/dcadsp.o libavcodec/dcaenc.o libavcodec/dcahuff.o libavcodec/dct32_fixed.o libavcodec/dct32_float.o libavcodec/dds.o libavcodec/decode.o libavcodec/dfa.o libavcodec/dfpwmdec.o libavcodec/dfpwmenc.o libavcodec/dirac.o libavcodec/dirac_arith.o libavcodec/dirac_dwt.o libavcodec/dirac_parser.o libavcodec/dirac_vlc.o libavcodec/diracdec.o libavcodec/diracdsp.o libavcodec/diractab.o libavcodec/dnxhd_parser.o libavcodec/dnxhddata.o libavcodec/dnxhddec.o libavcodec/dnxhdenc.o libavcodec/dnxuc_parser.o libavcodec/dolby_e.o libavcodec/dolby_e_parse.o libavcodec/dolby_e_parser.o libavcodec/dovi_rpu.o libavcodec/dovi_rpudec.o libavcodec/dovi_rpuenc.o libavcodec/dpcm.o libavcodec/dpx.o libavcodec/dpx_parser.o libavcodec/dpxenc.o libavcodec/dsd.o libavcodec/dsddec.o libavcodec/dsicinaudio.o libavcodec/dsicinvideo.o libavcodec/dss_sp.o libavcodec/dstdec.o libavcodec/dv.o libavcodec/dv_profile.o libavcodec/dvaudio_parser.o libavcodec/dvaudiodec.o libavcodec/dvbsub_parser.o libavcodec/dvbsubdec.o libavcodec/dvbsubenc.o libavcodec/dvd_nav_parser.o libavcodec/dvdata.o libavcodec/dvdec.o libavcodec/dvdsub.o libavcodec/dvdsub_parser.o libavcodec/dvdsubdec.o libavcodec/dvdsubenc.o libavcodec/dvenc.o libavcodec/dxa.o libavcodec/dxtory.o libavcodec/dxv.o libavcodec/dxva2.o libavcodec/dxva2_av1.o libavcodec/dxva2_h264.o libavcodec/dxva2_hevc.o libavcodec/dxva2_mpeg2.o libavcodec/dxva2_vc1.o libavcodec/dxva2_vp9.o libavcodec/dxvenc.o libavcodec/dynamic_hdr_vivid.o libavcodec/eac3_data.o libavcodec/eac3enc.o libavcodec/eacmv.o libavcodec/eaidct.o libavcodec/eamad.o libavcodec/eatgq.o libavcodec/eatgv.o libavcodec/eatqi.o libavcodec/elbg.o libavcodec/elsdec.o libavcodec/encode.o libavcodec/error_resilience.o libavcodec/escape124.o libavcodec/escape130.o libavcodec/evc_parse.o libavcodec/evc_parser.o libavcodec/evc_ps.o libavcodec/evrcdec.o libavcodec/executor.o libavcodec/exif.o libavcodec/exr.o libavcodec/exrdsp.o libavcodec/exrenc.o libavcodec/faandct.o libavcodec/faanidct.o libavcodec/fastaudio.o libavcodec/faxcompr.o libavcodec/fdctdsp.o libavcodec/ffv1.o libavcodec/ffv1_parse.o libavcodec/ffv1_parser.o libavcodec/ffv1dec.o libavcodec/ffv1enc.o libavcodec/ffwavesynth.o libavcodec/fic.o libavcodec/fits.o libavcodec/fitsdec.o libavcodec/fitsenc.o libavcodec/flac.o libavcodec/flac_parser.o libavcodec/flacdata.o libavcodec/flacdec.o libavcodec/flacdsp.o libavcodec/flacenc.o libavcodec/flacencdsp.o libavcodec/flashsv.o libavcodec/flashsv2enc.o libavcodec/flashsvenc.o libavcodec/flicvideo.o libavcodec/flvdec.o libavcodec/flvenc.o libavcodec/fmtconvert.o libavcodec/fmvc.o libavcodec/frame_thread_encoder.o libavcodec/fraps.o libavcodec/frwu.o libavcodec/ftr.o libavcodec/ftr_parser.o libavcodec/g2meet.o libavcodec/g722.o libavcodec/g722dec.o libavcodec/g722dsp.o libavcodec/g722enc.o libavcodec/g723_1.o libavcodec/g723_1_parser.o libavcodec/g723_1dec.o libavcodec/g723_1enc.o libavcodec/g726.o libavcodec/g728dec.o libavcodec/g729_parser.o libavcodec/g729dec.o libavcodec/g729postfilter.o libavcodec/gdv.o libavcodec/gemdec.o libavcodec/get_buffer.o libavcodec/gif.o libavcodec/gif_parser.o libavcodec/gifdec.o libavcodec/golomb.o libavcodec/gsm_parser.o libavcodec/gsmdec.o libavcodec/gsmdec_data.o libavcodec/h261.o libavcodec/h261_parser.o libavcodec/h261data.o libavcodec/h261dec.o libavcodec/h261enc.o libavcodec/h263.o libavcodec/h263_parser.o libavcodec/h263data.o libavcodec/h263dec.o libavcodec/h263dsp.o libavcodec/h2645_parse.o libavcodec/h2645_sei.o libavcodec/h2645_vui.o libavcodec/h2645data.o libavcodec/h264_cabac.o libavcodec/h264_cavlc.o libavcodec/h264_direct.o libavcodec/h264_levels.o libavcodec/h264_loopfilter.o libavcodec/h264_mb.o libavcodec/h264_parse.o libavcodec/h264_parser.o libavcodec/h264_picture.o libavcodec/h264_ps.o libavcodec/h264_refs.o libavcodec/h264_sei.o libavcodec/h264_slice.o libavcodec/h264chroma.o libavcodec/h264data.o libavcodec/h264dec.o libavcodec/h264dsp.o libavcodec/h264idct.o libavcodec/h264pred.o libavcodec/h264qpel.o libavcodec/h265_profile_level.o libavcodec/h274.o libavcodec/hap.o libavcodec/hapdec.o libavcodec/hashtable.o libavcodec/hcadec.o libavcodec/hcom.o libavcodec/hdr_parser.o libavcodec/hdrdec.o libavcodec/hdrenc.o libavcodec/hevc/cabac.o libavcodec/hevc/data.o libavcodec/hevc/dsp.o libavcodec/hevc/filter.o libavcodec/hevc/hevcdec.o libavcodec/hevc/mvs.o libavcodec/hevc/parse.o libavcodec/hevc/parser.o libavcodec/hevc/pred.o libavcodec/hevc/ps.o libavcodec/hevc/refs.o libavcodec/hevc/sei.o libavcodec/hnm4video.o libavcodec/hpeldsp.o libavcodec/hq_common.o libavcodec/hq_hqa.o libavcodec/hq_hqadsp.o libavcodec/hqx.o libavcodec/hqxdsp.o libavcodec/htmlsubtitles.o libavcodec/huffman.o libavcodec/huffyuv.o libavcodec/huffyuvdec.o libavcodec/huffyuvdsp.o libavcodec/huffyuvenc.o libavcodec/huffyuvencdsp.o libavcodec/hw_base_encode.o libavcodec/hw_base_encode_h264.o libavcodec/hw_base_encode_h265.o libavcodec/idcinvideo.o libavcodec/idctdsp.o libavcodec/iff.o libavcodec/ilbcdec.o libavcodec/imc.o libavcodec/imgconvert.o libavcodec/imm4.o libavcodec/imm5.o libavcodec/imx.o libavcodec/indeo2.o libavcodec/indeo3.o libavcodec/indeo4.o libavcodec/indeo5.o libavcodec/intelh263dec.o libavcodec/interplayacm.o libavcodec/interplayvideo.o libavcodec/intrax8.o libavcodec/intrax8dsp.o libavcodec/ipu_parser.o libavcodec/ituh263dec.o libavcodec/ituh263enc.o libavcodec/ivi.o libavcodec/ivi_dsp.o libavcodec/j2kenc.o libavcodec/jacosubdec.o libavcodec/jfdctfst.o libavcodec/jfdctint.o libavcodec/jni.o libavcodec/jpeg2000.o libavcodec/jpeg2000_parser.o libavcodec/jpeg2000dec.o libavcodec/jpeg2000dsp.o libavcodec/jpeg2000dwt.o libavcodec/jpeg2000htdec.o libavcodec/jpegls.o libavcodec/jpeglsdec.o libavcodec/jpeglsenc.o libavcodec/jpegquanttables.o libavcodec/jpegtables.o libavcodec/jpegxl_parse.o libavcodec/jpegxl_parser.o libavcodec/jpegxs_parser.o libavcodec/jrevdct.o libavcodec/jvdec.o libavcodec/kbdwin.o libavcodec/kgv1dec.o libavcodec/kmvc.o libavcodec/lagarith.o libavcodec/lagarithrac.o libavcodec/latm_parser.o libavcodec/lcldec.o libavcodec/lclenc.o libavcodec/leaddec.o libavcodec/ljpegenc.o libavcodec/loco.o libavcodec/lossless_audiodsp.o libavcodec/lossless_videodsp.o libavcodec/lossless_videoencdsp.o libavcodec/lpc.o libavcodec/lscrdec.o libavcodec/lsp.o libavcodec/lzf.o libavcodec/lzw.o libavcodec/lzwenc.o libavcodec/m101.o libavcodec/mace.o libavcodec/magicyuv.o libavcodec/magicyuvenc.o libavcodec/mathtables.o libavcodec/mdec.o libavcodec/me_cmp.o libavcodec/mediacodec.o libavcodec/metasound.o libavcodec/mf_utils.o libavcodec/mfenc.o libavcodec/microdvddec.o libavcodec/midivid.o libavcodec/mimic.o libavcodec/misc4.o libavcodec/misc4_parser.o libavcodec/mjpeg_parser.o libavcodec/mjpegbdec.o libavcodec/mjpegdec.o libavcodec/mjpegdec_common.o libavcodec/mjpegenc.o libavcodec/mjpegenc_common.o libavcodec/mjpegenc_huffman.o libavcodec/mlp.o libavcodec/mlp_parse.o libavcodec/mlp_parser.o libavcodec/mlpdec.o libavcodec/mlpdsp.o libavcodec/mlpenc.o libavcodec/mlz.o libavcodec/mmvideo.o libavcodec/mobiclip.o libavcodec/motion_est.o libavcodec/motionpixels.o libavcodec/movtextdec.o libavcodec/movtextenc.o libavcodec/mpc.o libavcodec/mpc7.o libavcodec/mpc8.o libavcodec/mpeg12.o libavcodec/mpeg12data.o libavcodec/mpeg12dec.o libavcodec/mpeg12enc.o libavcodec/mpeg12framerate.o libavcodec/mpeg4audio.o libavcodec/mpeg4audio_sample_rates.o libavcodec/mpeg4video.o libavcodec/mpeg4video_parser.o libavcodec/mpeg4videodec.o libavcodec/mpeg4videodsp.o libavcodec/mpeg4videoenc.o libavcodec/mpeg_er.o libavcodec/mpegaudio.o libavcodec/mpegaudio_parser.o libavcodec/mpegaudiodata.o libavcodec/mpegaudiodec_common.o libavcodec/mpegaudiodec_fixed.o libavcodec/mpegaudiodec_float.o libavcodec/mpegaudiodecheader.o libavcodec/mpegaudiodsp.o libavcodec/mpegaudiodsp_data.o libavcodec/mpegaudiodsp_fixed.o libavcodec/mpegaudiodsp_float.o libavcodec/mpegaudioenc.o libavcodec/mpegaudiotabs.o libavcodec/mpegpicture.o libavcodec/mpegutils.o libavcodec/mpegvideo.o libavcodec/mpegvideo_dec.o libavcodec/mpegvideo_enc.o libavcodec/mpegvideo_motion.o libavcodec/mpegvideo_parser.o libavcodec/mpegvideo_unquantize.o libavcodec/mpegvideodata.o libavcodec/mpegvideoencdsp.o libavcodec/mpl2dec.o libavcodec/mqc.o libavcodec/mqcdec.o libavcodec/mqcenc.o libavcodec/mscc.o libavcodec/msgsmdec.o libavcodec/msmpeg4.o libavcodec/msmpeg4_vc1_data.o libavcodec/msmpeg4data.o libavcodec/msmpeg4dec.o libavcodec/msmpeg4enc.o libavcodec/msp2dec.o libavcodec/msrle.o libavcodec/msrledec.o libavcodec/msrleenc.o libavcodec/mss1.o libavcodec/mss12.o libavcodec/mss2.o libavcodec/mss2dsp.o libavcodec/mss3.o libavcodec/mss34dsp.o libavcodec/mss4.o libavcodec/msvideo1.o libavcodec/msvideo1enc.o libavcodec/mv30.o libavcodec/mvcdec.o libavcodec/mvha.o libavcodec/mwsc.o libavcodec/mxpegdec.o libavcodec/nellymoser.o libavcodec/nellymoserdec.o libavcodec/nellymoserenc.o libavcodec/notchlc.o libavcodec/null.o libavcodec/nuv.o libavcodec/on2avc.o libavcodec/on2avcdata.o libavcodec/options.o libavcodec/opus/celt.o libavcodec/opus/dec.o libavcodec/opus/dec_celt.o libavcodec/opus/dsp.o libavcodec/opus/enc.o libavcodec/opus/enc_psy.o libavcodec/opus/frame_duration_tab.o libavcodec/opus/parse.o libavcodec/opus/parser.o libavcodec/opus/pvq.o libavcodec/opus/rc.o libavcodec/opus/silk.o libavcodec/opus/tab.o libavcodec/osq.o libavcodec/packet.o libavcodec/pafaudio.o libavcodec/pafvideo.o libavcodec/pamenc.o libavcodec/parser.o libavcodec/parsers.o libavcodec/pcm-bluray.o libavcodec/pcm-blurayenc.o libavcodec/pcm-dvd.o libavcodec/pcm-dvdenc.o libavcodec/pcm.o libavcodec/pcx.o libavcodec/pcxenc.o libavcodec/pdvdec.o libavcodec/pgssubdec.o libavcodec/pgxdec.o libavcodec/photocd.o libavcodec/pictordec.o libavcodec/pixblockdsp.o libavcodec/pixlet.o libavcodec/png.o libavcodec/png_parser.o libavcodec/pngdec.o libavcodec/pngdsp.o libavcodec/pngenc.o libavcodec/pnm.o libavcodec/pnm_parser.o libavcodec/pnmdec.o libavcodec/pnmenc.o libavcodec/profiles.o libavcodec/prores_parser.o libavcodec/prores_raw.o libavcodec/prores_raw_parser.o libavcodec/proresdata.o libavcodec/proresdec.o libavcodec/proresdsp.o libavcodec/proresenc_anatoliy.o libavcodec/proresenc_kostya.o libavcodec/prosumer.o libavcodec/psd.o libavcodec/psymodel.o libavcodec/pthread.o libavcodec/pthread_frame.o libavcodec/pthread_slice.o libavcodec/ptx.o libavcodec/qcelpdec.o libavcodec/qdm2.o libavcodec/qdmc.o libavcodec/qdrw.o libavcodec/qoadec.o libavcodec/qoi_parser.o libavcodec/qoidec.o libavcodec/qoienc.o libavcodec/qpeg.o libavcodec/qpeldsp.o libavcodec/qsv_api.o libavcodec/qtrle.o libavcodec/qtrleenc.o libavcodec/r210dec.o libavcodec/r210enc.o libavcodec/ra144.o libavcodec/ra144dec.o libavcodec/ra144enc.o libavcodec/ra288.o libavcodec/ralf.o libavcodec/rangecoder.o libavcodec/rasc.o libavcodec/ratecontrol.o libavcodec/raw.o libavcodec/rawdec.o libavcodec/rawenc.o libavcodec/realtextdec.o libavcodec/rka.o libavcodec/rl.o libavcodec/rl2.o libavcodec/rle.o libavcodec/roqaudioenc.o libavcodec/roqvideo.o libavcodec/roqvideodec.o libavcodec/roqvideoenc.o libavcodec/rpza.o libavcodec/rpzaenc.o libavcodec/rscc.o libavcodec/rtjpeg.o libavcodec/rtv1.o libavcodec/rv10.o libavcodec/rv10enc.o libavcodec/rv20enc.o libavcodec/rv30.o libavcodec/rv30dsp.o libavcodec/rv34.o libavcodec/rv34_parser.o libavcodec/rv34dsp.o libavcodec/rv40.o libavcodec/rv40dsp.o libavcodec/rv60dec.o libavcodec/rv60dsp.o libavcodec/s302m.o libavcodec/s302menc.o libavcodec/samidec.o libavcodec/sanm.o libavcodec/sbc.o libavcodec/sbc_parser.o libavcodec/sbcdec.o libavcodec/sbcdsp.o libavcodec/sbcenc.o libavcodec/sbrdsp.o libavcodec/sbrdsp_fixed.o libavcodec/scpr.o libavcodec/screenpresso.o libavcodec/sga.o libavcodec/sgidec.o libavcodec/sgienc.o libavcodec/sgirledec.o libavcodec/sheervideo.o libavcodec/shorten.o libavcodec/simple_idct.o libavcodec/sinewin.o libavcodec/sipr.o libavcodec/sipr16k.o libavcodec/sipr_parser.o libavcodec/siren.o libavcodec/smacker.o libavcodec/smc.o libavcodec/smcenc.o libavcodec/smpte_436m.o libavcodec/snappy.o libavcodec/snow.o libavcodec/snow_dwt.o libavcodec/snowdec.o libavcodec/snowenc.o libavcodec/sonic.o libavcodec/sp5xdec.o libavcodec/speedhq.o libavcodec/speedhqdec.o libavcodec/speedhqenc.o libavcodec/speexdec.o libavcodec/srtdec.o libavcodec/srtenc.o libavcodec/startcode.o libavcodec/subviewerdec.o libavcodec/sunrast.o libavcodec/sunrastenc.o libavcodec/svq1.o libavcodec/svq1dec.o libavcodec/svq1enc.o libavcodec/svq3.o libavcodec/synth_filter.o libavcodec/tak.o libavcodec/tak_parser.o libavcodec/takdec.o libavcodec/takdsp.o libavcodec/targa.o libavcodec/targa_y216dec.o libavcodec/targaenc.o libavcodec/tdsc.o libavcodec/textdec.o libavcodec/texturedsp.o libavcodec/texturedspenc.o libavcodec/threadprogress.o libavcodec/tiertexseqv.o libavcodec/tiff.o libavcodec/tiff_common.o libavcodec/tiffenc.o libavcodec/tmv.o libavcodec/to_upper4.o libavcodec/tpeldsp.o libavcodec/truemotion1.o libavcodec/truemotion2.o libavcodec/truemotion2rt.o libavcodec/truespeech.o libavcodec/tscc.o libavcodec/tscc2.o libavcodec/tta.o libavcodec/ttadata.o libavcodec/ttadsp.o libavcodec/ttaenc.o libavcodec/ttaencdsp.o libavcodec/ttmlenc.o libavcodec/twinvq.o libavcodec/twinvqdec.o libavcodec/txd.o libavcodec/ulti.o libavcodec/utils.o libavcodec/utvideodec.o libavcodec/utvideodsp.o libavcodec/utvideoenc.o libavcodec/v210dec.o libavcodec/v210enc.o libavcodec/v210x.o libavcodec/v308dec.o libavcodec/v308enc.o libavcodec/v408dec.o libavcodec/v408enc.o libavcodec/v410dec.o libavcodec/v410enc.o libavcodec/vb.o libavcodec/vble.o libavcodec/vbndec.o libavcodec/vbnenc.o libavcodec/vc1.o libavcodec/vc1_block.o libavcodec/vc1_loopfilter.o libavcodec/vc1_mc.o libavcodec/vc1_parser.o libavcodec/vc1_pred.o libavcodec/vc1data.o libavcodec/vc1dec.o libavcodec/vc1dsp.o libavcodec/vc2enc.o libavcodec/vc2enc_dwt.o libavcodec/vcr1.o libavcodec/version.o libavcodec/videodsp.o libavcodec/vima.o libavcodec/vlc.o libavcodec/vmdaudio.o libavcodec/vmdvideo.o libavcodec/vmixdec.o libavcodec/vmnc.o libavcodec/vorbis.o libavcodec/vorbis_data.o libavcodec/vorbis_parser.o libavcodec/vorbisdec.o libavcodec/vorbisdsp.o libavcodec/vorbisenc.o libavcodec/vp3.o libavcodec/vp3_parser.o libavcodec/vp3dsp.o libavcodec/vp5.o libavcodec/vp56.o libavcodec/vp56data.o libavcodec/vp5dsp.o libavcodec/vp6.o libavcodec/vp6dsp.o libavcodec/vp8.o libavcodec/vp8_parser.o libavcodec/vp8data.o libavcodec/vp8dsp.o libavcodec/vp9.o libavcodec/vp9_parser.o libavcodec/vp9block.o libavcodec/vp9data.o libavcodec/vp9dsp.o libavcodec/vp9dsp_10bpp.o libavcodec/vp9dsp_12bpp.o libavcodec/vp9dsp_8bpp.o libavcodec/vp9lpf.o libavcodec/vp9mvs.o libavcodec/vp9prob.o libavcodec/vp9recon.o libavcodec/vpx_rac.o libavcodec/vqavideo.o libavcodec/vqcdec.o libavcodec/vvc/cabac.o libavcodec/vvc/ctu.o libavcodec/vvc/data.o libavcodec/vvc/dec.o libavcodec/vvc/dsp.o libavcodec/vvc/filter.o libavcodec/vvc/inter.o libavcodec/vvc/intra.o libavcodec/vvc/intra_utils.o libavcodec/vvc/itx_1d.o libavcodec/vvc/mvs.o libavcodec/vvc/ps.o libavcodec/vvc/refs.o libavcodec/vvc/sei.o libavcodec/vvc/thread.o libavcodec/vvc_parser.o libavcodec/wavarc.o libavcodec/wavpack.o libavcodec/wavpackdata.o libavcodec/wavpackenc.o libavcodec/wbmpdec.o libavcodec/wbmpenc.o libavcodec/wcmv.o libavcodec/webp.o libavcodec/webp_parser.o libavcodec/webvttdec.o libavcodec/webvttenc.o libavcodec/wma.o libavcodec/wma_common.o libavcodec/wma_freqs.o libavcodec/wmadec.o libavcodec/wmaenc.o libavcodec/wmalosslessdec.o libavcodec/wmaprodec.o libavcodec/wmavoice.o libavcodec/wmv2data.o libavcodec/wmv2dec.o libavcodec/wmv2dsp.o libavcodec/wmv2enc.o libavcodec/wnv1.o libavcodec/wrapped_avframe.o libavcodec/ws-snd1.o libavcodec/x86/aacencdsp.o libavcodec/x86/aacencdsp_init.o libavcodec/x86/aacpsdsp.o libavcodec/x86/aacpsdsp_init.o libavcodec/x86/ac3dsp.o libavcodec/x86/ac3dsp_downmix.o libavcodec/x86/ac3dsp_init.o libavcodec/x86/alacdsp.o libavcodec/x86/alacdsp_init.o libavcodec/x86/apv_dsp.o libavcodec/x86/apv_dsp_init.o libavcodec/x86/audiodsp.o libavcodec/x86/audiodsp_init.o libavcodec/x86/blockdsp.o libavcodec/x86/blockdsp_init.o libavcodec/x86/bswapdsp.o libavcodec/x86/bswapdsp_init.o libavcodec/x86/cavs_qpel.o libavcodec/x86/cavsdsp.o libavcodec/x86/cavsidct.o libavcodec/x86/celt_pvq_init.o libavcodec/x86/celt_pvq_search.o libavcodec/x86/cfhddsp.o libavcodec/x86/cfhddsp_init.o libavcodec/x86/cfhdencdsp.o libavcodec/x86/cfhdencdsp_init.o libavcodec/x86/constants.o libavcodec/x86/dcadsp.o libavcodec/x86/dcadsp_init.o libavcodec/x86/dct32.o libavcodec/x86/dirac_dwt.o libavcodec/x86/dirac_dwt_init.o libavcodec/x86/diracdsp.o libavcodec/x86/diracdsp_init.o libavcodec/x86/dnxhdenc.o libavcodec/x86/dnxhdenc_init.o libavcodec/x86/exrdsp.o libavcodec/x86/exrdsp_init.o libavcodec/x86/fdct.o libavcodec/x86/fdctdsp_init.o libavcodec/x86/flac_dsp_gpl.o libavcodec/x86/flacdsp.o libavcodec/x86/flacdsp_init.o libavcodec/x86/flacencdsp_init.o libavcodec/x86/fmtconvert.o libavcodec/x86/fmtconvert_init.o libavcodec/x86/fpel.o libavcodec/x86/g722dsp.o libavcodec/x86/g722dsp_init.o libavcodec/x86/h263_loopfilter.o libavcodec/x86/h263dsp_init.o libavcodec/x86/h264_chromamc.o libavcodec/x86/h264_chromamc_10bit.o libavcodec/x86/h264_deblock.o libavcodec/x86/h264_deblock_10bit.o libavcodec/x86/h264_idct.o libavcodec/x86/h264_idct_10bit.o libavcodec/x86/h264_intrapred.o libavcodec/x86/h264_intrapred_10bit.o libavcodec/x86/h264_intrapred_init.o libavcodec/x86/h264_qpel.o libavcodec/x86/h264_qpel_10bit.o libavcodec/x86/h264_qpel_8bit.o libavcodec/x86/h264_weight.o libavcodec/x86/h264_weight_10bit.o libavcodec/x86/h264chroma_init.o libavcodec/x86/h264dsp_init.o libavcodec/x86/h26x/h2656_inter.o libavcodec/x86/h26x/h2656dsp.o libavcodec/x86/hevc/add_res.o libavcodec/x86/hevc/deblock.o libavcodec/x86/hevc/dequant.o libavcodec/x86/hevc/dsp_init.o libavcodec/x86/hevc/idct.o libavcodec/x86/hevc/mc.o libavcodec/x86/hevc/sao.o libavcodec/x86/hevc/sao_10bit.o libavcodec/x86/hpeldsp.o libavcodec/x86/hpeldsp_init.o libavcodec/x86/huffyuvdsp.o libavcodec/x86/huffyuvdsp_init.o libavcodec/x86/huffyuvencdsp.o libavcodec/x86/huffyuvencdsp_init.o libavcodec/x86/idctdsp.o libavcodec/x86/idctdsp_init.o libavcodec/x86/imdct36.o libavcodec/x86/jpeg2000dsp.o libavcodec/x86/jpeg2000dsp_init.o libavcodec/x86/lossless_audiodsp.o libavcodec/x86/lossless_audiodsp_init.o libavcodec/x86/lossless_videodsp.o libavcodec/x86/lossless_videodsp_init.o libavcodec/x86/lossless_videoencdsp.o libavcodec/x86/lossless_videoencdsp_init.o libavcodec/x86/lpc.o libavcodec/x86/lpc_init.o libavcodec/x86/me_cmp.o libavcodec/x86/me_cmp_init.o libavcodec/x86/mlpdsp.o libavcodec/x86/mlpdsp_init.o libavcodec/x86/mpeg4videodsp.o libavcodec/x86/mpegaudiodsp.o libavcodec/x86/mpegvideo.o libavcodec/x86/mpegvideoenc.o libavcodec/x86/mpegvideoencdsp.o libavcodec/x86/mpegvideoencdsp_init.o libavcodec/x86/opusdsp.o libavcodec/x86/opusdsp_init.o libavcodec/x86/pixblockdsp.o libavcodec/x86/pixblockdsp_init.o libavcodec/x86/pngdsp.o libavcodec/x86/pngdsp_init.o libavcodec/x86/proresdsp.o libavcodec/x86/proresdsp_init.o libavcodec/x86/qpel.o libavcodec/x86/qpeldsp.o libavcodec/x86/qpeldsp_init.o libavcodec/x86/rv34dsp.o libavcodec/x86/rv34dsp_init.o libavcodec/x86/rv40dsp.o libavcodec/x86/rv40dsp_init.o libavcodec/x86/sbcdsp.o libavcodec/x86/sbcdsp_init.o libavcodec/x86/sbrdsp.o libavcodec/x86/sbrdsp_init.o libavcodec/x86/simple_idct10.o libavcodec/x86/snowdsp.o libavcodec/x86/svq1enc.o libavcodec/x86/svq1enc_init.o libavcodec/x86/synth_filter.o libavcodec/x86/synth_filter_init.o libavcodec/x86/takdsp.o libavcodec/x86/takdsp_init.o libavcodec/x86/ttadsp.o libavcodec/x86/ttadsp_init.o libavcodec/x86/ttaencdsp.o libavcodec/x86/ttaencdsp_init.o libavcodec/x86/utvideodsp.o libavcodec/x86/utvideodsp_init.o libavcodec/x86/v210-init.o libavcodec/x86/v210.o libavcodec/x86/v210enc.o libavcodec/x86/v210enc_init.o libavcodec/x86/vc1dsp_init.o libavcodec/x86/vc1dsp_loopfilter.o libavcodec/x86/vc1dsp_mc.o libavcodec/x86/vc1dsp_mmx.o libavcodec/x86/videodsp.o libavcodec/x86/videodsp_init.o libavcodec/x86/vorbisdsp.o libavcodec/x86/vorbisdsp_init.o libavcodec/x86/vp3dsp.o libavcodec/x86/vp3dsp_init.o libavcodec/x86/vp6dsp.o libavcodec/x86/vp6dsp_init.o libavcodec/x86/vp8dsp.o libavcodec/x86/vp8dsp_init.o libavcodec/x86/vp8dsp_loopfilter.o libavcodec/x86/vp9dsp_init.o libavcodec/x86/vp9dsp_init_10bpp.o libavcodec/x86/vp9dsp_init_12bpp.o libavcodec/x86/vp9dsp_init_16bpp.o libavcodec/x86/vp9intrapred.o libavcodec/x86/vp9intrapred_16bpp.o libavcodec/x86/vp9itxfm.o libavcodec/x86/vp9itxfm_16bpp.o libavcodec/x86/vp9itxfm_16bpp_avx512.o libavcodec/x86/vp9itxfm_avx2.o libavcodec/x86/vp9itxfm_avx512.o libavcodec/x86/vp9lpf.o libavcodec/x86/vp9lpf_16bpp.o libavcodec/x86/vp9mc.o libavcodec/x86/vp9mc_16bpp.o libavcodec/x86/vvc/alf.o libavcodec/x86/vvc/dmvr.o libavcodec/x86/vvc/dsp_init.o libavcodec/x86/vvc/mc.o libavcodec/x86/vvc/of.o libavcodec/x86/vvc/sad.o libavcodec/x86/vvc/sao.o libavcodec/x86/vvc/sao_10bit.o libavcodec/x86/xvididct.o libavcodec/x86/xvididct_init.o libavcodec/xan.o libavcodec/xbm_parser.o libavcodec/xbmdec.o libavcodec/xbmenc.o libavcodec/xface.o libavcodec/xfacedec.o libavcodec/xfaceenc.o libavcodec/xiph.o libavcodec/xl.o libavcodec/xma_parser.o libavcodec/xpmdec.o libavcodec/xsubdec.o libavcodec/xsubenc.o libavcodec/xvididct.o libavcodec/xwd_parser.o libavcodec/xwddec.o libavcodec/xwdenc.o libavcodec/xxan.o libavcodec/y41pdec.o libavcodec/y41penc.o libavcodec/ylc.o libavcodec/yop.o libavcodec/yuv4dec.o libavcodec/yuv4enc.o libavcodec/zerocodec.o libavcodec/zlib_wrapper.o libavcodec/zmbv.o libavcodec/zmbvenc.o libavcodec/avcodecres.o libavcodec/float2half.o libavcodec/float_scalarproduct.o libavcodec/half2float.o libavcodec/log2_tab.o libavcodec/reverse.o libavcodec/timecode_internal.o > libavcodec/avcodec-62.def
+LD	libavcodec/avcodec-62.dll
+dlltool -m i386:x86-64 -d libavcodec/avcodec-62.def -l libavcodec/avcodec.lib -D avcodec-62.dll
+EXTERN_PREFIX="" AR="ar" NM="nm -g" ./compat/windows/makedef libavformat/libavformat.ver libavformat/3dostr.o libavformat/4xm.o libavformat/a64.o libavformat/aacdec.o libavformat/aadec.o libavformat/aaxdec.o libavformat/ac3dec.o libavformat/ac4dec.o libavformat/ac4enc.o libavformat/acedec.o libavformat/acm.o libavformat/act.o libavformat/adp.o libavformat/ads.o libavformat/adtsenc.o libavformat/adxdec.o libavformat/aeadec.o libavformat/aeaenc.o libavformat/afc.o libavformat/aiff.o libavformat/aiffdec.o libavformat/aiffenc.o libavformat/aixdec.o libavformat/allformats.o libavformat/alp.o libavformat/amr.o libavformat/amvenc.o libavformat/anm.o libavformat/apac.o libavformat/apc.o libavformat/ape.o libavformat/apetag.o libavformat/apm.o libavformat/apngdec.o libavformat/apngenc.o libavformat/aptxdec.o libavformat/apv.o libavformat/apvdec.o libavformat/apvenc.o libavformat/aqtitledec.o libavformat/argo_asf.o libavformat/argo_brp.o libavformat/argo_cvg.o libavformat/asf.o libavformat/asf_tags.o libavformat/asfcrypt.o libavformat/asfdec_f.o libavformat/asfdec_o.o libavformat/asfenc.o libavformat/assdec.o libavformat/assenc.o libavformat/ast.o libavformat/astdec.o libavformat/astenc.o libavformat/async.o libavformat/au.o libavformat/av1.o libavformat/av1dec.o libavformat/avc.o libavformat/avformat.o libavformat/avidec.o libavformat/avienc.o libavformat/avio.o libavformat/aviobuf.o libavformat/avlanguage.o libavformat/avr.o libavformat/avs.o libavformat/avs2dec.o libavformat/avs3dec.o libavformat/bethsoftvid.o libavformat/bfi.o libavformat/bink.o libavformat/binka.o libavformat/bintext.o libavformat/bit.o libavformat/bmv.o libavformat/boadec.o libavformat/bonk.o libavformat/brstm.o libavformat/c93.o libavformat/cache.o libavformat/caf.o libavformat/cafdec.o libavformat/cafenc.o libavformat/cavsvideodec.o libavformat/cbs.o libavformat/cbs_apv.o libavformat/cbs_av1.o libavformat/cdg.o libavformat/cdxl.o libavformat/cinedec.o libavformat/codec2.o libavformat/codecstring.o libavformat/concat.o libavformat/concatdec.o libavformat/crcenc.o libavformat/crypto.o libavformat/dash.o libavformat/dashenc.o libavformat/data_uri.o libavformat/dauddec.o libavformat/daudenc.o libavformat/dcstr.o libavformat/demux.o libavformat/demux_utils.o libavformat/derf.o libavformat/dfa.o libavformat/dfpwmdec.o libavformat/dhav.o libavformat/diracdec.o libavformat/dnxhddec.o libavformat/dovi_isom.o libavformat/dsfdec.o libavformat/dsicin.o libavformat/dss.o libavformat/dtsdec.o libavformat/dtshddec.o libavformat/dump.o libavformat/dv.o libavformat/dvbsub.o libavformat/dvbtxt.o libavformat/dvdclut.o libavformat/dvenc.o libavformat/dxa.o libavformat/eacdata.o libavformat/electronicarts.o libavformat/epafdec.o libavformat/evc.o libavformat/evcdec.o libavformat/ffmetadec.o libavformat/ffmetaenc.o libavformat/fifo.o libavformat/file.o libavformat/filmstripdec.o libavformat/filmstripenc.o libavformat/fitsdec.o libavformat/fitsenc.o libavformat/flac_picture.o libavformat/flacdec.o libavformat/flacenc.o libavformat/flacenc_header.o libavformat/flic.o libavformat/flvdec.o libavformat/flvenc.o libavformat/format.o libavformat/framecrcenc.o libavformat/framehash.o libavformat/frmdec.o libavformat/fsb.o libavformat/ftp.o libavformat/fwse.o libavformat/g722.o libavformat/g723_1.o libavformat/g726.o libavformat/g728dec.o libavformat/g729dec.o libavformat/gdv.o libavformat/genh.o libavformat/gif.o libavformat/gifdec.o libavformat/gopher.o libavformat/gsmdec.o libavformat/gxf.o libavformat/gxfenc.o libavformat/h261dec.o libavformat/h263dec.o libavformat/h264dec.o libavformat/hashenc.o libavformat/hca.o libavformat/hcom.o libavformat/hdsenc.o libavformat/hevc.o libavformat/hevcdec.o libavformat/hls.o libavformat/hls_sample_encryption.o libavformat/hlsenc.o libavformat/hlsplaylist.o libavformat/hlsproto.o libavformat/hnm.o libavformat/http.o libavformat/httpauth.o libavformat/hxvs.o libavformat/iamf.o libavformat/iamf_parse.o libavformat/iamf_reader.o libavformat/iamf_writer.o libavformat/iamfdec.o libavformat/iamfenc.o libavformat/icecast.o libavformat/icodec.o libavformat/icoenc.o libavformat/id3v1.o libavformat/id3v2.o libavformat/id3v2enc.o libavformat/idcin.o libavformat/idroqdec.o libavformat/idroqenc.o libavformat/iff.o libavformat/ifv.o libavformat/ilbc.o libavformat/img2.o libavformat/img2_alias_pix.o libavformat/img2_brender_pix.o libavformat/img2dec.o libavformat/img2enc.o libavformat/imx.o libavformat/ingenientdec.o libavformat/ip.o libavformat/ipfsgateway.o libavformat/ipmovie.o libavformat/ipudec.o libavformat/ircam.o libavformat/ircamdec.o libavformat/ircamenc.o libavformat/isom.o libavformat/isom_tags.o libavformat/iss.o libavformat/iv8.o libavformat/ivfdec.o libavformat/ivfenc.o libavformat/jacosubdec.o libavformat/jacosubenc.o libavformat/jpegxl_anim_dec.o libavformat/jvdec.o libavformat/kvag.o libavformat/lafdec.o libavformat/latmenc.o libavformat/lc3.o libavformat/lmlm4.o libavformat/loasdec.o libavformat/lrc.o libavformat/lrcdec.o libavformat/lrcenc.o libavformat/luodatdec.o libavformat/lvfdec.o libavformat/lxfdec.o libavformat/m4vdec.o libavformat/matroska.o libavformat/matroskadec.o libavformat/matroskaenc.o libavformat/mca.o libavformat/mccdec.o libavformat/mccenc.o libavformat/md5proto.o libavformat/metadata.o libavformat/mgsts.o libavformat/microdvddec.o libavformat/microdvdenc.o libavformat/mj2kdec.o libavformat/mkvtimestamp_v2.o libavformat/mlpdec.o libavformat/mlvdec.o libavformat/mm.o libavformat/mmf.o libavformat/mms.o libavformat/mmsh.o libavformat/mmst.o libavformat/mods.o libavformat/moflex.o libavformat/mov.o libavformat/mov_chan.o libavformat/mov_esds.o libavformat/movenc.o libavformat/movenc_ttml.o libavformat/movenccenc.o libavformat/movenchint.o libavformat/mp3dec.o libavformat/mp3enc.o libavformat/mpc.o libavformat/mpc8.o libavformat/mpeg.o libavformat/mpegenc.o libavformat/mpegts.o libavformat/mpegtsenc.o libavformat/mpegvideodec.o libavformat/mpjpeg.o libavformat/mpjpegdec.o libavformat/mpl2dec.o libavformat/mpsubdec.o libavformat/msf.o libavformat/msnwc_tcp.o libavformat/mspdec.o libavformat/mtaf.o libavformat/mtv.o libavformat/musx.o libavformat/mux.o libavformat/mux_utils.o libavformat/mvdec.o libavformat/mvi.o libavformat/mxf.o libavformat/mxfdec.o libavformat/mxfenc.o libavformat/mxg.o libavformat/nal.o libavformat/ncdec.o libavformat/network.o libavformat/nistspheredec.o libavformat/nspdec.o libavformat/nsvdec.o libavformat/nullenc.o libavformat/nut.o libavformat/nutdec.o libavformat/nutenc.o libavformat/nuv.o libavformat/oggdec.o libavformat/oggenc.o libavformat/oggparsecelt.o libavformat/oggparsedirac.o libavformat/oggparseflac.o libavformat/oggparseogm.o libavformat/oggparseopus.o libavformat/oggparseskeleton.o libavformat/oggparsespeex.o libavformat/oggparsetheora.o libavformat/oggparsevorbis.o libavformat/oggparsevp8.o libavformat/oma.o libavformat/omadec.o libavformat/omaenc.o libavformat/options.o libavformat/os_support.o libavformat/osq.o libavformat/paf.o libavformat/pcm.o libavformat/pcmdec.o libavformat/pcmenc.o libavformat/pdvdec.o libavformat/pjsdec.o libavformat/pmpdec.o libavformat/pp_bnk.o libavformat/prompeg.o libavformat/protocols.o libavformat/psxstr.o libavformat/pva.o libavformat/pvfdec.o libavformat/qcp.o libavformat/qoadec.o libavformat/qtpalette.o libavformat/r3d.o libavformat/rawdec.o libavformat/rawenc.o libavformat/rawutils.o libavformat/rawvideodec.o libavformat/rcwtdec.o libavformat/rcwtenc.o libavformat/rdt.o libavformat/realtextdec.o libavformat/redspark.o libavformat/replaygain.o libavformat/riff.o libavformat/riffdec.o libavformat/riffenc.o libavformat/rka.o libavformat/rl2.o libavformat/rm.o libavformat/rmdec.o libavformat/rmenc.o libavformat/rmsipr.o libavformat/rpl.o libavformat/rsd.o libavformat/rso.o libavformat/rsodec.o libavformat/rsoenc.o libavformat/rtmpdigest.o libavformat/rtmphttp.o libavformat/rtmppkt.o libavformat/rtmpproto.o libavformat/rtp.o libavformat/rtpdec.o libavformat/rtpdec_ac3.o libavformat/rtpdec_amr.o libavformat/rtpdec_asf.o libavformat/rtpdec_av1.o libavformat/rtpdec_dv.o libavformat/rtpdec_g726.o libavformat/rtpdec_h261.o libavformat/rtpdec_h263.o libavformat/rtpdec_h263_rfc2190.o libavformat/rtpdec_h264.o libavformat/rtpdec_hevc.o libavformat/rtpdec_ilbc.o libavformat/rtpdec_jpeg.o libavformat/rtpdec_latm.o libavformat/rtpdec_mpa_robust.o libavformat/rtpdec_mpeg12.o libavformat/rtpdec_mpeg4.o libavformat/rtpdec_mpegts.o libavformat/rtpdec_opus.o libavformat/rtpdec_qcelp.o libavformat/rtpdec_qdm2.o libavformat/rtpdec_qt.o libavformat/rtpdec_rfc4175.o libavformat/rtpdec_svq3.o libavformat/rtpdec_vc2hq.o libavformat/rtpdec_vp8.o libavformat/rtpdec_vp9.o libavformat/rtpdec_xiph.o libavformat/rtpenc.o libavformat/rtpenc_aac.o libavformat/rtpenc_amr.o libavformat/rtpenc_av1.o libavformat/rtpenc_chain.o libavformat/rtpenc_h261.o libavformat/rtpenc_h263.o libavformat/rtpenc_h263_rfc2190.o libavformat/rtpenc_h264_hevc.o libavformat/rtpenc_jpeg.o libavformat/rtpenc_latm.o libavformat/rtpenc_mpegts.o libavformat/rtpenc_mpv.o libavformat/rtpenc_rfc4175.o libavformat/rtpenc_vc2hq.o libavformat/rtpenc_vp8.o libavformat/rtpenc_vp9.o libavformat/rtpenc_xiph.o libavformat/rtpproto.o libavformat/rtsp.o libavformat/rtspdec.o libavformat/rtspenc.o libavformat/s337m.o libavformat/samidec.o libavformat/sapdec.o libavformat/sapenc.o libavformat/sauce.o libavformat/sbcdec.o libavformat/sbgdec.o libavformat/sccdec.o libavformat/sccenc.o libavformat/scd.o libavformat/sdns.o libavformat/sdp.o libavformat/sdr2.o libavformat/sdsdec.o libavformat/sdxdec.o libavformat/seek.o libavformat/segafilm.o libavformat/segafilmenc.o libavformat/segment.o libavformat/serdec.o libavformat/sga.o libavformat/shortendec.o libavformat/sierravmd.o libavformat/siff.o libavformat/smacker.o libavformat/smjpeg.o libavformat/smjpegdec.o libavformat/smjpegenc.o libavformat/smoothstreamingenc.o libavformat/smush.o libavformat/sol.o libavformat/soxdec.o libavformat/soxenc.o libavformat/spdif.o libavformat/spdifdec.o libavformat/spdifenc.o libavformat/srtdec.o libavformat/srtenc.o libavformat/srtp.o libavformat/srtpproto.o libavformat/stldec.o libavformat/subfile.o libavformat/subtitles.o libavformat/subviewer1dec.o libavformat/subviewerdec.o libavformat/supdec.o libavformat/supenc.o libavformat/svag.o libavformat/svs.o libavformat/swf.o libavformat/swfdec.o libavformat/swfenc.o libavformat/takdec.o libavformat/tcp.o libavformat/tedcaptionsdec.o libavformat/tee.o libavformat/tee_common.o libavformat/teeproto.o libavformat/thp.o libavformat/tiertexseq.o libavformat/tls.o libavformat/tls_schannel.o libavformat/tmv.o libavformat/tta.o libavformat/ttaenc.o libavformat/ttmlenc.o libavformat/tty.o libavformat/txd.o libavformat/ty.o libavformat/udp.o libavformat/uncodedframecrcenc.o libavformat/url.o libavformat/urldecode.o libavformat/usmdec.o libavformat/utils.o libavformat/vag.o libavformat/vc1dec.o libavformat/vc1test.o libavformat/vc1testenc.o libavformat/version.o libavformat/vividas.o libavformat/vivo.o libavformat/voc.o libavformat/voc_packet.o libavformat/vocdec.o libavformat/vocenc.o libavformat/vorbiscomment.o libavformat/vpcc.o libavformat/vpk.o libavformat/vplayerdec.o libavformat/vqf.o libavformat/vvc.o libavformat/vvcdec.o libavformat/w64.o libavformat/wady.o libavformat/wavarc.o libavformat/wavdec.o libavformat/wavenc.o libavformat/wc3movie.o libavformat/webm_chunk.o libavformat/webmdashenc.o libavformat/webpenc.o libavformat/webvttdec.o libavformat/webvttenc.o libavformat/westwood_aud.o libavformat/westwood_audenc.o libavformat/westwood_vqa.o libavformat/whip.o libavformat/wsddec.o libavformat/wtv_common.o libavformat/wtvdec.o libavformat/wtvenc.o libavformat/wv.o libavformat/wvdec.o libavformat/wvedec.o libavformat/wvenc.o libavformat/xa.o libavformat/xmd.o libavformat/xmv.o libavformat/xvag.o libavformat/xwma.o libavformat/yop.o libavformat/yuv4mpegdec.o libavformat/yuv4mpegenc.o libavformat/ac3_channel_layout_tab.o libavformat/avformatres.o libavformat/dca_sample_rate_tab.o libavformat/golomb_tab.o libavformat/jpegtables.o libavformat/jpegxl_parse.o libavformat/log2_tab.o libavformat/mpeg4audio_sample_rates.o libavformat/mpegaudiotabs.o libavformat/opus_frame_duration_tab.o libavformat/rangecoder_dec.o libavformat/to_upper4.o > libavformat/avformat-62.def
+LD	libavformat/avformat-62.dll
+dlltool -m i386:x86-64 -d libavformat/avformat-62.def -l libavformat/avformat.lib -D avformat-62.dll
+EXTERN_PREFIX="" AR="ar" NM="nm -g" ./compat/windows/makedef libavfilter/libavfilter.ver libavfilter/aeval.o libavfilter/af_aap.o libavfilter/af_acontrast.o libavfilter/af_acopy.o libavfilter/af_acrossover.o libavfilter/af_acrusher.o libavfilter/af_adeclick.o libavfilter/af_adecorrelate.o libavfilter/af_adelay.o libavfilter/af_adenorm.o libavfilter/af_aderivative.o libavfilter/af_adrc.o libavfilter/af_adynamicequalizer.o libavfilter/af_adynamicsmooth.o libavfilter/af_aecho.o libavfilter/af_aemphasis.o libavfilter/af_aexciter.o libavfilter/af_afade.o libavfilter/af_afftdn.o libavfilter/af_afftfilt.o libavfilter/af_afir.o libavfilter/af_aformat.o libavfilter/af_afreqshift.o libavfilter/af_afwtdn.o libavfilter/af_agate.o libavfilter/af_aiir.o libavfilter/af_alimiter.o libavfilter/af_amerge.o libavfilter/af_amix.o libavfilter/af_amultiply.o libavfilter/af_anequalizer.o libavfilter/af_anlmdn.o libavfilter/af_anlms.o libavfilter/af_anull.o libavfilter/af_apad.o libavfilter/af_aphaser.o libavfilter/af_apsyclip.o libavfilter/af_apulsator.o libavfilter/af_aresample.o libavfilter/af_arls.o libavfilter/af_arnndn.o libavfilter/af_asdr.o libavfilter/af_asetnsamples.o libavfilter/af_asetrate.o libavfilter/af_ashowinfo.o libavfilter/af_asoftclip.o libavfilter/af_aspectralstats.o libavfilter/af_astats.o libavfilter/af_asubboost.o libavfilter/af_asupercut.o libavfilter/af_atempo.o libavfilter/af_atilt.o libavfilter/af_axcorrelate.o libavfilter/af_biquads.o libavfilter/af_channelmap.o libavfilter/af_channelsplit.o libavfilter/af_chorus.o libavfilter/af_compand.o libavfilter/af_compensationdelay.o libavfilter/af_crossfeed.o libavfilter/af_crystalizer.o libavfilter/af_dcshift.o libavfilter/af_deesser.o libavfilter/af_dialoguenhance.o libavfilter/af_drmeter.o libavfilter/af_dynaudnorm.o libavfilter/af_earwax.o libavfilter/af_extrastereo.o libavfilter/af_firequalizer.o libavfilter/af_flanger.o libavfilter/af_haas.o libavfilter/af_hdcd.o libavfilter/af_headphone.o libavfilter/af_join.o libavfilter/af_loudnorm.o libavfilter/af_mcompand.o libavfilter/af_pan.o libavfilter/af_replaygain.o libavfilter/af_sidechaincompress.o libavfilter/af_silencedetect.o libavfilter/af_silenceremove.o libavfilter/af_speechnorm.o libavfilter/af_stereotools.o libavfilter/af_stereowiden.o libavfilter/af_superequalizer.o libavfilter/af_surround.o libavfilter/af_tremolo.o libavfilter/af_vibrato.o libavfilter/af_virtualbass.o libavfilter/af_volume.o libavfilter/af_volumedetect.o libavfilter/allfilters.o libavfilter/asink_anullsink.o libavfilter/asrc_afdelaysrc.o libavfilter/asrc_afirsrc.o libavfilter/asrc_anoisesrc.o libavfilter/asrc_anullsrc.o libavfilter/asrc_hilbert.o libavfilter/asrc_sinc.o libavfilter/asrc_sine.o libavfilter/audio.o libavfilter/avf_a3dscope.o libavfilter/avf_abitscope.o libavfilter/avf_ahistogram.o libavfilter/avf_aphasemeter.o libavfilter/avf_avectorscope.o libavfilter/avf_concat.o libavfilter/avf_showcqt.o libavfilter/avf_showcwt.o libavfilter/avf_showfreqs.o libavfilter/avf_showspatial.o libavfilter/avf_showspectrum.o libavfilter/avf_showvolume.o libavfilter/avf_showwaves.o libavfilter/avfilter.o libavfilter/avfiltergraph.o libavfilter/bbox.o libavfilter/boxblur.o libavfilter/buffersink.o libavfilter/buffersrc.o libavfilter/bwdifdsp.o libavfilter/ccfifo.o libavfilter/colorspace.o libavfilter/colorspacedsp.o libavfilter/drawutils.o libavfilter/ebur128.o libavfilter/edge_common.o libavfilter/f_bench.o libavfilter/f_cue.o libavfilter/f_drawgraph.o libavfilter/f_ebur128.o libavfilter/f_graphmonitor.o libavfilter/f_interleave.o libavfilter/f_latency.o libavfilter/f_loop.o libavfilter/f_metadata.o libavfilter/f_perms.o libavfilter/f_realtime.o libavfilter/f_reverse.o libavfilter/f_segment.o libavfilter/f_select.o libavfilter/f_sendcmd.o libavfilter/f_sidedata.o libavfilter/f_streamselect.o libavfilter/formats.o libavfilter/framepool.o libavfilter/framequeue.o libavfilter/framesync.o libavfilter/generate_wave_table.o libavfilter/graphdump.o libavfilter/graphparser.o libavfilter/lavfutils.o libavfilter/lswsutils.o libavfilter/motion_estimation.o libavfilter/ocio_wrapper.o libavfilter/palette.o libavfilter/perlin.o libavfilter/psnr.o libavfilter/pthread.o libavfilter/qp_table.o libavfilter/scale_eval.o libavfilter/scene_sad.o libavfilter/setpts.o libavfilter/settb.o libavfilter/split.o libavfilter/src_avsynctest.o libavfilter/src_movie.o libavfilter/transform.o libavfilter/trim.o libavfilter/vaf_spectrumsynth.o libavfilter/version.o libavfilter/vf_addroi.o libavfilter/vf_alphamerge.o libavfilter/vf_amplify.o libavfilter/vf_aspect.o libavfilter/vf_atadenoise.o libavfilter/vf_avgblur.o libavfilter/vf_backgroundkey.o libavfilter/vf_bbox.o libavfilter/vf_bilateral.o libavfilter/vf_bitplanenoise.o libavfilter/vf_blackdetect.o libavfilter/vf_blackframe.o libavfilter/vf_blend.o libavfilter/vf_blockdetect.o libavfilter/vf_blurdetect.o libavfilter/vf_bm3d.o libavfilter/vf_boxblur.o libavfilter/vf_bwdif.o libavfilter/vf_cas.o libavfilter/vf_ccrepack.o libavfilter/vf_chromakey.o libavfilter/vf_chromanr.o libavfilter/vf_chromashift.o libavfilter/vf_ciescope.o libavfilter/vf_codecview.o libavfilter/vf_colorbalance.o libavfilter/vf_colorchannelmixer.o libavfilter/vf_colorconstancy.o libavfilter/vf_colorcontrast.o libavfilter/vf_colorcorrect.o libavfilter/vf_colordetect.o libavfilter/vf_colorize.o libavfilter/vf_colorkey.o libavfilter/vf_colorlevels.o libavfilter/vf_colormap.o libavfilter/vf_colormatrix.o libavfilter/vf_colorspace.o libavfilter/vf_colortemperature.o libavfilter/vf_convolution.o libavfilter/vf_convolve.o libavfilter/vf_copy.o libavfilter/vf_corr.o libavfilter/vf_cover_rect.o libavfilter/vf_crop.o libavfilter/vf_cropdetect.o libavfilter/vf_curves.o libavfilter/vf_datascope.o libavfilter/vf_dblur.o libavfilter/vf_dctdnoiz.o libavfilter/vf_deband.o libavfilter/vf_deblock.o libavfilter/vf_decimate.o libavfilter/vf_dedot.o libavfilter/vf_deflicker.o libavfilter/vf_dejudder.o libavfilter/vf_delogo.o libavfilter/vf_deshake.o libavfilter/vf_despill.o libavfilter/vf_detelecine.o libavfilter/vf_displace.o libavfilter/vf_drawbox.o libavfilter/vf_edgedetect.o libavfilter/vf_elbg.o libavfilter/vf_entropy.o libavfilter/vf_epx.o libavfilter/vf_eq.o libavfilter/vf_estdif.o libavfilter/vf_exposure.o libavfilter/vf_extractplanes.o libavfilter/vf_fade.o libavfilter/vf_feedback.o libavfilter/vf_fftdnoiz.o libavfilter/vf_fftfilt.o libavfilter/vf_field.o libavfilter/vf_fieldhint.o libavfilter/vf_fieldmatch.o libavfilter/vf_fieldorder.o libavfilter/vf_fillborders.o libavfilter/vf_find_rect.o libavfilter/vf_floodfill.o libavfilter/vf_format.o libavfilter/vf_fps.o libavfilter/vf_framepack.o libavfilter/vf_framerate.o libavfilter/vf_framestep.o libavfilter/vf_freezedetect.o libavfilter/vf_freezeframes.o libavfilter/vf_fspp.o libavfilter/vf_fsppdsp.o libavfilter/vf_fsync.o libavfilter/vf_gblur.o libavfilter/vf_geq.o libavfilter/vf_gradfun.o libavfilter/vf_grayworld.o libavfilter/vf_guided.o libavfilter/vf_hflip.o libavfilter/vf_histeq.o libavfilter/vf_histogram.o libavfilter/vf_hqdn3d.o libavfilter/vf_hqx.o libavfilter/vf_hsvkey.o libavfilter/vf_hue.o libavfilter/vf_huesaturation.o libavfilter/vf_hwdownload.o libavfilter/vf_hwmap.o libavfilter/vf_hwupload.o libavfilter/vf_hysteresis.o libavfilter/vf_identity.o libavfilter/vf_idet.o libavfilter/vf_idetdsp.o libavfilter/vf_il.o libavfilter/vf_kerndeint.o libavfilter/vf_lagfun.o libavfilter/vf_lenscorrection.o libavfilter/vf_limitdiff.o libavfilter/vf_limiter.o libavfilter/vf_lumakey.o libavfilter/vf_lut.o libavfilter/vf_lut2.o libavfilter/vf_lut3d.o libavfilter/vf_maskedclamp.o libavfilter/vf_maskedmerge.o libavfilter/vf_maskedminmax.o libavfilter/vf_maskedthreshold.o libavfilter/vf_maskfun.o libavfilter/vf_mcdeint.o libavfilter/vf_median.o libavfilter/vf_mergeplanes.o libavfilter/vf_mestimate.o libavfilter/vf_mestimate_d3d12.o libavfilter/vf_midequalizer.o libavfilter/vf_minterpolate.o libavfilter/vf_mix.o libavfilter/vf_monochrome.o libavfilter/vf_morpho.o libavfilter/vf_mpdecimate.o libavfilter/vf_multiply.o libavfilter/vf_negate.o libavfilter/vf_neighbor.o libavfilter/vf_nlmeans.o libavfilter/vf_nnedi.o libavfilter/vf_noise.o libavfilter/vf_normalize.o libavfilter/vf_null.o libavfilter/vf_opencolorio.o libavfilter/vf_overlay.o libavfilter/vf_owdenoise.o libavfilter/vf_pad.o libavfilter/vf_palettegen.o libavfilter/vf_paletteuse.o libavfilter/vf_perspective.o libavfilter/vf_phase.o libavfilter/vf_photosensitivity.o libavfilter/vf_pixdesctest.o libavfilter/vf_pixelize.o libavfilter/vf_pp7.o libavfilter/vf_premultiply.o libavfilter/vf_pseudocolor.o libavfilter/vf_psnr.o libavfilter/vf_pullup.o libavfilter/vf_qp.o libavfilter/vf_random.o libavfilter/vf_readeia608.o libavfilter/vf_readvitc.o libavfilter/vf_remap.o libavfilter/vf_removegrain.o libavfilter/vf_removelogo.o libavfilter/vf_repeatfields.o libavfilter/vf_rotate.o libavfilter/vf_sab.o libavfilter/vf_scale.o libavfilter/vf_scale_d3d11.o libavfilter/vf_scale_d3d12.o libavfilter/vf_scdet.o libavfilter/vf_scroll.o libavfilter/vf_selectivecolor.o libavfilter/vf_separatefields.o libavfilter/vf_setparams.o libavfilter/vf_shear.o libavfilter/vf_showinfo.o libavfilter/vf_showpalette.o libavfilter/vf_shuffleframes.o libavfilter/vf_shufflepixels.o libavfilter/vf_shuffleplanes.o libavfilter/vf_signalstats.o libavfilter/vf_signature.o libavfilter/vf_siti.o libavfilter/vf_smartblur.o libavfilter/vf_spp.o libavfilter/vf_ssim.o libavfilter/vf_ssim360.o libavfilter/vf_stack.o libavfilter/vf_stereo3d.o libavfilter/vf_super2xsai.o libavfilter/vf_swaprect.o libavfilter/vf_swapuv.o libavfilter/vf_telecine.o libavfilter/vf_threshold.o libavfilter/vf_thumbnail.o libavfilter/vf_tile.o libavfilter/vf_tiltandshift.o libavfilter/vf_tinterlace.o libavfilter/vf_tmidequalizer.o libavfilter/vf_tonemap.o libavfilter/vf_tpad.o libavfilter/vf_transpose.o libavfilter/vf_unsharp.o libavfilter/vf_untile.o libavfilter/vf_uspp.o libavfilter/vf_v360.o libavfilter/vf_vaguedenoiser.o libavfilter/vf_varblur.o libavfilter/vf_vectorscope.o libavfilter/vf_vflip.o libavfilter/vf_vfrdet.o libavfilter/vf_vibrance.o libavfilter/vf_vif.o libavfilter/vf_vignette.o libavfilter/vf_vmafmotion.o libavfilter/vf_w3fdif.o libavfilter/vf_waveform.o libavfilter/vf_weave.o libavfilter/vf_xbr.o libavfilter/vf_xfade.o libavfilter/vf_xmedian.o libavfilter/vf_xpsnr.o libavfilter/vf_yadif.o libavfilter/vf_yaepblur.o libavfilter/vf_zoompan.o libavfilter/video.o libavfilter/vsink_nullsink.o libavfilter/vsrc_cellauto.o libavfilter/vsrc_ddagrab.o libavfilter/vsrc_gfxcapture.o libavfilter/vsrc_gfxcapture_winrt.o libavfilter/vsrc_gradients.o libavfilter/vsrc_life.o libavfilter/vsrc_mandelbrot.o libavfilter/vsrc_mptestsrc.o libavfilter/vsrc_perlin.o libavfilter/vsrc_sierpinski.o libavfilter/vsrc_testsrc.o libavfilter/x86/af_afir.o libavfilter/x86/af_afir_init.o libavfilter/x86/af_anlmdn.o libavfilter/x86/af_anlmdn_init.o libavfilter/x86/af_volume.o libavfilter/x86/af_volume_init.o libavfilter/x86/avf_showcqt.o libavfilter/x86/avf_showcqt_init.o libavfilter/x86/colorspacedsp.o libavfilter/x86/colorspacedsp_init.o libavfilter/x86/f_ebur128.o libavfilter/x86/f_ebur128_init.o libavfilter/x86/scene_sad.o libavfilter/x86/scene_sad_init.o libavfilter/x86/vf_atadenoise.o libavfilter/x86/vf_atadenoise_init.o libavfilter/x86/vf_blackdetect.o libavfilter/x86/vf_blackdetect_init.o libavfilter/x86/vf_blend.o libavfilter/x86/vf_blend_init.o libavfilter/x86/vf_bwdif.o libavfilter/x86/vf_bwdif_init.o libavfilter/x86/vf_colordetect.o libavfilter/x86/vf_colordetect_init.o libavfilter/x86/vf_convolution.o libavfilter/x86/vf_convolution_init.o libavfilter/x86/vf_eq.o libavfilter/x86/vf_eq_init.o libavfilter/x86/vf_framerate.o libavfilter/x86/vf_framerate_init.o libavfilter/x86/vf_fspp.o libavfilter/x86/vf_fspp_init.o libavfilter/x86/vf_gblur.o libavfilter/x86/vf_gblur_init.o libavfilter/x86/vf_gradfun.o libavfilter/x86/vf_gradfun_init.o libavfilter/x86/vf_hflip.o libavfilter/x86/vf_hflip_init.o libavfilter/x86/vf_hqdn3d.o libavfilter/x86/vf_hqdn3d_init.o libavfilter/x86/vf_idetdsp.o libavfilter/x86/vf_idetdsp_init.o libavfilter/x86/vf_interlace.o libavfilter/x86/vf_limiter.o libavfilter/x86/vf_limiter_init.o libavfilter/x86/vf_lut3d.o libavfilter/x86/vf_lut3d_init.o libavfilter/x86/vf_maskedclamp.o libavfilter/x86/vf_maskedclamp_init.o libavfilter/x86/vf_maskedmerge.o libavfilter/x86/vf_maskedmerge_init.o libavfilter/x86/vf_nlmeans.o libavfilter/x86/vf_nlmeans_init.o libavfilter/x86/vf_noise.o libavfilter/x86/vf_overlay.o libavfilter/x86/vf_overlay_init.o libavfilter/x86/vf_pp7.o libavfilter/x86/vf_pp7_init.o libavfilter/x86/vf_psnr.o libavfilter/x86/vf_psnr_init.o libavfilter/x86/vf_pullup.o libavfilter/x86/vf_pullup_init.o libavfilter/x86/vf_removegrain.o libavfilter/x86/vf_removegrain_init.o libavfilter/x86/vf_spp.o libavfilter/x86/vf_ssim.o libavfilter/x86/vf_ssim_init.o libavfilter/x86/vf_stereo3d.o libavfilter/x86/vf_stereo3d_init.o libavfilter/x86/vf_threshold.o libavfilter/x86/vf_threshold_init.o libavfilter/x86/vf_tinterlace_init.o libavfilter/x86/vf_transpose.o libavfilter/x86/vf_transpose_init.o libavfilter/x86/vf_v360.o libavfilter/x86/vf_v360_init.o libavfilter/x86/vf_w3fdif.o libavfilter/x86/vf_w3fdif_init.o libavfilter/x86/vf_yadif.o libavfilter/x86/vf_yadif_init.o libavfilter/x86/yadif-10.o libavfilter/x86/yadif-16.o libavfilter/yadif_common.o libavfilter/avfilterres.o libavfilter/log2_tab.o > libavfilter/avfilter-11.def
+LDXX	libavfilter/avfilter-11.dll
+dlltool -m i386:x86-64 -d libavfilter/avfilter-11.def -l libavfilter/avfilter.lib -D avfilter-11.dll
+EXTERN_PREFIX="" AR="ar" NM="nm -g" ./compat/windows/makedef libavdevice/libavdevice.ver libavdevice/alldevices.o libavdevice/avdevice.o libavdevice/dshow.o libavdevice/dshow_common.o libavdevice/dshow_crossbar.o libavdevice/dshow_enummediatypes.o libavdevice/dshow_enumpins.o libavdevice/dshow_filter.o libavdevice/dshow_pin.o libavdevice/gdigrab.o libavdevice/lavfi.o libavdevice/utils.o libavdevice/version.o libavdevice/vfwcap.o libavdevice/avdeviceres.o > libavdevice/avdevice-62.def
+LDXX	libavdevice/avdevice-62.dll
+dlltool -m i386:x86-64 -d libavdevice/avdevice-62.def -l libavdevice/avdevice.lib -D avdevice-62.dll
+LDXX	ffmpeg_g.exe
+LDXX	ffprobe_g.exe
+STRIP	ffprobe.exe
+STRIP	ffmpeg.exe
+BUILD_DONE
