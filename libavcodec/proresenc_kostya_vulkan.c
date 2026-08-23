@@ -397,9 +397,6 @@ static int vulkan_encode_prores_submit_frame(AVCodecContext *avctx, FFVkExecCont
     EncodeSliceInfo encode_info;
     FFVulkanShader *shd;
 
-    /* Start recording */
-    ff_vk_exec_start(vkctx, exec);
-
     /* Get a pooled buffer for writing output data */
     RET(ff_vk_get_pooled_buffer(vkctx, &pv->pkt_buf_pool, &pd->out_data_ref[picture_idx],
                                 VK_BUFFER_USAGE_STORAGE_BUFFER_BIT |
@@ -690,6 +687,11 @@ static int get_packet(AVCodecContext *avctx, FFVkExecContext *exec, AVPacket *pk
         mapped_buf = (FFVkBuffer *)mapped_ref->data;
         transfer_exec = ff_vk_exec_get(vkctx, &pv->transfer_exec_pool);
         ff_vk_exec_start(vkctx, transfer_exec);
+
+        /* One reference for the whole frame. ff_vk_exec_add_dep_buf() with ref == 0 takes
+         * ownership of the caller's reference rather than adding one, so registering the
+         * same mapped_ref once per picture would queue two unrefs against one reference. */
+        RET(ff_vk_exec_add_dep_buf(vkctx, transfer_exec, &mapped_ref, 1, 0));
     }
 
     for (picture_idx = 0; picture_idx < ctx->pictures_per_frame; picture_idx++) {
@@ -725,7 +727,6 @@ static int get_packet(AVCodecContext *avctx, FFVkExecContext *exec, AVPacket *pk
         if (transfer_slices) {
             /* Perform host mapped transfer of slice data */
             ff_vk_exec_add_dep_buf(vkctx, transfer_exec, &pd->out_data_ref[picture_idx], 1, 0);
-            ff_vk_exec_add_dep_buf(vkctx, transfer_exec, &mapped_ref, 1, 0);
             vk->CmdCopyBuffer(transfer_exec->buf, out_data_buf->buf, mapped_buf->buf, 1, & (VkBufferCopy) {
                 .srcOffset = 0,
                 .dstOffset = mapped_buf->virtual_offset + slice_sizes - pkt->data,
@@ -814,9 +815,17 @@ static int vulkan_encode_prores_receive_packet(AVCodecContext *avctx, AVPacket *
             frame->opaque_ref    = NULL;
         }
 
+        /* Start recording. Once per frame, not once per picture: an interlaced frame
+         * records both fields into this one command buffer, and ff_vk_exec_start()
+         * begins by waiting on the exec's fence with no timeout and then resetting it.
+         * Called a second time before any submission, that wait can never be satisfied. */
+        err = ff_vk_exec_start(&pv->vkctx, exec);
+        if (err < 0)
+            return err;
+
         err = vulkan_encode_prores_submit_frame(avctx, exec, frame, 0);
-        if (ctx->pictures_per_frame > 1)
-            vulkan_encode_prores_submit_frame(avctx, exec, frame, 1);
+        if (err >= 0 && ctx->pictures_per_frame > 1)
+            err = vulkan_encode_prores_submit_frame(avctx, exec, frame, 1);
 
         /* Submit execution context */
         ff_vk_exec_submit(&pv->vkctx, exec);
