@@ -153,7 +153,12 @@ int force_slice_row_quants()
     int y = int(gl_LocalInvocationID.x);
     for (int x = slices_per_row - 1; x >= 0; x--) {
         int slice = x + y * slices_per_row;
-        ivec4 bits = scores[slice].bits[0];
+        /* AT force_quant, NOT AT 0. The estimate pass writes scores[].bits[q][plane] at the
+         * quantiser it evaluated, and the encode pass is specialised to encode at
+         * force_quant -- so reading index 0 here took the slice sizes for a quantiser nobody
+         * encoded at. The sizes go into the slice headers and into buf_start below, so every
+         * slice was announced at the wrong length and the decoder rejected the frame. */
+        ivec4 bits = scores[slice].bits[force_quant];
         slice_sizes[x] = (bits.x + bits.y + bits.z + bits.w) / 8;
         slice_row_size += slice_sizes[x];
         scores[slice].quant = force_quant;

@@ -24,6 +24,7 @@
 #include "libavutil/buffer.h"
 #include "libavutil/macros.h"
 #include "libavutil/mem.h"
+#include "libavutil/avassert.h"
 #include "libavutil/mem_internal.h"
 #include "libavutil/opt.h"
 #include "libavutil/pixdesc.h"
@@ -237,8 +238,17 @@ static int init_estimate_slice_pipeline(ProresVulkanContext *pv, FFVulkanShader*
     SPEC_LIST_ADD(sl, 2, 32, pv->ctx.alpha_bits);
     SPEC_LIST_ADD(sl, 3, 32, pv->ctx.num_planes);
     SPEC_LIST_ADD(sl, 4, 32, pv->ctx.slices_per_picture);
-    SPEC_LIST_ADD(sl, 5, 32, pv->ctx.force_quant ? 0 : pv->ctx.profile_info->min_quant);
-    SPEC_LIST_ADD(sl, 6, 32, pv->ctx.force_quant ? 0 : pv->ctx.profile_info->max_quant);
+    /* With a forced quantiser the estimate pass runs once, and it must run AT that
+     * quantiser: the shader derives its index as min_quant + gl_GlobalInvocationID.y and
+     * writes scores[slice].bits[q][plane] there, while the encode pass is specialised with
+     * force_quant and the trellis pass sets scores[slice].quant = force_quant. Passing 0
+     * here estimated at index 0 and left the index everything downstream reads
+     * uninitialised, so the slice headers advertised plane sizes that did not match the
+     * payload and the decoder rejected every frame with "invalid plane data size". */
+    SPEC_LIST_ADD(sl, 5, 32, pv->ctx.force_quant ? pv->ctx.force_quant
+                                                 : pv->ctx.profile_info->min_quant);
+    SPEC_LIST_ADD(sl, 6, 32, pv->ctx.force_quant ? pv->ctx.force_quant
+                                                 : pv->ctx.profile_info->max_quant);
     SPEC_LIST_ADD(sl, 7, 32, pv->ctx.bits_per_mb);
 
     ff_vk_shader_load(shd, VK_SHADER_STAGE_COMPUTE_BIT, sl,
@@ -931,6 +941,23 @@ static av_cold int encode_init(AVCodecContext *avctx)
         for (i = 0; i < 64; i++) {
             pv->tables->qmat[q][i] = ctx->quants[q][ctx->scantable[i]];
             pv->tables->qmat_chroma[q][i] = ctx->quants_chroma[q][ctx->scantable[i]];
+        }
+    }
+    /* With a forced quantiser, ff_prores_kostya_encode_init() fills ONLY quants[0] -- it stores
+     * quant_mat[j] * force_quant there and leaves the rest of the table zeroed, because the
+     * software encoder never indexes it by quantiser in that mode. The shaders do: both the
+     * estimate and the encode pass read qmat[q][i] where q is the slice's quantiser, and divide
+     * coefficients by it. At q = force_quant they were dividing by a table of zeros, which is
+     * why a forced quantiser produced a uniform mid-grey picture rather than the source.
+     *
+     * Copy the forced matrices to the index the shaders will actually use. The software path is
+     * untouched: it keeps reading index 0. */
+    if (ctx->force_quant) {
+        av_assert0(ctx->force_quant < MAX_STORED_Q);
+        for (i = 0; i < 64; i++) {
+            pv->tables->qmat[ctx->force_quant][i] = ctx->quants[0][ctx->scantable[i]];
+            pv->tables->qmat_chroma[ctx->force_quant][i] =
+                ctx->quants_chroma[0][ctx->scantable[i]];
         }
     }
     for (q = MAX_STORED_Q; q < 128; ++q) {
