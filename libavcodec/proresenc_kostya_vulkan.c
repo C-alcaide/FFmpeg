@@ -884,6 +884,18 @@ static av_cold int encode_init(AVCodecContext *avctx)
     if (err < 0)
         return err;
 
+    /* The score buffer indexes bits[]/score[]/total_bits[]/total_score[] by quantiser and is
+     * dimensioned [16] (SliceScore in prores_ks_estimate_slice.comp.glsl), and the estimate
+     * pass also writes an overquant entry at max_quant + 1. The software encoder accepts a
+     * forced quantiser up to 64, which this layout cannot represent: 15 and above would write
+     * past the end of every one of those arrays. */
+    if (ctx->force_quant > 14) {
+        av_log(avctx, AV_LOG_ERROR,
+               "forced quantiser %d is too large for the Vulkan encoder, maximum is 14\n",
+               ctx->force_quant);
+        return AVERROR(EINVAL);
+    }
+
     /* Temporary frame */
     pv->frame = av_frame_alloc();
     if (!pv->frame)
